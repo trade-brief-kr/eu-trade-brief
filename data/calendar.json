@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-23T09:53:59+09:00",
-  "asOf": "2026-11-23",
-  "start": "2026-11-23",
-  "end": "2026-12-28",
+  "generatedAt": "2026-11-30T09:57:39+09:00",
+  "asOf": "2026-11-30",
+  "start": "2026-11-30",
+  "end": "2027-01-04",
   "sources": [
     {
       "id": "ecb",
@@ -163,6 +163,10 @@
           "status": "ok"
         },
         {
+          "url": "https://www.snb.ch/public/ical/event/en/b8f20d0d-0e59-4dce-a2fd-4eab4f4106e7.ics",
+          "status": "ok"
+        },
+        {
           "url": "https://www.snb.ch/public/ical/event/en/4b9ef8fa-74ca-493b-8fbd-2a719ec80374.ics",
           "status": "ok"
         },
@@ -299,6 +303,10 @@
           "status": "ok"
         },
         {
+          "url": "https://www.snb.ch/public/ical/event/en/f3e60e00-a1be-45eb-ab27-ec05b8331052.ics",
+          "status": "ok"
+        },
+        {
           "url": "https://www.snb.ch/public/ical/event/en/ae90c4c1-25aa-4696-bd3f-b698ac52bbe9.ics",
           "status": "ok"
         },
@@ -328,14 +336,6 @@
         },
         {
           "url": "https://www.snb.ch/public/ical/event/en/cc1213bf-322c-44a8-b522-b81f2c869e55.ics",
-          "status": "ok"
-        },
-        {
-          "url": "https://www.snb.ch/public/ical/event/en/5bb38b19-7baa-4f1a-ae7b-475fc64660c0.ics",
-          "status": "ok"
-        },
-        {
-          "url": "https://www.snb.ch/public/ical/event/en/7cec1b3f-c131-4a16-93a7-1f2318069f77.ics",
           "status": "ok"
         }
       ]
@@ -388,14 +388,17 @@
       ]
     },
     "cnb": {
-      "ok": true,
+      "ok": false,
       "count": 1,
-      "message": "수집 성공 · 기간 내 1건",
+      "message": "부분 실패 · 확인 일정 1건",
       "attempts": [
         {
           "url": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/",
-          "status": "ok"
+          "status": "실패(TimeoutError)"
         }
+      ],
+      "errors": [
+        "TimeoutError"
       ]
     },
     "mnb": {
@@ -411,8 +414,8 @@
     },
     "consilium": {
       "ok": false,
-      "count": 18,
-      "message": "부분 실패 · 확인 일정 18건",
+      "count": 13,
+      "message": "부분 실패 · 확인 일정 13건",
       "attempts": [
         {
           "url": "https://www.consilium.europa.eu/en/meetings/calendar/",
@@ -423,15 +426,11 @@
           "status": "실패(HTTP 403)"
         },
         {
-          "url": "https://irish-presidency.consilium.europa.eu/api/events/?StartDate=2026-11-23&EndDate=2026-12-28&Types=271842c3-2535-4f5a-a049-bcdab2758865%2C800bbdac-845d-492c-876b-8cf61e9b195a%2C6b7901c5-1094-4713-add8-3364400eee98%2Ccffca3a4-ef72-4f31-8713-560fb82753fb&page=1",
+          "url": "https://irish-presidency.consilium.europa.eu/api/events/?StartDate=2026-11-30&EndDate=2026-12-31&Types=271842c3-2535-4f5a-a049-bcdab2758865%2C800bbdac-845d-492c-876b-8cf61e9b195a%2C6b7901c5-1094-4713-add8-3364400eee98%2Ccffca3a4-ef72-4f31-8713-560fb82753fb&page=1",
           "status": "ok"
         },
         {
-          "url": "https://irish-presidency.consilium.europa.eu/api/events/?StartDate=2026-11-23&EndDate=2026-12-28&Types=271842c3-2535-4f5a-a049-bcdab2758865%2C800bbdac-845d-492c-876b-8cf61e9b195a%2C6b7901c5-1094-4713-add8-3364400eee98%2Ccffca3a4-ef72-4f31-8713-560fb82753fb&page=2",
-          "status": "ok"
-        },
-        {
-          "url": "https://irish-presidency.consilium.europa.eu/api/events/?StartDate=2026-11-23&EndDate=2026-12-28&Types=271842c3-2535-4f5a-a049-bcdab2758865%2C800bbdac-845d-492c-876b-8cf61e9b195a%2C6b7901c5-1094-4713-add8-3364400eee98%2Ccffca3a4-ef72-4f31-8713-560fb82753fb&page=3",
+          "url": "https://irish-presidency.consilium.europa.eu/api/events/?StartDate=2026-11-30&EndDate=2026-12-31&Types=271842c3-2535-4f5a-a049-bcdab2758865%2C800bbdac-845d-492c-876b-8cf61e9b195a%2C6b7901c5-1094-4713-add8-3364400eee98%2Ccffca3a4-ef72-4f31-8713-560fb82753fb&page=2",
           "status": "ok"
         }
       ],
@@ -441,55 +440,6 @@
     }
   },
   "events": [
-    {
-      "date": "2026-11-23",
-      "title": "EU 일반이사회",
-      "entity": "EU 이사회",
-      "country": "EU",
-      "category": "EU회의",
-      "source": "EU 이사회",
-      "url": "https://irish-presidency.consilium.europa.eu/en/events/general-affairs-council-cohesion-2011/"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "EU·서부발칸 정상회의",
-      "entity": "EU 이사회",
-      "country": "EU",
-      "category": "EU회의",
-      "source": "EU 이사회",
-      "url": "https://www.consilium.europa.eu/en/meetings/calendar/",
-      "note": "수집 실패로 직전 확인 일정 유지. 원문 재확인 권고."
-    },
-    {
-      "date": "2026-11-26",
-      "title": "유로 정상회의",
-      "entity": "EU 이사회",
-      "country": "EU",
-      "category": "EU회의",
-      "source": "EU 이사회",
-      "url": "https://www.consilium.europa.eu/en/meetings/calendar/",
-      "note": "수집 실패로 직전 확인 일정 유지. 원문 재확인 권고."
-    },
-    {
-      "date": "2026-11-26",
-      "title": "특별 유럽이사회",
-      "entity": "EU 이사회",
-      "country": "EU",
-      "category": "EU회의",
-      "source": "EU 이사회",
-      "url": "https://www.consilium.europa.eu/en/meetings/calendar/",
-      "note": "수집 실패로 직전 확인 일정 유지. 원문 재확인 권고."
-    },
-    {
-      "date": "2026-11-27",
-      "title": "특별 유럽이사회",
-      "entity": "EU 이사회",
-      "country": "EU",
-      "category": "EU회의",
-      "source": "EU 이사회",
-      "url": "https://www.consilium.europa.eu/en/meetings/calendar/",
-      "note": "수집 실패로 직전 확인 일정 유지. 원문 재확인 권고."
-    },
     {
       "date": "2026-11-30",
       "title": "EU 교통·통신·에너지이사회",
@@ -758,7 +708,8 @@
       "country": "체코",
       "category": "통화정책",
       "source": "CNB",
-      "url": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/"
+      "url": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/",
+      "note": "수집 실패로 직전 확인 일정 유지. 원문 재확인 권고."
     },
     {
       "date": "2026-12-18",
