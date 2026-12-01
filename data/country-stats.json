@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-13T19:30:09+09:00",
+  "generatedAt": "2026-12-01T09:41:31+09:00",
   "status": {
     "worldBank:NY.GDP.MKTP.CD": "ok",
     "worldBank:NY.GDP.PCAP.CD": "ok",
@@ -45,16 +45,16 @@
     "ameco": {
       "name": "European Commission AMECO",
       "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
-      "vintage": "Spring 2026 (2026년 봄)",
-      "fileDate": "2026-06-02",
+      "vintage": "AMECO 파일일 2026-11-27",
+      "fileDate": "2026-11-27",
       "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음."
     },
     "imf": {
       "name": "IMF WEO (Datamapper)",
       "url": "https://www.imf.org/external/datamapper/api/v1/",
       "accessedAt": {
-        "NGDP_RPCH": "2026-11-13",
-        "PCPIPCH": "2026-11-13"
+        "NGDP_RPCH": "2026-12-01",
+        "PCPIPCH": "2026-12-01"
       },
       "note": "Datamapper API는 판(vintage) 필드를 제공하지 않음. CPI는 HICP와 정의 차이."
     }
@@ -88,7 +88,7 @@
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=DE"
       },
       "gdpGrowth": {
-        "value": 1.2,
+        "value": 1.1,
         "period": "2026-Q3",
         "series": [
           [
@@ -137,7 +137,7 @@
           ],
           [
             "2026-Q3",
-            1.2
+            1.1
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -155,7 +155,7 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
@@ -166,18 +166,18 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 0.6,
+              "value": 1.3,
               "kind": "forecast"
             },
             "2027": {
-              "value": 0.9,
+              "value": 1.0,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -192,14 +192,14 @@
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.7,
+              "value": 3.2,
               "kind": "forecast"
             }
           }
         }
       },
       "inflation": {
-        "value": 2.8,
+        "value": 2.9,
         "period": "2026-10",
         "series": [
           [
@@ -288,7 +288,7 @@
           ],
           [
             "2026-10",
-            2.8
+            2.9
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -392,7 +392,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -544,7 +544,7 @@
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=FR"
       },
       "gdpGrowth": {
-        "value": -0.1,
+        "value": -0.2,
         "period": "2026-Q3",
         "series": [
           [
@@ -585,7 +585,7 @@
           ],
           [
             "2026-Q1",
-            0.8
+            0.7
           ],
           [
             "2026-Q2",
@@ -593,7 +593,7 @@
           ],
           [
             "2026-Q3",
-            -0.1
+            -0.2
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -611,7 +611,7 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
@@ -622,18 +622,18 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 0.8,
+              "value": 0.4,
               "kind": "forecast"
             },
             "2027": {
-              "value": 1.1,
+              "value": 0.6,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -644,18 +644,18 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 2.4,
+              "value": 2.6,
               "kind": "forecast"
             },
             "2027": {
-              "value": 1.8,
+              "value": 2.9,
               "kind": "forecast"
             }
           }
         }
       },
       "inflation": {
-        "value": 3.8,
+        "value": 3.7,
         "period": "2026-10",
         "series": [
           [
@@ -744,7 +744,7 @@
           ],
           [
             "2026-10",
-            3.8
+            3.7
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -848,7 +848,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -1067,18 +1067,18 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 1.4,
+              "value": 1.2,
               "kind": "actual"
             },
             "2026": {
-              "value": 0.7,
+              "value": 1.3,
               "kind": "forecast"
             },
             "2027": {
@@ -1088,8 +1088,8 @@
           }
         },
         "inflation": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-11-13)",
-          "vintage": "조회일 2026-11-13 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
+          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
           "indicator": "PCPIPCH",
           "basis": "CPI 연평균 상승률 (%) · HICP와 정의 차이",
@@ -1176,6 +1176,50 @@
         "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=GB",
         "series": [
           [
+            "2014",
+            6.398
+          ],
+          [
+            "2015",
+            5.552
+          ],
+          [
+            "2016",
+            4.909
+          ],
+          [
+            "2017",
+            4.501
+          ],
+          [
+            "2018",
+            4.145
+          ],
+          [
+            "2019",
+            3.657
+          ],
+          [
+            "2020",
+            4.472
+          ],
+          [
+            "2021",
+            4.864
+          ],
+          [
+            "2022",
+            3.768
+          ],
+          [
+            "2023",
+            4.025
+          ],
+          [
+            "2024",
+            4.361
+          ],
+          [
             "2025",
             4.746
           ]
@@ -1185,7 +1229,7 @@
       },
       "policyRate": {
         "value": 4.0,
-        "date": "2026-11-09",
+        "date": "2026-11-23",
         "unit": "%",
         "source": "BIS",
         "basis": "자국 중앙은행",
@@ -1404,44 +1448,44 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 0.5,
+              "value": 0.6,
               "kind": "actual"
             },
             "2026": {
-              "value": 0.5,
+              "value": 1.0,
               "kind": "forecast"
             },
             "2027": {
-              "value": 0.6,
+              "value": 0.7,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 1.7,
+              "value": 1.6,
               "kind": "actual"
             },
             "2026": {
-              "value": 3.2,
+              "value": 3.4,
               "kind": "forecast"
             },
             "2027": {
-              "value": 1.8,
+              "value": 3.1,
               "kind": "forecast"
             }
           }
@@ -1641,7 +1685,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -1860,29 +1904,29 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 2.8,
+              "value": 2.6,
               "kind": "actual"
             },
             "2026": {
-              "value": 2.4,
+              "value": 2.6,
               "kind": "forecast"
             },
             "2027": {
-              "value": 1.9,
+              "value": 2.1,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -1893,11 +1937,11 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 3.0,
+              "value": 3.9,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.5,
+              "value": 3.3,
               "kind": "forecast"
             }
           }
@@ -2097,7 +2141,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -2316,29 +2360,29 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 1.8,
+              "value": 1.6,
               "kind": "actual"
             },
             "2026": {
-              "value": 1.0,
+              "value": 1.8,
               "kind": "forecast"
             },
             "2027": {
-              "value": 1.1,
+              "value": 1.5,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -2349,11 +2393,11 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 3.2,
+              "value": 3.0,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.5,
+              "value": 2.9,
               "kind": "forecast"
             }
           }
@@ -2459,7 +2503,7 @@
       },
       "unemployment": {
         "value": 4.0,
-        "period": "2026-09",
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -2544,6 +2588,10 @@
           [
             "2026-09",
             4.0
+          ],
+          [
+            "2026-10",
+            4.0
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -2553,7 +2601,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -2772,14 +2820,14 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 3.6,
+              "value": 3.8,
               "kind": "actual"
             },
             "2026": {
@@ -2787,14 +2835,14 @@
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.8,
+              "value": 2.7,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -2805,19 +2853,19 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 3.6,
+              "value": 3.3,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.9,
+              "value": 4.4,
               "kind": "forecast"
             }
           }
         }
       },
       "inflation": {
-        "value": 4.0,
-        "period": "2026-09",
+        "value": 3.7,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -2902,6 +2950,10 @@
           [
             "2026-09",
             4.0
+          ],
+          [
+            "2026-10",
+            3.7
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -3005,7 +3057,7 @@
       },
       "policyRate": {
         "value": 3.75,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "자국 중앙은행",
@@ -3224,14 +3276,14 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 1.0,
+              "value": 0.9,
               "kind": "actual"
             },
             "2026": {
@@ -3239,14 +3291,14 @@
               "kind": "forecast"
             },
             "2027": {
-              "value": 0.9,
+              "value": 0.8,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -3257,11 +3309,11 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 3.4,
+              "value": 3.6,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.6,
+              "value": 3.2,
               "kind": "forecast"
             }
           }
@@ -3461,7 +3513,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -3626,35 +3678,35 @@
           ],
           [
             "2024-Q2",
-            1.5
+            1.4
           ],
           [
             "2024-Q3",
-            0.8
+            0.7
           ],
           [
             "2024-Q4",
-            3.6
+            3.7
           ],
           [
             "2025-Q1",
-            0.1
+            0.4
           ],
           [
             "2025-Q2",
-            2.2
+            2.4
           ],
           [
             "2025-Q3",
-            2.2
+            2.4
           ],
           [
             "2025-Q4",
-            2.0
+            2.1
           ],
           [
             "2026-Q1",
-            2.3
+            2.2
           ],
           [
             "2026-Q2",
@@ -3680,18 +3732,18 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 1.5,
+              "value": 1.4,
               "kind": "actual"
             },
             "2026": {
-              "value": 1.8,
+              "value": 2.8,
               "kind": "forecast"
             },
             "2027": {
@@ -3702,7 +3754,7 @@
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -3713,19 +3765,19 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 1.5,
+              "value": 1.3,
               "kind": "forecast"
             },
             "2027": {
-              "value": 1.8,
+              "value": 2.8,
               "kind": "forecast"
             }
           }
         }
       },
       "inflation": {
-        "value": 1.0,
-        "period": "2026-09",
+        "value": 0.6,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -3810,6 +3862,10 @@
           [
             "2026-09",
             1.0
+          ],
+          [
+            "2026-10",
+            0.6
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -3818,8 +3874,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 8.6,
-        "period": "2026-09",
+        "value": 8.2,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -3859,7 +3915,7 @@
           ],
           [
             "2025-10",
-            9.3
+            9.4
           ],
           [
             "2025-11",
@@ -3879,7 +3935,7 @@
           ],
           [
             "2026-03",
-            9.3
+            9.2
           ],
           [
             "2026-04",
@@ -3903,7 +3959,11 @@
           ],
           [
             "2026-09",
-            8.6
+            8.5
+          ],
+          [
+            "2026-10",
+            8.2
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -3912,8 +3972,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table"
       },
       "policyRate": {
-        "value": 1.75,
-        "date": "2026-11-10",
+        "value": 2.0,
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "자국 중앙은행",
@@ -4066,12 +4126,8 @@
       },
       "gdpGrowth": {
         "value": 2.6,
-        "period": "2026-Q2",
+        "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q3",
-            0.5
-          ],
           [
             "2023-Q4",
             0.9
@@ -4086,7 +4142,7 @@
           ],
           [
             "2024-Q3",
-            1.9
+            2.0
           ],
           [
             "2024-Q4",
@@ -4110,10 +4166,14 @@
           ],
           [
             "2026-Q1",
-            0.7
+            0.6
           ],
           [
             "2026-Q2",
+            2.3
+          ],
+          [
+            "2026-Q3",
             2.6
           ]
         ],
@@ -4132,7 +4192,7 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
@@ -4143,18 +4203,18 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 1.1,
+              "value": 1.7,
               "kind": "forecast"
             },
             "2027": {
-              "value": 1.3,
+              "value": 1.5,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -4169,15 +4229,15 @@
               "kind": "forecast"
             },
             "2027": {
-              "value": 0.7,
+              "value": 1.0,
               "kind": "forecast"
             }
           }
         }
       },
       "inflation": {
-        "value": 1.2,
-        "period": "2026-09",
+        "value": 1.6,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -4262,6 +4322,10 @@
           [
             "2026-09",
             1.2
+          ],
+          [
+            "2026-10",
+            1.6
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -4353,7 +4417,7 @@
       },
       "policyRate": {
         "value": 0.0,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "자국 중앙은행",
@@ -4572,29 +4636,29 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 0.6,
+              "value": 0.7,
               "kind": "actual"
             },
             "2026": {
-              "value": 0.6,
+              "value": 0.8,
               "kind": "forecast"
             },
             "2027": {
-              "value": 0.9,
+              "value": 1.2,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -4605,11 +4669,11 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 3.0,
+              "value": 3.1,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.5,
+              "value": 2.9,
               "kind": "forecast"
             }
           }
@@ -4809,7 +4873,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -5028,7 +5092,7 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
@@ -5043,14 +5107,14 @@
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.4,
+              "value": 2.5,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -5061,7 +5125,7 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 2.7,
+              "value": 2.1,
               "kind": "forecast"
             },
             "2027": {
@@ -5072,8 +5136,8 @@
         }
       },
       "inflation": {
-        "value": 2.2,
-        "period": "2026-09",
+        "value": 2.1,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -5158,6 +5222,10 @@
           [
             "2026-09",
             2.2
+          ],
+          [
+            "2026-10",
+            2.1
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -5261,7 +5329,7 @@
       },
       "policyRate": {
         "value": 4.0,
-        "date": "2026-11-09",
+        "date": "2026-11-23",
         "unit": "%",
         "source": "BIS",
         "basis": "자국 중앙은행",
@@ -5480,14 +5548,14 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 0.5,
+              "value": 0.7,
               "kind": "actual"
             },
             "2026": {
@@ -5495,14 +5563,14 @@
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.1,
+              "value": 2.8,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -5513,19 +5581,19 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 3.2,
+              "value": 2.2,
               "kind": "forecast"
             },
             "2027": {
-              "value": 3.1,
+              "value": 3.4,
               "kind": "forecast"
             }
           }
         }
       },
       "inflation": {
-        "value": 2.1,
-        "period": "2026-09",
+        "value": 2.4,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -5610,6 +5678,10 @@
           [
             "2026-09",
             2.1
+          ],
+          [
+            "2026-10",
+            2.4
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -5713,7 +5785,7 @@
       },
       "policyRate": {
         "value": 5.5,
-        "date": "2026-11-04",
+        "date": "2026-11-18",
         "unit": "%",
         "source": "BIS",
         "basis": "자국 중앙은행",
@@ -5932,14 +6004,14 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 0.8,
+              "value": 0.9,
               "kind": "actual"
             },
             "2026": {
@@ -5947,14 +6019,14 @@
               "kind": "forecast"
             },
             "2027": {
-              "value": 1.5,
+              "value": 1.6,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -5965,7 +6037,7 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 4.3,
+              "value": 3.8,
               "kind": "forecast"
             },
             "2027": {
@@ -6169,7 +6241,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -6387,8 +6459,8 @@
       },
       "outlook": {
         "gdp": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-11-13)",
-          "vintage": "조회일 2026-11-13 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
+          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH",
           "indicator": "NGDP_RPCH",
           "basis": "실질 GDP 전년비 (%)",
@@ -6408,8 +6480,8 @@
           }
         },
         "inflation": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-11-13)",
-          "vintage": "조회일 2026-11-13 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
+          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
           "indicator": "PCPIPCH",
           "basis": "CPI 연평균 상승률 (%) · HICP와 정의 차이",
@@ -6430,8 +6502,8 @@
         }
       },
       "inflation": {
-        "value": 6.5,
-        "period": "2026-09",
+        "value": 7.0,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -6516,6 +6588,10 @@
           [
             "2026-09",
             6.5
+          ],
+          [
+            "2026-10",
+            7.0
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -6619,7 +6695,7 @@
       },
       "policyRate": {
         "value": 6.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "자국 중앙은행",
@@ -6771,13 +6847,9 @@
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=DK"
       },
       "gdpGrowth": {
-        "value": 5.7,
-        "period": "2026-Q2",
+        "value": 3.2,
+        "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q3",
-            -1.2
-          ],
           [
             "2023-Q4",
             2.1
@@ -6788,7 +6860,7 @@
           ],
           [
             "2024-Q2",
-            4.2
+            4.3
           ],
           [
             "2024-Q3",
@@ -6804,11 +6876,11 @@
           ],
           [
             "2025-Q2",
-            2.9
+            3.0
           ],
           [
             "2025-Q3",
-            4.6
+            4.5
           ],
           [
             "2025-Q4",
@@ -6816,11 +6888,15 @@
           ],
           [
             "2026-Q1",
-            6.4
+            5.7
           ],
           [
             "2026-Q2",
-            5.7
+            4.8
+          ],
+          [
+            "2026-Q3",
+            3.2
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -6838,29 +6914,29 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 2.9,
+              "value": 3.5,
               "kind": "actual"
             },
             "2026": {
-              "value": 1.9,
+              "value": 4.5,
               "kind": "forecast"
             },
             "2027": {
-              "value": 1.8,
+              "value": 2.0,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -6871,11 +6947,11 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 1.8,
+              "value": 1.7,
               "kind": "forecast"
             },
             "2027": {
-              "value": 1.9,
+              "value": 2.7,
               "kind": "forecast"
             }
           }
@@ -6883,7 +6959,7 @@
       },
       "inflation": {
         "value": 2.1,
-        "period": "2026-09",
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -6967,6 +7043,10 @@
           ],
           [
             "2026-09",
+            2.1
+          ],
+          [
+            "2026-10",
             2.1
           ]
         ],
@@ -7071,7 +7151,7 @@
       },
       "policyRate": {
         "value": 2.1,
-        "date": "2026-11-10",
+        "date": "2026-11-23",
         "unit": "%",
         "source": "BIS",
         "basis": "자국 중앙은행",
@@ -7223,7 +7303,7 @@
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=FI"
       },
       "gdpGrowth": {
-        "value": 2.1,
+        "value": 1.5,
         "period": "2026-Q3",
         "series": [
           [
@@ -7268,11 +7348,11 @@
           ],
           [
             "2026-Q2",
-            1.5
+            1.2
           ],
           [
             "2026-Q3",
-            2.1
+            1.5
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -7290,29 +7370,29 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 0.2,
+              "value": 0.8,
               "kind": "actual"
             },
             "2026": {
-              "value": 0.8,
+              "value": 1.6,
               "kind": "forecast"
             },
             "2027": {
-              "value": 1.4,
+              "value": 1.6,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -7323,18 +7403,18 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 2.4,
+              "value": 2.5,
               "kind": "forecast"
             },
             "2027": {
-              "value": 1.9,
+              "value": 2.3,
               "kind": "forecast"
             }
           }
         }
       },
       "inflation": {
-        "value": 3.4,
+        "value": 3.2,
         "period": "2026-10",
         "series": [
           [
@@ -7423,7 +7503,7 @@
           ],
           [
             "2026-10",
-            3.4
+            3.2
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -7432,8 +7512,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 11.0,
-        "period": "2026-09",
+        "value": 10.6,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -7505,7 +7585,7 @@
           ],
           [
             "2026-06",
-            10.2
+            10.3
           ],
           [
             "2026-07",
@@ -7518,6 +7598,10 @@
           [
             "2026-09",
             11.0
+          ],
+          [
+            "2026-10",
+            10.6
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -7527,7 +7611,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -7746,7 +7830,7 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
@@ -7761,14 +7845,14 @@
               "kind": "forecast"
             },
             "2027": {
-              "value": 1.0,
+              "value": 1.5,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -7779,19 +7863,19 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 3.2,
+              "value": 3.1,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.5,
+              "value": 2.6,
               "kind": "forecast"
             }
           }
         }
       },
       "inflation": {
-        "value": 3.4,
-        "period": "2026-09",
+        "value": 3.5,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -7876,6 +7960,10 @@
           [
             "2026-09",
             3.4
+          ],
+          [
+            "2026-10",
+            3.5
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -7979,7 +8067,7 @@
       },
       "policyRate": {
         "value": 4.5,
-        "date": "2026-11-05",
+        "date": "2026-11-19",
         "unit": "%",
         "source": "BIS",
         "basis": "자국 중앙은행",
@@ -8198,29 +8286,29 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 12.3,
+              "value": 8.0,
               "kind": "actual"
             },
             "2026": {
-              "value": -1.2,
+              "value": -0.4,
               "kind": "forecast"
             },
             "2027": {
-              "value": 3.4,
+              "value": 3.9,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -8231,18 +8319,18 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 3.5,
+              "value": 3.4,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.6,
+              "value": 3.1,
               "kind": "forecast"
             }
           }
         }
       },
       "inflation": {
-        "value": 4.0,
+        "value": 4.2,
         "period": "2026-10",
         "series": [
           [
@@ -8331,7 +8419,7 @@
           ],
           [
             "2026-10",
-            4.0
+            4.2
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -8439,7 +8527,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -8658,7 +8746,7 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
@@ -8669,18 +8757,18 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 1.7,
+              "value": 2.3,
               "kind": "forecast"
             },
             "2027": {
-              "value": 1.8,
+              "value": 1.9,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -8691,11 +8779,11 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 3.0,
+              "value": 3.2,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.3,
+              "value": 3.0,
               "kind": "forecast"
             }
           }
@@ -8895,7 +8983,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -9114,7 +9202,7 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
@@ -9129,14 +9217,14 @@
               "kind": "forecast"
             },
             "2027": {
-              "value": 1.6,
+              "value": 1.5,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -9147,18 +9235,18 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 3.7,
+              "value": 4.1,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.4,
+              "value": 3.2,
               "kind": "forecast"
             }
           }
         }
       },
       "inflation": {
-        "value": 5.6,
+        "value": 5.7,
         "period": "2026-10",
         "series": [
           [
@@ -9247,7 +9335,7 @@
           ],
           [
             "2026-10",
-            5.6
+            5.7
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -9351,7 +9439,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -9570,29 +9658,29 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 3.1,
+              "value": 3.0,
               "kind": "actual"
             },
             "2026": {
-              "value": 2.5,
+              "value": 2.7,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.2,
+              "value": 2.1,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -9603,18 +9691,18 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 4.2,
+              "value": 4.6,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.6,
+              "value": 3.9,
               "kind": "forecast"
             }
           }
         }
       },
       "inflation": {
-        "value": 6.0,
+        "value": 5.9,
         "period": "2026-10",
         "series": [
           [
@@ -9703,7 +9791,7 @@
           ],
           [
             "2026-10",
-            6.0
+            5.9
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -9807,7 +9895,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -9959,13 +10047,9 @@
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=HR"
       },
       "gdpGrowth": {
-        "value": 1.7,
-        "period": "2026-Q2",
+        "value": 2.9,
+        "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q3",
-            2.8
-          ],
           [
             "2023-Q4",
             6.0
@@ -9996,7 +10080,7 @@
           ],
           [
             "2025-Q3",
-            3.3
+            3.2
           ],
           [
             "2025-Q4",
@@ -10004,11 +10088,15 @@
           ],
           [
             "2026-Q1",
-            2.3
+            2.4
           ],
           [
             "2026-Q2",
             1.7
+          ],
+          [
+            "2026-Q3",
+            2.9
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -10026,29 +10114,29 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 3.4,
+              "value": 3.5,
               "kind": "actual"
             },
             "2026": {
-              "value": 2.7,
+              "value": 2.1,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.5,
+              "value": 2.4,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -10059,11 +10147,11 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 4.6,
+              "value": 4.2,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.7,
+              "value": 3.0,
               "kind": "forecast"
             }
           }
@@ -10263,7 +10351,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -10415,13 +10503,9 @@
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=SI"
       },
       "gdpGrowth": {
-        "value": 4.9,
-        "period": "2026-Q2",
+        "value": 3.4,
+        "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q3",
-            3.0
-          ],
           [
             "2023-Q4",
             3.2
@@ -10448,11 +10532,11 @@
           ],
           [
             "2025-Q2",
-            1.2
+            1.1
           ],
           [
             "2025-Q3",
-            2.2
+            2.3
           ],
           [
             "2025-Q4",
@@ -10460,11 +10544,15 @@
           ],
           [
             "2026-Q1",
-            3.4
+            3.3
           ],
           [
             "2026-Q2",
-            4.9
+            4.6
+          ],
+          [
+            "2026-Q3",
+            3.4
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -10482,29 +10570,29 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 1.1,
+              "value": 1.5,
               "kind": "actual"
             },
             "2026": {
-              "value": 1.9,
+              "value": 3.9,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.3,
+              "value": 2.9,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -10515,11 +10603,11 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 3.5,
+              "value": 3.4,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.5,
+              "value": 2.4,
               "kind": "forecast"
             }
           }
@@ -10719,7 +10807,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -10938,29 +11026,29 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 2.0,
+              "value": 2.1,
               "kind": "actual"
             },
             "2026": {
-              "value": 2.8,
+              "value": 9.4,
               "kind": "forecast"
             },
             "2027": {
-              "value": 3.9,
+              "value": 7.9,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -10971,19 +11059,19 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 4.1,
+              "value": 3.3,
               "kind": "forecast"
             },
             "2027": {
-              "value": 3.9,
+              "value": 4.2,
               "kind": "forecast"
             }
           }
         }
       },
       "inflation": {
-        "value": 4.2,
-        "period": "2026-09",
+        "value": 4.5,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -11068,6 +11156,10 @@
           [
             "2026-09",
             4.2
+          ],
+          [
+            "2026-10",
+            4.5
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -11083,6 +11175,50 @@
         "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=RS",
         "series": [
           [
+            "2014",
+            19.223
+          ],
+          [
+            "2015",
+            17.66
+          ],
+          [
+            "2016",
+            15.257
+          ],
+          [
+            "2017",
+            13.477
+          ],
+          [
+            "2018",
+            12.733
+          ],
+          [
+            "2019",
+            10.395
+          ],
+          [
+            "2020",
+            9.011
+          ],
+          [
+            "2021",
+            9.843
+          ],
+          [
+            "2022",
+            8.439
+          ],
+          [
+            "2023",
+            8.268
+          ],
+          [
+            "2024",
+            7.24
+          ],
+          [
             "2025",
             7.123
           ]
@@ -11091,8 +11227,8 @@
         "basis": "연간(ILO 모형추정)"
       },
       "policyRate": {
-        "value": 5.75,
-        "date": "2026-10-30",
+        "value": 6.0,
+        "date": "2026-11-12",
         "unit": "%",
         "source": "BIS",
         "basis": "자국 중앙은행",
@@ -11311,29 +11447,29 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 2.9,
+              "value": 3.0,
               "kind": "actual"
             },
             "2026": {
-              "value": 3.0,
+              "value": 2.7,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.1,
+              "value": 2.2,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -11344,11 +11480,11 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 4.4,
+              "value": 5.1,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.7,
+              "value": 3.3,
               "kind": "forecast"
             }
           }
@@ -11548,7 +11684,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -11767,29 +11903,29 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 2.1,
+              "value": 2.2,
               "kind": "actual"
             },
             "2026": {
-              "value": 1.4,
+              "value": 2.6,
               "kind": "forecast"
             },
             "2027": {
-              "value": 1.6,
+              "value": 1.8,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -11800,18 +11936,18 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 3.6,
+              "value": 3.2,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.2,
+              "value": 3.6,
               "kind": "forecast"
             }
           }
         }
       },
       "inflation": {
-        "value": 3.0,
+        "value": 3.1,
         "period": "2026-10",
         "series": [
           [
@@ -11900,7 +12036,7 @@
           ],
           [
             "2026-10",
-            3.0
+            3.1
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -12004,7 +12140,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -12223,29 +12359,29 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 0.6,
+              "value": 1.3,
               "kind": "actual"
             },
             "2026": {
-              "value": 1.6,
+              "value": 2.2,
               "kind": "forecast"
             },
             "2027": {
-              "value": 1.7,
+              "value": 2.1,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -12256,11 +12392,11 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 4.4,
+              "value": 3.1,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.9,
+              "value": 3.6,
               "kind": "forecast"
             }
           }
@@ -12460,7 +12596,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -12679,29 +12815,29 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 0.6,
+              "value": 1.4,
               "kind": "actual"
             },
             "2026": {
-              "value": 1.6,
+              "value": 1.3,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.0,
+              "value": 1.8,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -12712,11 +12848,11 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 2.7,
+              "value": 3.7,
               "kind": "forecast"
             },
             "2027": {
-              "value": 1.8,
+              "value": 2.5,
               "kind": "forecast"
             }
           }
@@ -12916,7 +13052,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -13135,29 +13271,29 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 3.8,
+              "value": 4.8,
               "kind": "actual"
             },
             "2026": {
-              "value": 2.3,
+              "value": 3.4,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.7,
+              "value": 3.0,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -13168,11 +13304,11 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 3.6,
+              "value": 3.9,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.2,
+              "value": 2.9,
               "kind": "forecast"
             }
           }
@@ -13372,7 +13508,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -13524,16 +13660,12 @@
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=MT"
       },
       "gdpGrowth": {
-        "value": 5.0,
-        "period": "2026-Q2",
+        "value": 5.5,
+        "period": "2026-Q3",
         "series": [
           [
-            "2023-Q3",
-            7.7
-          ],
-          [
             "2023-Q4",
-            7.0
+            7.1
           ],
           [
             "2024-Q1",
@@ -13541,19 +13673,19 @@
           ],
           [
             "2024-Q2",
-            7.1
+            7.2
           ],
           [
             "2024-Q3",
-            4.0
+            4.1
           ],
           [
             "2024-Q4",
-            2.9
+            2.8
           ],
           [
             "2025-Q1",
-            3.8
+            3.9
           ],
           [
             "2025-Q2",
@@ -13561,19 +13693,23 @@
           ],
           [
             "2025-Q3",
-            4.7
-          ],
-          [
-            "2025-Q4",
-            6.2
-          ],
-          [
-            "2026-Q1",
             4.6
           ],
           [
+            "2025-Q4",
+            6.4
+          ],
+          [
+            "2026-Q1",
+            4.8
+          ],
+          [
             "2026-Q2",
-            5.0
+            5.4
+          ],
+          [
+            "2026-Q3",
+            5.5
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -13591,29 +13727,29 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 4.0,
+              "value": 4.7,
               "kind": "actual"
             },
             "2026": {
-              "value": 3.7,
+              "value": 3.9,
               "kind": "forecast"
             },
             "2027": {
-              "value": 3.6,
+              "value": 3.5,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -13624,11 +13760,11 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 2.7,
+              "value": 2.5,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.3,
+              "value": 3.0,
               "kind": "forecast"
             }
           }
@@ -13828,7 +13964,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로지역(ECB)",
@@ -14047,29 +14183,29 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 1.3,
+              "value": 1.1,
               "kind": "actual"
             },
             "2026": {
-              "value": 1.7,
+              "value": 1.5,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.4,
+              "value": 2.0,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -14080,19 +14216,19 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 5.0,
+              "value": 5.2,
               "kind": "forecast"
             },
             "2027": {
-              "value": 3.6,
+              "value": 3.7,
               "kind": "forecast"
             }
           }
         }
       },
       "inflation": {
-        "value": 5.4,
-        "period": "2026-09",
+        "value": 5.7,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -14177,6 +14313,10 @@
           [
             "2026-09",
             5.4
+          ],
+          [
+            "2026-10",
+            5.7
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -14280,7 +14420,7 @@
       },
       "policyRate": {
         "value": 8.0,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "자국 중앙은행",
@@ -14499,18 +14639,18 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 3.8,
+              "value": 3.7,
               "kind": "actual"
             },
             "2026": {
-              "value": 3.3,
+              "value": 3.4,
               "kind": "forecast"
             },
             "2027": {
@@ -14520,8 +14660,8 @@
           }
         },
         "inflation": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-11-13)",
-          "vintage": "조회일 2026-11-13 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
+          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
           "indicator": "PCPIPCH",
           "basis": "CPI 연평균 상승률 (%) · HICP와 정의 차이",
@@ -14542,8 +14682,8 @@
         }
       },
       "inflation": {
-        "value": 2.7,
-        "period": "2026-09",
+        "value": 3.5,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -14628,6 +14768,10 @@
           [
             "2026-09",
             2.7
+          ],
+          [
+            "2026-10",
+            3.5
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -14642,6 +14786,50 @@
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=AL",
         "series": [
+          [
+            "2014",
+            18.055
+          ],
+          [
+            "2015",
+            17.193
+          ],
+          [
+            "2016",
+            15.418
+          ],
+          [
+            "2017",
+            13.616
+          ],
+          [
+            "2018",
+            12.304
+          ],
+          [
+            "2019",
+            11.466
+          ],
+          [
+            "2020",
+            11.639
+          ],
+          [
+            "2021",
+            11.474
+          ],
+          [
+            "2022",
+            10.785
+          ],
+          [
+            "2023",
+            10.669
+          ],
+          [
+            "2024",
+            10.689
+          ],
           [
             "2025",
             10.926
@@ -14770,7 +14958,7 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
@@ -14781,18 +14969,18 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 3.2,
+              "value": 3.5,
               "kind": "forecast"
             },
             "2027": {
-              "value": 3.1,
+              "value": 3.4,
               "kind": "forecast"
             }
           }
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -14803,19 +14991,19 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 4.4,
+              "value": 3.7,
               "kind": "forecast"
             },
             "2027": {
-              "value": 3.1,
+              "value": 3.3,
               "kind": "forecast"
             }
           }
         }
       },
       "inflation": {
-        "value": 3.5,
-        "period": "2026-09",
+        "value": 4.0,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -14900,6 +15088,10 @@
           [
             "2026-09",
             3.5
+          ],
+          [
+            "2026-10",
+            4.0
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -15003,7 +15195,7 @@
       },
       "policyRate": {
         "value": 4.25,
-        "date": "2026-11-10",
+        "date": "2026-11-20",
         "unit": "%",
         "source": "BIS",
         "basis": "자국 중앙은행",
@@ -15221,8 +15413,8 @@
       },
       "outlook": {
         "gdp": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-11-13)",
-          "vintage": "조회일 2026-11-13 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
+          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH",
           "indicator": "NGDP_RPCH",
           "basis": "실질 GDP 전년비 (%)",
@@ -15242,8 +15434,8 @@
           }
         },
         "inflation": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-11-13)",
-          "vintage": "조회일 2026-11-13 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
+          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
           "indicator": "PCPIPCH",
           "basis": "CPI 연평균 상승률 (%) · HICP와 정의 차이",
@@ -15532,18 +15724,18 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 2.7,
+              "value": 3.3,
               "kind": "actual"
             },
             "2026": {
-              "value": 2.8,
+              "value": 3.1,
               "kind": "forecast"
             },
             "2027": {
@@ -15553,8 +15745,8 @@
           }
         },
         "inflation": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-11-13)",
-          "vintage": "조회일 2026-11-13 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
+          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
           "indicator": "PCPIPCH",
           "basis": "CPI 연평균 상승률 (%) · HICP와 정의 차이",
@@ -15575,8 +15767,8 @@
         }
       },
       "inflation": {
-        "value": 5.5,
-        "period": "2026-09",
+        "value": 5.9,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -15661,6 +15853,10 @@
           [
             "2026-09",
             5.5
+          ],
+          [
+            "2026-10",
+            5.9
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -15676,6 +15872,50 @@
         "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=ME",
         "series": [
           [
+            "2014",
+            18.054
+          ],
+          [
+            "2015",
+            17.555
+          ],
+          [
+            "2016",
+            17.732
+          ],
+          [
+            "2017",
+            16.082
+          ],
+          [
+            "2018",
+            15.19
+          ],
+          [
+            "2019",
+            15.128
+          ],
+          [
+            "2020",
+            17.878
+          ],
+          [
+            "2021",
+            16.543
+          ],
+          [
+            "2022",
+            14.851
+          ],
+          [
+            "2023",
+            13.146
+          ],
+          [
+            "2024",
+            13.206
+          ],
+          [
             "2025",
             13.572
           ]
@@ -15685,7 +15925,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로 사용국(ECB 금리)",
@@ -15903,8 +16143,8 @@
       },
       "outlook": {
         "gdp": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-11-13)",
-          "vintage": "조회일 2026-11-13 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
+          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH",
           "indicator": "NGDP_RPCH",
           "basis": "실질 GDP 전년비 (%)",
@@ -15924,8 +16164,8 @@
           }
         },
         "inflation": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-11-13)",
-          "vintage": "조회일 2026-11-13 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
+          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
           "indicator": "PCPIPCH",
           "basis": "CPI 연평균 상승률 (%) · HICP와 정의 차이",
@@ -15946,8 +16186,8 @@
         }
       },
       "inflation": {
-        "value": 7.8,
-        "period": "2026-09",
+        "value": 7.1,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -16032,6 +16272,10 @@
           [
             "2026-09",
             7.8
+          ],
+          [
+            "2026-10",
+            7.1
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -16047,7 +16291,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로 사용국(ECB 금리)",
@@ -16252,8 +16496,8 @@
       },
       "outlook": {
         "gdp": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-11-13)",
-          "vintage": "조회일 2026-11-13 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
+          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH",
           "indicator": "NGDP_RPCH",
           "basis": "실질 GDP 전년비 (%)",
@@ -16273,8 +16517,8 @@
           }
         },
         "inflation": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-11-13)",
-          "vintage": "조회일 2026-11-13 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
+          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
           "indicator": "PCPIPCH",
           "basis": "CPI 연평균 상승률 (%) · HICP와 정의 차이",
@@ -16308,7 +16552,7 @@
       },
       "policyRate": {
         "value": 0.0,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "스위스 프랑 사용국(SNB 금리)",
@@ -16562,7 +16806,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로 사용국(ECB 금리)",
@@ -16768,8 +17012,8 @@
       },
       "outlook": {
         "gdp": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-11-13)",
-          "vintage": "조회일 2026-11-13 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
+          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH",
           "indicator": "NGDP_RPCH",
           "basis": "실질 GDP 전년비 (%)",
@@ -16789,8 +17033,8 @@
           }
         },
         "inflation": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-11-13)",
-          "vintage": "조회일 2026-11-13 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
+          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
           "indicator": "PCPIPCH",
           "basis": "CPI 연평균 상승률 (%) · HICP와 정의 차이",
@@ -16824,7 +17068,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로 사용국(ECB 금리)",
@@ -17039,8 +17283,8 @@
       },
       "outlook": {
         "gdp": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-11-13)",
-          "vintage": "조회일 2026-11-13 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
+          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH",
           "indicator": "NGDP_RPCH",
           "basis": "실질 GDP 전년비 (%)",
@@ -17060,8 +17304,8 @@
           }
         },
         "inflation": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-11-13)",
-          "vintage": "조회일 2026-11-13 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
+          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
           "indicator": "PCPIPCH",
           "basis": "CPI 연평균 상승률 (%) · HICP와 정의 차이",
@@ -17148,7 +17392,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로 사용국(ECB 금리)",
@@ -17356,7 +17600,7 @@
       },
       "policyRate": {
         "value": 2.5,
-        "date": "2026-11-10",
+        "date": "2026-11-24",
         "unit": "%",
         "source": "BIS",
         "basis": "유로 사용국(ECB 금리)",
@@ -17483,18 +17727,18 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 1.5,
+              "value": 1.4,
               "kind": "actual"
             },
             "2026": {
-              "value": 1.1,
+              "value": 1.4,
               "kind": "forecast"
             },
             "2027": {
@@ -17505,7 +17749,7 @@
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -17516,11 +17760,11 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 3.1,
+              "value": 3.3,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.4,
+              "value": 3.2,
               "kind": "forecast"
             }
           }
@@ -17533,18 +17777,18 @@
       "outlook": {
         "gdp": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "OVGD",
           "basis": "실질 GDP 전년비 (%)",
           "note": "AMECO 수준 계열로 전년비 계산. 공표 표와 끝자리 반올림이 다를 수 있음.",
           "values": {
             "2025": {
-              "value": 1.4,
+              "value": 1.2,
               "kind": "actual"
             },
             "2026": {
-              "value": 0.9,
+              "value": 1.2,
               "kind": "forecast"
             },
             "2027": {
@@ -17555,7 +17799,7 @@
         },
         "inflation": {
           "source": "European Commission AMECO",
-          "vintage": "Spring 2026 (2026년 봄)",
+          "vintage": "AMECO 파일일 2026-11-27",
           "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip",
           "indicator": "ZCPIH",
           "basis": "HICP 연평균 전년비 (%) · 2015=100 지수",
@@ -17566,11 +17810,11 @@
               "kind": "actual"
             },
             "2026": {
-              "value": 3.0,
+              "value": 3.2,
               "kind": "forecast"
             },
             "2027": {
-              "value": 2.3,
+              "value": 3.1,
               "kind": "forecast"
             }
           }
@@ -17578,5 +17822,5 @@
       }
     }
   ],
-  "outlookGeneratedAt": "2026-11-13T19:35:21+09:00"
+  "outlookGeneratedAt": "2026-12-01T09:41:35+09:00"
 }
