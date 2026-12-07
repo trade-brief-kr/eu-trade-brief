@@ -1,8 +1,8 @@
 window.CALENDAR_DATA = {
-  "generatedAt": "2026-11-30T09:57:39+09:00",
-  "asOf": "2026-11-30",
-  "start": "2026-11-30",
-  "end": "2027-01-04",
+  "generatedAt": "2026-12-07T09:53:18+09:00",
+  "asOf": "2026-12-07",
+  "start": "2026-12-07",
+  "end": "2027-01-11",
   "sources": [
     {
       "id": "ecb",
@@ -124,6 +124,10 @@ window.CALENDAR_DATA = {
         },
         {
           "url": "https://www.snb.ch/public/ical/event/en/be8daba2-d482-4bfc-8b98-192a1a568f99.ics",
+          "status": "ok"
+        },
+        {
+          "url": "https://www.snb.ch/public/ical/event/en/e630bfff-26eb-42c8-be05-72a95ff48cea.ics",
           "status": "ok"
         },
         {
@@ -333,10 +337,6 @@ window.CALENDAR_DATA = {
         {
           "url": "https://www.snb.ch/public/ical/event/en/23570c90-eb14-4cac-8e51-7d7e0e204649.ics",
           "status": "ok"
-        },
-        {
-          "url": "https://www.snb.ch/public/ical/event/en/cc1213bf-322c-44a8-b522-b81f2c869e55.ics",
-          "status": "ok"
         }
       ]
     },
@@ -388,17 +388,14 @@ window.CALENDAR_DATA = {
       ]
     },
     "cnb": {
-      "ok": false,
+      "ok": true,
       "count": 1,
-      "message": "부분 실패 · 확인 일정 1건",
+      "message": "수집 성공 · 기간 내 1건",
       "attempts": [
         {
           "url": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/",
-          "status": "실패(TimeoutError)"
+          "status": "ok"
         }
-      ],
-      "errors": [
-        "TimeoutError"
       ]
     },
     "mnb": {
@@ -414,8 +411,8 @@ window.CALENDAR_DATA = {
     },
     "consilium": {
       "ok": false,
-      "count": 13,
-      "message": "부분 실패 · 확인 일정 13건",
+      "count": 7,
+      "message": "부분 실패 · 확인 일정 7건",
       "attempts": [
         {
           "url": "https://www.consilium.europa.eu/en/meetings/calendar/",
@@ -426,11 +423,11 @@ window.CALENDAR_DATA = {
           "status": "실패(HTTP 403)"
         },
         {
-          "url": "https://irish-presidency.consilium.europa.eu/api/events/?StartDate=2026-11-30&EndDate=2026-12-31&Types=271842c3-2535-4f5a-a049-bcdab2758865%2C800bbdac-845d-492c-876b-8cf61e9b195a%2C6b7901c5-1094-4713-add8-3364400eee98%2Ccffca3a4-ef72-4f31-8713-560fb82753fb&page=1",
+          "url": "https://irish-presidency.consilium.europa.eu/api/events/?StartDate=2026-12-07&EndDate=2026-12-31&Types=271842c3-2535-4f5a-a049-bcdab2758865%2C800bbdac-845d-492c-876b-8cf61e9b195a%2C6b7901c5-1094-4713-add8-3364400eee98%2Ccffca3a4-ef72-4f31-8713-560fb82753fb&page=1",
           "status": "ok"
         },
         {
-          "url": "https://irish-presidency.consilium.europa.eu/api/events/?StartDate=2026-11-30&EndDate=2026-12-31&Types=271842c3-2535-4f5a-a049-bcdab2758865%2C800bbdac-845d-492c-876b-8cf61e9b195a%2C6b7901c5-1094-4713-add8-3364400eee98%2Ccffca3a4-ef72-4f31-8713-560fb82753fb&page=2",
+          "url": "https://irish-presidency.consilium.europa.eu/api/events/?StartDate=2026-12-07&EndDate=2026-12-31&Types=271842c3-2535-4f5a-a049-bcdab2758865%2C800bbdac-845d-492c-876b-8cf61e9b195a%2C6b7901c5-1094-4713-add8-3364400eee98%2Ccffca3a4-ef72-4f31-8713-560fb82753fb&page=2",
           "status": "ok"
         }
       ],
@@ -440,96 +437,6 @@ window.CALENDAR_DATA = {
     }
   },
   "events": [
-    {
-      "date": "2026-11-30",
-      "title": "EU 교통·통신·에너지이사회",
-      "entity": "EU 이사회",
-      "country": "EU",
-      "category": "EU회의",
-      "source": "EU 이사회",
-      "url": "https://irish-presidency.consilium.europa.eu/en/events/transport-telecommunications-and-energy-council-transport-3011/"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "EU 외교이사회(통상)",
-      "entity": "EU 이사회",
-      "country": "EU",
-      "category": "통상",
-      "source": "EU 이사회",
-      "url": "https://irish-presidency.consilium.europa.eu/en/events/foreign-affairs-council-trade-3011/"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "EU 교통·통신·에너지이사회",
-      "entity": "EU 이사회",
-      "country": "EU",
-      "category": "EU회의",
-      "source": "EU 이사회",
-      "url": "https://irish-presidency.consilium.europa.eu/en/events/transport-telecommunications-and-energy-council-telecommunications-112/"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "EU 외교이사회",
-      "entity": "EU 이사회",
-      "country": "EU",
-      "category": "EU회의",
-      "source": "EU 이사회",
-      "url": "https://irish-presidency.consilium.europa.eu/en/events/foreign-affairs-council-development-112/"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "유로지역 HICP 물가 속보 발표",
-      "entity": "Eurostat",
-      "country": "EU",
-      "category": "통계발표",
-      "source": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "EU·유로지역 실업률 발표",
-      "entity": "Eurostat",
-      "country": "EU",
-      "category": "통계발표",
-      "source": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "EU 경쟁력이사회",
-      "entity": "EU 이사회",
-      "country": "EU",
-      "category": "EU회의",
-      "source": "EU 이사회",
-      "url": "https://irish-presidency.consilium.europa.eu/en/events/competitiveness-council-internal-market-and-industry-312/"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "EU·유로지역 산업생산자물가 발표",
-      "entity": "Eurostat",
-      "country": "EU",
-      "category": "통계발표",
-      "source": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "EU 경쟁력이사회",
-      "entity": "EU 이사회",
-      "country": "EU",
-      "category": "EU회의",
-      "source": "EU 이사회",
-      "url": "https://irish-presidency.consilium.europa.eu/en/events/competitiveness-council-research-and-space-412/"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "EU·유로지역 소매판매 발표",
-      "entity": "Eurostat",
-      "country": "EU",
-      "category": "통계발표",
-      "source": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar"
-    },
     {
       "date": "2026-12-07",
       "title": "EU·유로지역 GDP·고용 발표",
@@ -708,8 +615,7 @@ window.CALENDAR_DATA = {
       "country": "체코",
       "category": "통화정책",
       "source": "CNB",
-      "url": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/",
-      "note": "수집 실패로 직전 확인 일정 유지. 원문 재확인 권고."
+      "url": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/"
     },
     {
       "date": "2026-12-18",
@@ -719,6 +625,42 @@ window.CALENDAR_DATA = {
       "category": "EU회의",
       "source": "EU 이사회",
       "url": "https://irish-presidency.consilium.europa.eu/en/events/european-council-17-1812/"
+    },
+    {
+      "date": "2027-01-06",
+      "title": "유로지역 HICP 물가 속보 발표",
+      "entity": "Eurostat",
+      "country": "EU",
+      "category": "통계발표",
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar"
+    },
+    {
+      "date": "2027-01-07",
+      "title": "EU·유로지역 산업생산자물가 발표",
+      "entity": "Eurostat",
+      "country": "EU",
+      "category": "통계발표",
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar"
+    },
+    {
+      "date": "2027-01-07",
+      "title": "EU·유로지역 실업률 발표",
+      "entity": "Eurostat",
+      "country": "EU",
+      "category": "통계발표",
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar"
+    },
+    {
+      "date": "2027-01-08",
+      "title": "EU·유로지역 소매판매 발표",
+      "entity": "Eurostat",
+      "country": "EU",
+      "category": "통계발표",
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar"
     }
   ]
 };
