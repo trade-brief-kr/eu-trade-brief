@@ -1,8 +1,8 @@
 window.CALENDAR_DATA = {
-  "generatedAt": "2026-12-07T09:53:18+09:00",
-  "asOf": "2026-12-07",
-  "start": "2026-12-07",
-  "end": "2027-01-11",
+  "generatedAt": "2026-12-14T09:57:26+09:00",
+  "asOf": "2026-12-14",
+  "start": "2026-12-14",
+  "end": "2027-01-18",
   "sources": [
     {
       "id": "ecb",
@@ -69,8 +69,8 @@ window.CALENDAR_DATA = {
     },
     "eurostat": {
       "ok": true,
-      "count": 8,
-      "message": "수집 성공 · 기간 내 8건",
+      "count": 9,
+      "message": "수집 성공 · 기간 내 9건",
       "attempts": [
         {
           "url": "https://ec.europa.eu/eurostat/o/calendars/eventsIcal?theme=0&category=2",
@@ -91,19 +91,11 @@ window.CALENDAR_DATA = {
     },
     "snb": {
       "ok": true,
-      "count": 2,
-      "message": "수집 성공 · 기간 내 2건",
+      "count": 0,
+      "message": "수집 성공 · 기간 내 0건",
       "attempts": [
         {
           "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
-          "status": "ok"
-        },
-        {
-          "url": "https://www.snb.ch/public/ical/event/en/34ef205a-a8b1-4397-b949-5674a79b2580.ics",
-          "status": "ok"
-        },
-        {
-          "url": "https://www.snb.ch/public/ical/event/en/51310b56-0dc5-4b2f-8f51-bdcdc8ca724a.ics",
           "status": "ok"
         },
         {
@@ -307,6 +299,10 @@ window.CALENDAR_DATA = {
           "status": "ok"
         },
         {
+          "url": "https://www.snb.ch/public/ical/event/en/7cda6ea1-a1e7-49c7-b636-e8b342d33167.ics",
+          "status": "ok"
+        },
+        {
           "url": "https://www.snb.ch/public/ical/event/en/f3e60e00-a1be-45eb-ab27-ec05b8331052.ics",
           "status": "ok"
         },
@@ -337,6 +333,10 @@ window.CALENDAR_DATA = {
         {
           "url": "https://www.snb.ch/public/ical/event/en/23570c90-eb14-4cac-8e51-7d7e0e204649.ics",
           "status": "ok"
+        },
+        {
+          "url": "https://www.snb.ch/public/ical/event/en/cc1213bf-322c-44a8-b522-b81f2c869e55.ics",
+          "status": "ok"
         }
       ]
     },
@@ -353,8 +353,8 @@ window.CALENDAR_DATA = {
     },
     "norges": {
       "ok": false,
-      "count": 1,
-      "message": "부분 실패 · 확인 일정 1건",
+      "count": 2,
+      "message": "부분 실패 · 확인 일정 2건",
       "attempts": [
         {
           "url": "https://www.norges-bank.no/en/topics/Monetary-policy/Monetary-policy-meetings/",
@@ -388,14 +388,17 @@ window.CALENDAR_DATA = {
       ]
     },
     "cnb": {
-      "ok": true,
+      "ok": false,
       "count": 1,
-      "message": "수집 성공 · 기간 내 1건",
+      "message": "부분 실패 · 확인 일정 1건",
       "attempts": [
         {
           "url": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/",
-          "status": "ok"
+          "status": "실패([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029))"
         }
+      ],
+      "errors": [
+        "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)"
       ]
     },
     "mnb": {
@@ -411,8 +414,8 @@ window.CALENDAR_DATA = {
     },
     "consilium": {
       "ok": false,
-      "count": 7,
-      "message": "부분 실패 · 확인 일정 7건",
+      "count": 4,
+      "message": "부분 실패 · 확인 일정 4건",
       "attempts": [
         {
           "url": "https://www.consilium.europa.eu/en/meetings/calendar/",
@@ -423,12 +426,8 @@ window.CALENDAR_DATA = {
           "status": "실패(HTTP 403)"
         },
         {
-          "url": "https://irish-presidency.consilium.europa.eu/api/events/?StartDate=2026-12-07&EndDate=2026-12-31&Types=271842c3-2535-4f5a-a049-bcdab2758865%2C800bbdac-845d-492c-876b-8cf61e9b195a%2C6b7901c5-1094-4713-add8-3364400eee98%2Ccffca3a4-ef72-4f31-8713-560fb82753fb&page=1",
-          "status": "ok"
-        },
-        {
-          "url": "https://irish-presidency.consilium.europa.eu/api/events/?StartDate=2026-12-07&EndDate=2026-12-31&Types=271842c3-2535-4f5a-a049-bcdab2758865%2C800bbdac-845d-492c-876b-8cf61e9b195a%2C6b7901c5-1094-4713-add8-3364400eee98%2Ccffca3a4-ef72-4f31-8713-560fb82753fb&page=2",
-          "status": "ok"
+          "url": "https://irish-presidency.consilium.europa.eu/api/events/?StartDate=2026-12-14&EndDate=2026-12-31&Types=271842c3-2535-4f5a-a049-bcdab2758865%2C800bbdac-845d-492c-876b-8cf61e9b195a%2C6b7901c5-1094-4713-add8-3364400eee98%2Ccffca3a4-ef72-4f31-8713-560fb82753fb&page=1",
+          "status": "실패(HTTP 403)"
         }
       ],
       "errors": [
@@ -438,67 +437,14 @@ window.CALENDAR_DATA = {
   },
   "events": [
     {
-      "date": "2026-12-07",
-      "title": "EU·유로지역 GDP·고용 발표",
-      "entity": "Eurostat",
-      "country": "EU",
-      "category": "통계발표",
-      "source": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "EU 교통·통신·에너지이사회",
-      "entity": "EU 이사회",
-      "country": "EU",
-      "category": "EU회의",
-      "source": "EU 이사회",
-      "url": "https://irish-presidency.consilium.europa.eu/en/events/transport-telecommunications-and-energy-council-energy-1012/"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "유로그룹 회의",
-      "entity": "EU 이사회",
-      "country": "EU",
-      "category": "EU회의",
-      "source": "EU 이사회",
-      "url": "https://irish-presidency.consilium.europa.eu/en/events/eurogroup-1012/"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "SNB 통화정책 결정 발표",
-      "entity": "SNB",
-      "country": "스위스",
-      "category": "통화정책",
-      "source": "SNB",
-      "url": "https://www.snb.ch/public/ical/event/en/34ef205a-a8b1-4397-b949-5674a79b2580.ics"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "SNB 통화정책 평가·결정 발표",
-      "entity": "SNB",
-      "country": "스위스",
-      "category": "통화정책",
-      "source": "SNB",
-      "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "EU 경제·재무이사회(ECOFIN)",
-      "entity": "EU 이사회",
-      "country": "EU",
-      "category": "EU회의",
-      "source": "EU 이사회",
-      "url": "https://irish-presidency.consilium.europa.eu/en/events/economic-and-financial-affairs-council-1112/"
-    },
-    {
       "date": "2026-12-14",
       "title": "EU 외교이사회",
       "entity": "EU 이사회",
       "country": "EU",
       "category": "EU회의",
       "source": "EU 이사회",
-      "url": "https://irish-presidency.consilium.europa.eu/en/events/foreign-affairs-council-1412/"
+      "url": "https://irish-presidency.consilium.europa.eu/en/events/foreign-affairs-council-1412/",
+      "note": "수집 실패로 직전 확인 일정 유지. 원문 재확인 권고."
     },
     {
       "date": "2026-12-15",
@@ -507,7 +453,8 @@ window.CALENDAR_DATA = {
       "country": "EU",
       "category": "EU회의",
       "source": "EU 이사회",
-      "url": "https://irish-presidency.consilium.europa.eu/en/events/general-affairs-council-1512/"
+      "url": "https://irish-presidency.consilium.europa.eu/en/events/general-affairs-council-1512/",
+      "note": "수집 실패로 직전 확인 일정 유지. 원문 재확인 권고."
     },
     {
       "date": "2026-12-15",
@@ -588,7 +535,8 @@ window.CALENDAR_DATA = {
       "country": "EU",
       "category": "EU회의",
       "source": "EU 이사회",
-      "url": "https://irish-presidency.consilium.europa.eu/en/events/european-council-17-1812/"
+      "url": "https://irish-presidency.consilium.europa.eu/en/events/european-council-17-1812/",
+      "note": "수집 실패로 직전 확인 일정 유지. 원문 재확인 권고."
     },
     {
       "date": "2026-12-17",
@@ -615,7 +563,8 @@ window.CALENDAR_DATA = {
       "country": "체코",
       "category": "통화정책",
       "source": "CNB",
-      "url": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/"
+      "url": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/",
+      "note": "수집 실패로 직전 확인 일정 유지. 원문 재확인 권고."
     },
     {
       "date": "2026-12-18",
@@ -624,7 +573,8 @@ window.CALENDAR_DATA = {
       "country": "EU",
       "category": "EU회의",
       "source": "EU 이사회",
-      "url": "https://irish-presidency.consilium.europa.eu/en/events/european-council-17-1812/"
+      "url": "https://irish-presidency.consilium.europa.eu/en/events/european-council-17-1812/",
+      "note": "수집 실패로 직전 확인 일정 유지. 원문 재확인 권고."
     },
     {
       "date": "2027-01-06",
@@ -656,6 +606,33 @@ window.CALENDAR_DATA = {
     {
       "date": "2027-01-08",
       "title": "EU·유로지역 소매판매 발표",
+      "entity": "Eurostat",
+      "country": "EU",
+      "category": "통계발표",
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar"
+    },
+    {
+      "date": "2027-01-14",
+      "title": "EU·유로지역 산업생산 발표",
+      "entity": "Eurostat",
+      "country": "EU",
+      "category": "통계발표",
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar"
+    },
+    {
+      "date": "2027-01-14",
+      "title": "Norges Bank 통화정책 결정 발표",
+      "entity": "Norges Bank",
+      "country": "노르웨이",
+      "category": "통화정책",
+      "source": "Norges Bank",
+      "url": "https://www.norges-bank.no/en/news-events/calendar/"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "EU·유로지역 상품무역 발표",
       "entity": "Eurostat",
       "country": "EU",
       "category": "통계발표",
