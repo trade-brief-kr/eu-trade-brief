@@ -1,48 +1,46 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T16:39:29+09:00",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T16:50:25+09:00",
   "coverage": "최근 24시간 보도 중심",
   "topIssues": [
     {
-      "text": "유럽의회 3개 위원회, 자동차 공공조달·보조금 지원 시 배터리를 제외한 부품의 75%를 유럽산으로 쓰도록 하되 일부 조항에서 한국산·일본산도 유럽산으로 인정하는 산업가속화법안 의결. 최종 채택까지 본회의 표결과 EU 이사회와의 협상 등 절차가 남은 상태",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/14/meps-back-made-in-europe-car-rules-despite-chinese-retaliation-threats",
-      "date": "2026-12-14",
+      "text": "유럽의회, 2035년 신규 등록 승용차의 평균 이산화탄소 배출량 감축 목표를 2021년 대비 100%에서 95%로 낮추는 내용의 협상안 채택. 제조사별 평균 배출량 산정 시 유럽산 소형 전기차 1대를 1.4대로 인정하는 방안 포함",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/leurocamera-allenta-la-stretta-sulle-emissioni-auto-piu-flessibilita_7c1e4490-0890-48ad-bc74-be7919bc5f0c.html",
+      "date": "2026-12-15",
+      "countries": []
+    },
+    {
+      "text": "EU 집행위, 재생원료를 쓰는 제조사의 폐기물 수거·처리 분담금을 낮추고 생산자책임재활용제도(EPR) 등록·신고 절차를 온라인 단일 창구로 통합하는 순환경제법안 제안",
+      "source": "Europa Press",
+      "url": "https://www.europapress.es/economia/noticia-bruselas-busca-frenar-modelo-usar-tirar-incentivos-reciclaje-productos-segunda-mano-20261215153307.html",
+      "date": "2026-12-15",
+      "countries": []
+    },
+    {
+      "text": "유럽의회, 다른 회원국에 연간 1톤 미만의 포장재를 공급하는 EU 역내 생산자의 현지 대리인 지정 의무를 유예하는 개정안 가결. 분담금 납부 의무는 유지되며 개정안은 회원국 승인 절차를 거칠 예정",
+      "source": "Europa Press",
+      "url": "https://www.europapress.es/economia/noticia-eurocamara-avala-reducir-burocracia-pequenas-empresas-gestion-residuos-envases-20261215170025.html",
+      "date": "2026-12-15",
+      "countries": []
+    },
+    {
+      "text": "EU 집행위, 알고리즘이 근로자 해고나 중징계 여부를 결정하지 못하도록 하고 근무시간 외 업무 연락에 응하지 않을 권리를 보장하는 지침안 제안",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20262441",
+      "date": "2026-12-15",
+      "countries": []
+    },
+    {
+      "text": "유럽의회, 파블로 에르난데스 데 코스의 유럽중앙은행(ECB) 차기 총재 임명안을 찬성 477표·반대 89표·기권 37표로 지지하고 집행이사 후보 2명의 임명안에도 찬성",
+      "source": "EL PAÍS",
+      "url": "https://elpais.com/economia/2026-12-15/el-parlamento-europeo-respalda-con-una-solida-mayoria-el-nombramiento-de-hernandez-de-cos-para-la-presidencia-del-bce.html",
+      "date": "2026-12-15",
       "countries": [
-        "영국",
-        "스위스",
-        "노르웨이",
-        "아이슬란드",
-        "리히텐슈타인"
+        "독일",
+        "프랑스",
+        "스페인"
       ]
-    },
-    {
-      "text": "EU 회원국, 금융 제재 강화와 러시아 ‘그림자 선단’ 제재 대상 확대, 우크라이나 전쟁에 참여한 러시아인의 비자 발급 금지를 담은 제22차 대러 제재안에 정치적 합의",
-      "source": "tagesschau",
-      "url": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html",
-      "date": "2026-12-14",
-      "countries": []
-    },
-    {
-      "text": "EU 집행위, 남미공동시장(메르코수르)과의 잠정무역협정 첫 점검에서 민감 농산물 수입으로 인한 EU 생산자의 심각한 피해나 피해 우려를 뒷받침할 증거가 없다고 평가",
-      "source": "ΡΙΚ",
-      "url": "https://news.rik.cy/article/2026/12/14/komision-khoris-sobares-epiptoseis-ste-georgia-oi-eisagoges-apo-mercosur/",
-      "date": "2026-12-14",
-      "countries": []
-    },
-    {
-      "text": "코스타 유럽이사회 상임의장, 16일 정상회의에서 단일시장 통합 추진 상황을 점검하고 유럽중앙은행(ECB) 차기 총재와 집행이사 2명의 임명안 채택을 제안할 계획",
-      "source": "European Council",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/",
-      "date": "2026-12-14",
-      "countries": []
-    },
-    {
-      "text": "EU 이사회, 인신매매·마약 밀매 등 역외 조직범죄에 연루된 개인과 단체의 자금을 동결하고 EU 내 개인·기업의 자금 제공을 금지할 수 있는 제재 체계 신설. 발표 시점까지 지정된 제재 대상은 없음",
-      "source": "Council of the European Union",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu/",
-      "date": "2026-12-14",
-      "countries": []
     }
   ],
   "countryNews": [
@@ -50,30 +48,27 @@
       "country": "독일",
       "items": [
         {
-          "title": "이포경제연구소, 올해·내년 성장률 전망 하향",
+          "title": "12월 ZEW 경기기대지수 24.0으로 하락",
           "category": "경제동향",
           "korea": false,
           "bullets": [
             {
-              "text": "이포경제연구소, 독일 경제성장률 전망치를 올해 1.4%에서 1.2%로, 내년 1.2%에서 1.1%로 하향 조정",
-              "source": "tagesschau",
-              "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html",
-              "date": "2026-12-14"
-            },
-            {
-              "text": "높은 에너지 가격과 소비 부진을 하향 조정의 원인으로 지목하고 재정정책과 해외 수요가 경기 회복을 뒷받침한다고 평가"
+              "text": "유럽경제연구센터(ZEW)가 금융 전문가를 대상으로 조사한 독일 경기기대지수는 전월보다 11.6포인트 하락해 시장 전망치 31.0을 하회",
+              "source": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/konjunktur/zew-prognose-fuer-konjunktur-sinkt-staerker-als-erwartet/100277937.html",
+              "date": "2026-12-15"
             }
           ]
         },
         {
-          "title": "하파크로이트, 이스라엘 선사 짐 인수 제안 수정",
+          "title": "폭스바겐 노사, 2차 단체교섭 결렬",
           "category": "산업동향",
           "korea": false,
           "bullets": [
             {
-              "text": "하파크로이트, 이스라엘 측이 소유할 신설 선사 뉴짐의 운항 선박을 16척에서 25척으로 늘리고 이 중 12척은 뉴짐이 직접 보유하는 방안 제시",
-              "source": "NDR",
-              "url": "https://www.ndr.de/nachrichten/hamburg/uebernahme-der-reederei-zim-hapag-lloyd-bessert-angebot-erneut-nach%2Ckurzehh-5170.html ; rewritten summary of https://www.ndr.de/nachrichten/hamburg/hamburg-und-bund-buergen-fuer-hapag-lloyd-bei-uebernahme-von-ZIM,zim-100.html",
+              "text": "금속노조에 따르면 사측은 주 35시간 근무제 대신 추가 보수 없이 주 40시간까지 일하거나 임금을 줄여 주 28시간 근무하는 방안 제시",
+              "source": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/vw-volkswagen-tarifrunde-nach-drei-stunden-gespraech-ergebnislos-beendet/100278110.html",
               "date": "2026-12-15"
             }
           ]
@@ -84,31 +79,28 @@
       "country": "프랑스",
       "items": [
         {
-          "title": "하원, 내각 불신임안 4건 부결로 예산안 일부 통과",
-          "category": "정책·규제",
+          "title": "민간 139개 업종 임금협상 돌입, 7개 업종 합의",
+          "category": "경제동향",
           "korea": false,
           "bullets": [
             {
-              "text": "야권이 제출한 내각 불신임안 4건이 모두 가결 정족수 288표에 미달하면서 사회보장 재정법안 2부와 국가예산안 1부 통과",
-              "source": "Le Figaro",
-              "url": "https://www.lefigaro.fr/elections/presidentielles/budget-de-la-secu-le-gouvernement-echappe-a-une-nouvelle-motion-de-censure-20261214",
-              "date": "2026-12-14"
+              "text": "노동부에 따르면 일반 부문 업종의 약 80%가 임금협상을 시작했으며 의원급 의료기관과 약국 노사는 최저임금에 미달하던 일부 직급의 임금표 조정에 합의",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/16/negociations-salariales-jean-pierre-farandou-et-le-patronat-saluent-une-dynamique-les-syndicats-attendent-qu-elle-se-concretise_6822145_3234.html",
+              "date": "2026-12-16"
             }
           ]
         },
         {
-          "title": "엔지, 가스 저장 자회사 지분 30% 매각 합의",
-          "category": "에너지",
+          "title": "경쟁당국, 온라인 광고시장 지배력 남용한 메타에 과징금",
+          "category": "정책·규제",
           "korea": false,
           "bullets": [
             {
-              "text": "엔지, 스토렌지 프랑스의 기업가치를 49억 유로로 평가해 프랑스 예금공탁공사에 지분 30%를 매각하되 단독 지배권은 유지",
+              "text": "프랑스 경쟁당국은 광고 검증업체 애드룩스가 2022년 제기한 사건에서 메타의 시장지배적 지위 남용을 인정하고 과징금 2억 7,500만 유로 부과",
               "source": "Le Figaro",
-              "url": "https://www.lefigaro.fr/flash-eco/engie-cede-30-de-storengy-france-valorise-a-4-9-milliards-d-euros-a-la-caisse-des-depots-20261214",
-              "date": "2026-12-14"
-            },
-            {
-              "text": "2027년 상반기 말까지 거래를 마무리하고 부채를 13억 유로 줄일 수 있을 것으로 전망"
+              "url": "https://www.lefigaro.fr/medias/meta-sanctionne-a-hauteur-de-275-millions-d-euros-dans-une-affaire-l-opposant-a-une-petite-entreprise-francaise-20261215",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -118,28 +110,28 @@
       "country": "영국",
       "items": [
         {
-          "title": "BP, 북해 석유·가스 사업 최대 36억 달러에 매각 합의",
-          "category": "에너지",
+          "title": "8~10월 실업률 4.7%로 상승, 실질임금 제자리",
+          "category": "경제동향",
           "korea": false,
           "bullets": [
             {
-              "text": "BP, 영국 세리카에너지에 북해 유전·가스전 사업을 넘기기로 합의하면서 60여 년 만에 영국 북해에서 철수할 예정",
+              "text": "통계청에 따르면 실업률은 7~9월보다 0.1%포인트 상승하고 상여금 포함 총임금의 전년 동기 대비 상승률은 3.6%에서 3.3%로 둔화",
               "source": "The Guardian",
-              "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
-              "date": "2026-12-14"
+              "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
+              "date": "2026-12-15"
             }
           ]
         },
         {
-          "title": "경쟁당국, 넥스파이버의 20억 파운드 규모 네톰니아 인수 불허",
-          "category": "정책·규제",
+          "title": "아스트라제네카, 미국 리듬 파마슈티컬스 인수 합의",
+          "category": "산업동향",
           "korea": false,
           "bullets": [
             {
-              "text": "경쟁시장청, 넥스파이버와 네톰니아의 광통신망이 겹쳐 인수 시 초고속인터넷 도매시장 경쟁이 크게 약화할 것으로 판단",
+              "text": "희귀 비만 치료제 개발사 리듬에 현금 101억 달러를 우선 지급하고 목표 달성 여부에 따라 최대 11억 달러를 추가 지급하는 조건",
               "source": "The Guardian",
-              "url": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
-              "date": "2026-12-14"
+              "url": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -149,31 +141,28 @@
       "country": "이탈리아",
       "items": [
         {
-          "title": "혁신기업 투자 세제 혜택, 2031년까지 연장 승인",
-          "category": "정책·규제",
+          "title": "직원 10명 이상 기업의 AI 도입률 29.5%로 상승",
+          "category": "산업동향",
           "korea": false,
           "bullets": [
             {
-              "text": "EU 집행위, 스타트업과 혁신 중소기업에 대한 지분 투자액의 30%만큼 세제 혜택을 주는 이탈리아 제도의 6년 연장안(2026~2031년) 승인",
+              "text": "통계청 조사에서 올해 인공지능을 활용하는 기업 비중이 전년 16.4%에서 13.1%포인트 상승했으며 EU 27개국 평균은 32.5% 기록",
               "source": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/via-libera-ue-a-390-milioni-di-aiuti-italiani-per-start-up-e-pmi-innovative_423545be-f17d-456c-b0a7-3560bb54274c.html",
-              "date": "2026-12-14"
-            },
-            {
-              "text": "연장 기간 지원 규모는 총 3억 9,000만 유로로, 이탈리아 정부는 혁신 초기기업에 지원을 집중하기 위해 기업과 투자자 자격 요건 강화"
+              "url": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/15/istat-raddoppia-per-il-terzo-anno-ladozione-dellia-nelle-imprese_3e07f2fc-6d50-4347-96bc-ec62cf74efd9.html",
+              "date": "2026-12-15"
             }
           ]
         },
         {
-          "title": "기업 12월 채용 계획 35만 3,000명",
-          "category": "경제동향",
+          "title": "올해 세라믹 타일 수출 1.2% 증가 추산",
+          "category": "대외교역",
           "korea": false,
           "bullets": [
             {
-              "text": "이탈리아 상공회의소연합 조사에서 12월 채용 예정 인원은 전년 동월 대비 0.9% 늘고 관광·외식·유통업이 약 13만 명을 차지",
+              "text": "세라믹산업협회 잠정 집계에서 수출은 3억 540만㎡로 늘고 내수 판매는 3.4% 줄어 전체 판매량은 전년 대비 0.2% 증가한 3억 8,800만㎡ 기록",
               "source": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/unioncamere-353mila-entrate-programmate-dalle-imprese-a-dicembre_0f845136-5d84-4af4-9565-eae1e50051ee.html",
-              "date": "2026-12-14"
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/industria-ceramica-stabile-nel-2026-export-12-sostiene-vendite_d766131a-3acc-43d3-b26f-8416d3d852ea.html",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -183,28 +172,28 @@
       "country": "스페인",
       "items": [
         {
-          "title": "인드라 자회사, EU와 위성·휴대전화 직접 통신용 주파수 협의",
-          "category": "산업동향",
+          "title": "과도정부, 내년 연금 3.5% 인상안 의결",
+          "category": "정책·규제",
           "korea": false,
           "bullets": [
             {
-              "text": "인드라의 자회사 히스파사트, 유럽에서 휴대전화를 위성에 직접 연결하는 서비스를 제공하기 위해 EU 집행위와 주파수 배분 방안 논의",
-              "source": "Cinco Días",
-              "url": "https://cincodias.elpais.com/companias/2026-12-15/indra-prepara-la-batalla-del-espacio-europeo-frente-a-elon-musk-para-dar-telefonia-por-satelite.html",
+              "text": "통계청이 11월 소비자물가 상승률을 속보치보다 0.1%포인트 낮은 4.0%로 확정한 가운데 국무회의에서 2027년 연금 인상안 승인",
+              "source": "EL PAÍS",
+              "url": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
               "date": "2026-12-15"
             }
           ]
         },
         {
-          "title": "과도정부, 2027년 연금 3.5% 인상안 의결 예정",
-          "category": "정책·규제",
+          "title": "이베르드롤라, 북해 해상풍력단지에서 영국 전력망에 송전 시작",
+          "category": "에너지",
           "korea": false,
           "bullets": [
             {
-              "text": "스페인 정부, 최근 12개월간 전년 동월 대비 물가상승률 평균을 반영한 연금 인상안을 15일 국무회의에서 승인할 예정",
-              "source": "El País",
-              "url": "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
-              "date": "2026-12-14"
+              "text": "40억 파운드를 투자하는 이스트앵글리아 3단지는 완공 시 설비용량 1,400㎿로 130만 가구 이상에 전력 공급 가능",
+              "source": "Europa Press",
+              "url": "https://www.europapress.es/economia/energia-medio-ambiente-00183/noticia-iberdrola-inicia-suministro-energia-red-britanica-megaparque-eolico-marino-east-anglia-20261215161544.html",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -214,18 +203,15 @@
       "country": "네덜란드",
       "items": [
         {
-          "title": "라보방크, 2027~2028년 10개 업종 중 9개 성장 전망",
-          "category": "경제동향",
+          "title": "에네코 등 내년 지역난방 요금 법정 상한까지 인상",
+          "category": "에너지",
           "korea": false,
           "bullets": [
             {
-              "text": "라보방크, 농업을 제외한 9개 업종의 성장을 전망하고 인공지능 수요에 힘입어 정보통신업이 2년 연속 가장 빠르게 성장할 것으로 예상",
-              "source": "NL Times",
-              "url": "https://nltimes.nl/2026/12/15/9-10-sectors-dutch-economy-expected-grow-2027-2028-except-agriculture",
+              "text": "에네코와 엔나튀를레이크가 내년 지역난방 요금을 법정 상한인 기가줄당 59.31유로로 책정해 사용량에 따라 내는 단가는 약 45% 상승",
+              "source": "NOS",
+              "url": "https://nos.nl/artikel/2644048-warmtenet-fors-duurder-aantal-bedrijven-voert-maximaal-toegestane-prijs-in",
               "date": "2026-12-15"
-            },
-            {
-              "text": "해외 수요에 힘입어 제조업은 2027년 2.5%, 2028년 1% 성장하고 도매업과 운송·창고업도 국제교역 확대의 수혜를 볼 것으로 전망"
             }
           ]
         }
@@ -235,18 +221,28 @@
       "country": "폴란드",
       "items": [
         {
-          "title": "10월 상품 수입 20.8% 증가로 무역적자 73억 즈워티",
-          "category": "대외교역",
+          "title": "11월 소비자물가 상승률 3.1%로 둔화",
+          "category": "경제동향",
           "korea": false,
           "bullets": [
             {
-              "text": "중앙은행 잠정 집계에서 10월 상품 수출은 전년 동월 대비 14.1% 늘어난 1,564억 즈워티, 수입은 20.8% 증가한 1,637억 즈워티 기록",
+              "text": "11월 소비자물가는 전월 대비 0.2% 하락했으며 전년 동월 대비 상승률은 10월 3.5%에서 0.4%포인트 하락해 통계청 속보치와 일치",
               "source": "Business Insider Polska",
-              "url": "https://businessinsider.com.pl/gospodarka/rekordowy-eksport-i-import-w-polsce-oto-bilans-platniczy-w-danych-nbp/sknwbey",
-              "date": "2026-12-14"
-            },
+              "url": "https://businessinsider.com.pl/gospodarka/inflacja-w-polsce-spadla-w-listopadzie-2026-r-tak-rosna-ceny/vjj9wxq",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "title": "신공항 여객터미널 기초공사 허가",
+          "category": "산업동향",
+          "korea": false,
+          "bullets": [
             {
-              "text": "경상수지는 지난해 10월 76억 즈워티 흑자에서 올해 10월 69억 즈워티 적자로 전환"
+              "text": "마조비에츠키에주가 포르트 폴스카 신공항 여객터미널과 보행 연결통로의 기초공사를 허가해 내년 1월 말뚝 공사 착수 예정",
+              "source": "Business Insider Polska",
+              "url": "https://businessinsider.com.pl/gospodarka/port-polska-rusza-z-budowa-terminala-kluczowa-formalnosc-wlasnie-zalatwiona/6r3gk1n",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -256,15 +252,15 @@
       "country": "벨기에",
       "items": [
         {
-          "title": "사회당, 연정 재협상 조건으로 부유층 부담 확대 요구",
-          "category": "정책·규제",
+          "title": "플란데런 신규 가정용 에너지 계약 요금 하락",
+          "category": "에너지",
           "korea": false,
           "bullets": [
             {
-              "text": "플란데런 사회당 보르위트의 코너 루소 대표, 연정 협상을 재개하려면 의료서비스 유지와 가계 구매력 보호, 부유층 부담 확대를 보장해야 한다고 강조",
+              "text": "12월 신규 계약 기준 평균 가구의 연간 예상 전기요금은 전월보다 43유로 낮은 1,503유로, 가스요금은 167유로 낮은 2,189유로로 하락",
               "source": "Business AM",
-              "url": "https://businessam.be/rousseau-sluit-verkiezingen-niet-uit-en-legt-de-verantwoordelijkheid-voor-de-mislukte-begrotingsonderhandelingen-bij-de-wever/",
-              "date": "2026-12-14"
+              "url": "https://businessam.be/energiefactuur-vlaamse-huishoudens-daalt-voor-het-eerst-in-zes-maanden/",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -274,15 +270,15 @@
       "country": "스웨덴",
       "items": [
         {
-          "title": "의료 인공지능 특허 중 치료계획 분야 특화도 1위",
+          "title": "11월 공동주택 건설비 전년 동월 대비 5.4% 상승",
           "category": "산업동향",
           "korea": false,
           "bullets": [
             {
-              "text": "스웨덴 특허등록청, 유럽특허청 조사에서 스웨덴이 방사선 치료 설계와 환자별 치료법 선택을 돕는 인공지능 분야 특허에 가장 특화된 국가로 나타났다고 발표",
-              "source": "Patent- och registreringsverket",
-              "url": "https://api.via.tt.se/pressmeddelande/4687844/svenska-innovatorer-i-topp-inom-ai-for-skraddarsydd-vard?lang=sv&publisherId=45876",
-              "date": "2026-12-14"
+              "text": "통계청에 따르면 공동주택 건설비는 전월 대비 0.8% 올랐으며 전기요금이 월간 상승분의 절반가량을 차지하고 건축자재 가격은 전년 동월 대비 6.6% 상승",
+              "source": "Byggföretagen",
+              "url": "https://api.via.tt.se/pressmeddelande/4690389/kraftigt-okade-el-och-materialkostnader-satter-press-pa-bostadsbyggarna?lang=sv&publisherId=2006823",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -292,15 +288,15 @@
       "country": "스위스",
       "items": [
         {
-          "title": "노조연맹, 내년 임금협상서 물가 보전분 평균 0.7% 확보",
-          "category": "경제동향",
+          "title": "미국 제약사 14곳, 스위스에서 연간 부가가치 72억 프랑 창출",
+          "category": "산업동향",
           "korea": false,
           "bullets": [
             {
-              "text": "노조연맹 트라바유스위스, 대다수 근로자가 평균 0.7%의 물가 보전 인상분을 확보했지만 건강보험료 등 생활비 상승을 따라잡기는 어렵다고 평가",
-              "source": "SRF",
-              "url": "https://www.srf.ch/news/wirtschaft/lohnrunde-2027-kaum-hoehere-realloehne-in-der-schweiz",
-              "date": "2026-12-14"
+              "text": "스위스·미국 상공회의소가 의뢰한 연구에 따르면 협력사와 임직원 소비까지 포함한 지난해 부가가치는 134억 프랑으로 스위스 GDP의 약 1.5%에 해당",
+              "source": "cash",
+              "url": "https://www.cash.ch/news/us-pharmafirmen-sind-wichtige-stutze-der-schweizer-wirtschaft-993034",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -310,15 +306,28 @@
       "country": "오스트리아",
       "items": [
         {
-          "title": "의회 예산처, 2030년까지 연금 지출 목표 32억 유로 초과 전망",
+          "title": "오스트리아항공, 내년 5월 빈~서울 직항 노선 신설 추진",
+          "category": "산업동향",
+          "korea": true,
+          "bullets": [
+            {
+              "text": "오스트리아항공은 당국의 최종 승인을 전제로 이르면 2027년 5월 3일부터 10월 초까지 빈과 서울을 주 5회 오가는 계절편 운항 계획 발표",
+              "source": "DER STANDARD",
+              "url": "https://www.derstandard.at/story/3000000354172/von-wien-nach-perth-und-seoul-aua-kuendigt-zwei-neue-destinationen-an",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "title": "유통업 노사, 내년 임금 평균 2.9% 인상 합의",
           "category": "경제동향",
           "korea": false,
           "bullets": [
             {
-              "text": "의회 예산처, 노후보장위원회 중기 전망을 토대로 2030년까지 누적 연금 지출이 정부 재정계획상 목표를 32억 유로 웃돌 것으로 추산",
+              "text": "도소매·자동차 판매업 노사가 다섯 차례 교섭 끝에 직원 약 42만 명과 견습생 1만 9,000명의 임금을 내년 1월 1일부터 인상하는 단체협약에 합의",
               "source": "ORF",
-              "url": "https://orf.at/stories/3451035/",
-              "date": "2026-12-14"
+              "url": "https://orf.at/stories/3451128",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -328,15 +337,28 @@
       "country": "체코",
       "items": [
         {
-          "title": "정부, 전력 다소비 기업에 전기요금 보전 승인",
+          "title": "내년부터 3.5톤 초과 차량 통행료 부과 구간 확대",
+          "category": "정책·규제",
+          "korea": false,
+          "bullets": [
+            {
+              "text": "내년 1월 1일부터 고속도로 D3·D11·D35 신설 구간 24.2㎞와 1급 도로 8.5㎞를 추가해 유료 구간 총연장 2,942㎞로 확대",
+              "source": "ČTK",
+              "url": "https://www.ceskenoviny.cz/zpravy/mytny-system-se-od-ledna-rozsiri-o-327-km-silnic-celkem-bude-na-2942-km/2915941",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "title": "16일부터 휘발유·경유 소매가격 상한 인하",
           "category": "에너지",
           "korea": false,
           "bullets": [
             {
-              "text": "체코 정부, 독일 사례를 참고해 에너지 집약 산업의 전기요금 부담을 덜어주는 방안을 승인하고 탄소배출권 경매 수익으로 재원 조달 예정",
-              "source": "iROZHLAS",
-              "url": "https://www.irozhlas.cz/ekonomika/srovnavame-krok-vlada-schvalila-kompenzace-za-drahou-elektrinu-pro-energeticky_2612141206_cen",
-              "date": "2026-12-14"
+              "text": "재무부는 휘발유 가격 상한을 리터당 0.23코루나 내린 39.13코루나로, 경유는 0.36코루나 내린 40.62코루나로 조정",
+              "source": "ČTK",
+              "url": "https://www.ceskenoviny.cz/zpravy/cenove-stropy-na-paliva-ve-stredu-opet-klesnou-benzin-se-priblizi-39-kcl/2915416",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -346,31 +368,15 @@
       "country": "헝가리",
       "items": [
         {
-          "title": "의회, GDP 대비 재정적자 4.9% 목표로 내년 예산안 가결",
-          "category": "정책·규제",
+          "title": "중앙은행, 연말 기준금리 5.5%로 동결",
+          "category": "경제동향",
           "korea": false,
           "bullets": [
             {
-              "text": "헝가리 의회, 국내총생산(GDP) 대비 재정적자 비율을 4.9%로 낮추는 2027년 예산안을 찬성 137표, 반대 48표로 가결",
+              "text": "헝가리 중앙은행 통화위원회는 11월 회의에서 위원 3명이 금리 인하에 찬성한 가운데 올해 마지막 회의에서 현행 금리 유지 결정",
               "source": "Portfolio",
-              "url": "https://www.portfolio.hu/gazdasag/20261214/megszavaztak-a-2027-es-koltsegvetest-ami-az-elso-es-kritikus-lepes-egy-hosszu-folyamatban-883488",
-              "date": "2026-12-14"
-            }
-          ]
-        },
-        {
-          "title": "미국 배터리 수입 조사에 헝가리 생산업체도 추가 관세 가능성",
-          "category": "대외교역",
-          "korea": true,
-          "bullets": [
-            {
-              "text": "미 상무부가 전기차·전력저장용 배터리와 부품 수입에 대한 국가안보 조사에 착수하면서 헝가리 생산업체에도 추가 관세나 수입쿼터가 적용될 가능성 제기",
-              "source": "Portfolio",
-              "url": "https://www.portfolio.hu/global/20261214/trump-kovetkezo-vamcsapasa-a-magyar-gazdasag-egyik-kulcsagazatat-is-elerheti-883552",
-              "date": "2026-12-14"
-            },
-            {
-              "text": "전지 셀·양극재·음극재·전해질·인버터도 조사 대상에 포함되며 한국 등 미국의 동맹국에 대한 사전 면제 조항은 없는 상황"
+              "url": "https://www.portfolio.hu/gazdasag/20261215/itt-az-mnb-kamatdontese-883802",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -380,28 +386,28 @@
       "country": "슬로바키아",
       "items": [
         {
-          "title": "경쟁당국, 제조·물류업체 노동시장 담합 혐의 심사 착수",
+          "title": "대통령, 전자송장 의무화 초기 제재 유예안 서명",
           "category": "정책·규제",
           "korea": false,
           "bullets": [
             {
-              "text": "슬로바키아 반독점청, 인력 채용을 두고 경쟁하는 제조·물류업체들이 민감한 영업정보를 교환하는 등 담합한 혐의로 3일 행정절차 개시",
-              "source": "Denník N",
-              "url": "https://dennikn.sk/minuta/5910298/",
-              "date": "2026-12-14"
+              "text": "내년 1월 1일 전자송장 발행·수취 의무를 예정대로 시행하되 상반기에는 송장 발행 기한과 일부 신고 기한을 넘겨도 과태료 부과 유예",
+              "source": "TASR",
+              "url": "https://www.teraz.sk/ekonomika/prezident-podpisal-novelu-zakona-o-dph/1015781-clanok.html",
+              "date": "2026-12-15"
             }
           ]
         },
         {
-          "title": "금속노조, 높은 에너지 비용에 산업 지원책 촉구",
-          "category": "에너지",
+          "title": "기업 지속가능성 공시 의무 대상 축소",
+          "category": "정책·규제",
           "korea": false,
           "bullets": [
             {
-              "text": "금속노조 코보, 높은 전력·가스 가격이 일자리와 임금, 신규 투자를 위협한다며 정부에 국내 산업 보호 대책 마련 요구",
-              "source": "Denník N",
-              "url": "https://dennikn.sk/minuta/5910540/",
-              "date": "2026-12-14"
+              "text": "대통령이 EU 지침 개정 내용을 반영한 회계법 개정안에 서명해 직전 회계연도 평균 전일제 환산 직원 수 1,000명 이하 기업의 정보 제공 범위 제한",
+              "source": "TASR",
+              "url": "https://www.teraz.sk/ekonomika/prezidentpovinne-vykazovanie-udajov-o/1015763-clanok.html",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -411,31 +417,18 @@
       "country": "루마니아",
       "items": [
         {
-          "title": "부쿠레슈티 지하철 4호선 전동차 12편성 도입 재원 확보",
-          "category": "산업동향",
+          "title": "재무부, 공공부문 임금 동결 등 내년 재정대책 초안 공개",
+          "category": "정책·규제",
           "korea": false,
           "bullets": [
             {
-              "text": "지하철 운영사 메트로렉스, 부쿠레슈티 북역과 스트러울레슈티를 잇는 4호선에 신형 전동차 12편성을 투입하기 위한 자금 지원 계약 체결",
-              "source": "AGERPRES",
-              "url": "https://agerpres.ro/economic/2026/12/14/metrorex-a-semnat-contractul-de-finantare-pentru-12-trenuri-de-metrou-de-generatie-noua-pentru-m4-ga--1622299",
-              "date": "2026-12-14"
+              "text": "공공부문 급여·수당을 올해 12월 수준으로 동결하고 일부 예외를 제외한 신규 채용을 중단하는 방안 등으로 내년 재정적자 약 88억 레이 감축 전망",
+              "source": "Digi Economic",
+              "url": "https://www.digi24.ro/digieconomic/financiar/guvernul-a-publicat-proiectul-ordonantei-trenulet-toate-masurile-fiscale-si-bugetare-pregatite-pentru-2027-131685",
+              "date": "2026-12-15"
             },
             {
-              "text": "부가가치세 포함 총사업비 1억 9,077만 3,000유로 중 1억 3,264만 7,000유로를 현대화기금에서 조달"
-            }
-          ]
-        },
-        {
-          "title": "피치, 원전 운영사 누클레아르엘렉트리카 신용등급 BBB- 유지",
-          "category": "에너지",
-          "korea": false,
-          "bullets": [
-            {
-              "text": "피치, 루마니아 정부의 지원 가능성을 반영해 독자 신용도보다 한 단계 높은 장기 발행자 등급을 유지하고 국가 신용등급에 연동해 전망을 ‘부정적’으로 평가",
-              "source": "AGERPRES",
-              "url": "https://agerpres.ro/economic/2026/12/14/agentia-de-rating-fitch-confirma-calificativul-bbb--cu-perspectiva-negativa-acordat-nuclearelectrica--1622239",
-              "date": "2026-12-14"
+              "text": "내년 상반기에는 요건을 충족하는 최저임금 근로자의 월급 중 200레이에 대한 세금·사회보험료 면제 연장 제안"
             }
           ]
         }
@@ -445,18 +438,15 @@
       "country": "덴마크",
       "items": [
         {
-          "title": "경쟁소비자청, 식품 가격 상승 요인으로 원가 부담 지목",
-          "category": "경제동향",
+          "title": "정부, 2035년까지 기업 행정 부담 25% 감축 추진",
+          "category": "정책·규제",
           "korea": false,
           "bullets": [
             {
-              "text": "덴마크 식품 가격은 2021년 10월부터 5년간 약 27% 올라 전체 소비자물가 상승률을 10%포인트 상회",
-              "source": "Erhvervsministeriet",
-              "url": "https://via.ritzau.dk/pressemeddelelse/15348475/ny-analyse-af-fodevarevaerdikaeden-prisstigninger-er-ikke-drevet-af-konkurrenceforholdene-i-danmark?lang=da&publisherId=5540552",
-              "date": "2026-12-14"
-            },
-            {
-              "text": "경쟁소비자청은 에너지·원료·사료비 상승이 식품 가격을 끌어올렸으며 유통업체 간 경쟁은 비교적 원활하다고 평가"
+              "text": "연간 170억 크로네 규모의 비용 절감을 목표로 기업 행정 부담의 약 80%를 차지하는 회계·부가가치세·근로시간 기록 등 30개 규정부터 정비 추진",
+              "source": "SMVdanmark",
+              "url": "https://api.via.ritzau.dk/pressemeddelelse/15352440/smvdanmark-om-lidegaards-plan-mod-bureaukrati-det-mest-ambitiose-trovaerdige-bud-vi-nogensinde-har-set?lang=da&publisherId=13559667",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -466,15 +456,15 @@
       "country": "핀란드",
       "items": [
         {
-          "title": "마이어 투르쿠 조선소, 40억 유로 규모 크루즈선 2척 수주",
-          "category": "산업동향",
+          "title": "국내 거래소 가상자산 소득, 내년부터 세금 신고서에 자동 반영",
+          "category": "정책·규제",
           "korea": false,
           "bullets": [
             {
-              "text": "로열캐리비언이 발주한 아이콘급 크루즈선 2척을 2031년과 2032년에 각각 인도할 예정으로, 조선소 수주 잔액은 사상 처음 100억 유로 돌파",
+              "text": "국세청은 내년 봄부터 국내 거래소에서 발생한 가상자산 소득을 신고서에 자동 반영하고 해외 거래소에서 발생한 소득은 납세자가 직접 신고하도록 안내",
               "source": "Yle",
-              "url": "https://yle.fi/a/74-20262327",
-              "date": "2026-12-14"
+              "url": "https://yle.fi/a/74-20262615",
+              "date": "2026-12-16"
             }
           ]
         }
@@ -484,18 +474,15 @@
       "country": "노르웨이",
       "items": [
         {
-          "title": "2027년 1월부터 기업 간 전자송장 발행 의무화",
+          "title": "전문가단, 시간제 근로자 초과근무수당 기준 완화 제안",
           "category": "정책·규제",
           "korea": false,
           "bullets": [
             {
-              "text": "2027년 1월 1일부터 장부 작성 의무가 있는 사업자 간 거래에서 구매자가 전자송장을 받을 수 있으면 판매자에게 전자송장 발행 의무 부과",
-              "source": "Skatteetaten",
-              "url": "https://api.kommunikasjon.ntb.no/pressemelding/19175309/store-besparelser-for-naeringslivet-med-e-faktura?lang=no&publisherId=1726411",
-              "date": "2026-12-14"
-            },
-            {
-              "text": "2030년부터는 장부 작성 의무가 있는 사업자에게 전자송장 수신 기능과 전자 회계시스템 사용도 의무화"
+              "text": "전일제 근로시간에 미달해도 단체협약이나 개별 근로계약을 통해 시간제 근로자에게 초과근무수당을 지급할 수 있도록 근로환경법 개정 제안",
+              "source": "E24",
+              "url": "https://e24.no/norsk-oekonomi/i/aGWwrd/vil-ikke-lovfeste-rett-til-overtid-for-deltidsansatte",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -505,30 +492,14 @@
       "country": "아일랜드",
       "items": [
         {
-          "title": "오거니시 알루미나, 러시아 수출 시 직접 구매자 정기 보고 대상",
-          "category": "대외교역",
-          "korea": false,
-          "bullets": [
-            {
-              "text": "EU의 새 대러 수출 감시 제도에 따라 오거니시 알루미나는 러시아 수출액과 현지 구매자·수입자 명칭을 3개월마다 아일랜드 당국에 보고할 예정",
-              "source": "The Irish Times",
-              "url": "https://www.irishtimes.com/ireland/2026/12/15/aughinish-will-not-be-required-to-reveal-ultimate-destination-of-alumina-sales/",
-              "date": "2026-12-15"
-            },
-            {
-              "text": "보고 의무는 최초 거래에 한정돼 러시아 제련소에 판매한 알루미나의 최종 목적지는 공개 대상에서 제외될 전망"
-            }
-          ]
-        },
-        {
-          "title": "에어링구스, 성탄절 전 파업 막기 위해 노조에 회동 요청",
+          "title": "이파워·코리브오일, 전기차 충전망 6개 카운티로 확대",
           "category": "산업동향",
           "korea": false,
           "bullets": [
             {
-              "text": "사무직·객실 승무원 약 2,000명을 대상으로 한 쟁의행위 찬반투표가 15일 마감될 예정인 가운데 에어링구스 경영진이 노조에 협상 요청",
-              "source": "The Irish Times",
-              "url": "https://www.irishtimes.com/business/work/2026/12/15/aer-lingus-seeks-meeting-to-head-off-industrial-action/",
+              "text": "코크에서 시작한 주유소 전기차 충전 사업을 6개 카운티 8개 지점으로 확대하고 전기차 보급 증가에 맞춰 2027년에도 충전소 추가 설치 계획",
+              "source": "Irish Examiner",
+              "url": "https://www.irishexaminer.com/business/companies/arid-41950852.html",
               "date": "2026-12-15"
             }
           ]
@@ -539,31 +510,15 @@
       "country": "포르투갈",
       "items": [
         {
-          "title": "11월 소비자물가 상승률 3.4%로 둔화",
+          "title": "재정위원회, 2031~2040년 연평균 성장률 0.9% 전망",
           "category": "경제동향",
           "korea": false,
           "bullets": [
             {
-              "text": "통계청, 11월 소비자물가 상승률이 전년 동월 대비 3.4%로 10월보다 0.4%포인트 낮아졌다고 발표",
-              "source": "Dinheiro Vivo",
-              "url": "https://dinheirovivo.dn.pt/economia/inflao-abranda-para-34-em-novembro-aps-descida-dos-combustveis",
-              "date": "2026-12-14"
-            },
-            {
-              "text": "에너지 가격 상승률은 17.4%에서 14.3%로 낮아졌으나 비가공 식품 가격 상승률은 3.7%에서 4.4%로 확대"
-            }
-          ]
-        },
-        {
-          "title": "전력회사 EDP, 브라질 배전업체 인수 계약 체결",
-          "category": "에너지",
-          "korea": false,
-          "bullets": [
-            {
-              "text": "EDP, 브라질 이스피리투산투주 내 11개 지자체에 전력을 공급하는 ELFSM 인수 계약을 체결해 주 전체 78개 지자체로 배전망 확대 예정",
-              "source": "Dinheiro Vivo",
-              "url": "https://dinheirovivo.dn.pt/neg%C3%B3cios/edp-fecha-acordo-para-adquirir-distribuidora-e-reforar-operao-no-estado-brasileiro-do-esprito-santo",
-              "date": "2026-12-14"
+              "text": "재정위원회는 2026~2030년 연평균 1.8%인 경제성장률이 이후 10년간 절반으로 낮아지고 GDP 대비 공공부채 비율은 2040년 85.1%에 이를 것으로 전망",
+              "source": "Observador",
+              "url": "https://observador.pt/2026/12/15/cfp-ve-crescimento-tenuo-da-economia-ate-2040-e-racio-da-divida-a-voltar-a-subir-apos-2034-agir-cedo-reduz-o-esforco-necessario-alerta/",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -573,15 +528,28 @@
       "country": "그리스",
       "items": [
         {
-          "title": "EU 집행위, 그리스에 회복기금 113억 2,000만 유로 지급 승인",
+          "title": "의회, 2027년 예산안 찬성 158표로 가결",
           "category": "정책·규제",
           "korea": false,
           "bullets": [
             {
-              "text": "그리스가 국가 회복계획의 목표를 모두 충족해 마지막 지급 신청 4건이 승인됐으며 연말까지 자금이 유입될 전망",
-              "source": "Πρώτο Θέμα",
-              "url": "https://www.protothema.gr/economy/article/1926991/tameio-anakampsis-prasino-fos-tis-komision-gia-1132-dis-euro-stin-ellada-sto-100-i-aporrofisi/AMP/",
-              "date": "2026-12-14"
+              "text": "정부는 예산안 표결에 앞서 연금 수급자에 대한 연간 지원금을 400유로로 인상하는 방안과 20억 유로 규모의 주거 지원 사업을 설명",
+              "source": "Οικονομικός Ταχυδρόμος",
+              "url": "https://www.ot.gr/2026/12/16/oikonomia/proypologismos-2027-apologismos-alla-xoris-prooptiki/",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "title": "자영업자 등 140만 명의 내년 사회보험료 4% 인상",
+          "category": "경제동향",
+          "korea": false,
+          "bullets": [
+            {
+              "text": "올해 물가상승률을 반영해 내년 1월부터 통합사회보장기금에 가입한 전문직 종사자·자영업자·농민 약 140만 명의 보험료를 4% 인상",
+              "source": "Οικονομικός Ταχυδρόμος",
+              "url": "https://www.ot.gr/2026/12/16/forologia/ergasiaka-asfalistika/efka-erxetai-kapelo-4-stis-asfalistikes-eisfores/",
+              "date": "2026-12-16"
             }
           ]
         }
@@ -591,15 +559,15 @@
       "country": "불가리아",
       "items": [
         {
-          "title": "정부, 근로계약 없이 고용한 사업주에 대한 제재 강화 추진",
-          "category": "정책·규제",
+          "title": "11월 소비자물가 상승률 5.9%로 둔화",
+          "category": "경제동향",
           "korea": false,
           "bullets": [
             {
-              "text": "사회부 장관, 근로계약 미체결 사업주의 벌금 부담을 사회보험료보다 높이는 방안을 공론화하고 새해에 법안을 의회에 제출할 예정이라고 발표",
-              "source": "БНР Бургас",
-              "url": "https://bnrnews.bg/burgas/post/572128/po-tezhki-sanktsii-za-rabotodatelite-pri-lipsa-na-trudovi-dogovori",
-              "date": "2026-12-14"
+              "text": "통계청 확정치에 따르면 11월 소비자물가는 전월보다 0.3% 상승했으며 전년 동월 대비 상승률은 10월 6.0%에서 0.1%포인트 하락",
+              "source": "Investor.bg",
+              "url": "https://www.investor.bg/a/515-ikonomika-i-makrodanni/440997-godishnata-inflatsiya-u-nas-dostiga-59-prez-noemvri",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -609,15 +577,15 @@
       "country": "크로아티아",
       "items": [
         {
-          "title": "콘차르·국영철도 여객사, 5,870만 유로에 철도차량 공장 매입 계약",
-          "category": "산업동향",
+          "title": "11월 물가 상승률 4.0%로 둔화",
+          "category": "경제동향",
           "korea": false,
           "bullets": [
             {
-              "text": "콘차르 전기차량과 크로아티아 철도여객공사, 자그레브 그레델리 공장 부지를 공동 매입해 철도차량 생산 확대와 배터리 열차 충전시설 설치에 활용할 계획",
-              "source": "Poslovni dnevnik",
-              "url": "https://www.poslovni.hr/trzista/posao-vrijedan-587-milijuna-eura-koncar-i-hzpp-kupili-nekretnine-gredelja-u-zagrebu-4569029",
-              "date": "2026-12-14"
+              "text": "통계청 2차 추계에서 소비자물가는 전월 대비 0.3% 하락하고 전년 동월 대비 상승률은 10월 4.9%에서 0.9%포인트 하락",
+              "source": "HRT",
+              "url": "https://vijesti.hrt.hr/gospodarstvo/druga-procjena-dzs-a-inflacija-u-studenome-cetiri-posto-13061933",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -627,15 +595,15 @@
       "country": "슬로베니아",
       "items": [
         {
-          "title": "정부, 휘발유·경유 소매가격 상한제 종료",
+          "title": "이탈리아 연결 가스관 확충으로 최대 수요 충당 가능",
           "category": "에너지",
           "korea": false,
           "bullets": [
             {
-              "text": "정부가 고속도로·자동차전용도로 밖 주유소에 적용한 가격 규제를 연장하지 않기로 하면서 15일부터 판매업체가 옥탄가 95 휘발유와 경유 가격을 자율 결정",
-              "source": "Večer",
-              "url": "https://vecer.com/slovenija/vlada-konec-regulacije-cen-pogonskih-goriv-10502807",
-              "date": "2026-12-14"
+              "text": "브르토이바 국경 계량·조압소 신설과 아이도브슈치나 압축시설 증설로 천연가스 소비가 정점에 이르러도 서쪽 공급망만으로 국내 수요 전량 충당 가능",
+              "source": "Delo",
+              "url": "https://www.delo.si/gospodarstvo/novice/slovenija-spet-postaja-tranzitna-drzava-za-zemeljski-plin",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -645,15 +613,15 @@
       "country": "세르비아",
       "items": [
         {
-          "title": "에탄올 업계, 휘발유에 에탄올 5% 혼합 의무화 촉구",
-          "category": "에너지",
+          "title": "은행권, 바리치 사고 피해 지역 대출 상환 1년 유예",
+          "category": "경제동향",
           "korea": false,
           "bullets": [
             {
-              "text": "세르비아 에탄올 생산업체들, 국내 생산설비 활용과 연료 수입비 절감을 위해 2023년 폐지된 바이오연료 혼합 의무 복원과 에탄올법 개정 요구",
+              "text": "바리치와 인근 피해 지역에 거주하는 개인·개인사업자·등록 농가의 모든 대출 상환을 12개월간 유예하고 만기도 최소 12개월 연장",
               "source": "Tanjug",
-              "url": "https://www.tanjug.rs/ekonomija/srbija/306327/proizvodaci-etanola-traze-povratak-biogoriva-i-izmene-zakona-o-etanolu/vest",
-              "date": "2026-12-14"
+              "url": "https://www.tanjug.rs/ekonomija/srbija/306794/banke-usvojile-set-mera-finansijske-pomoci-gradanima-i-privredi-u-baricu-i-okolini/vest",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -663,15 +631,15 @@
       "country": "리투아니아",
       "items": [
         {
-          "title": "정유사 오를렌 리에투바, 2026년분 최소 1억 5,000만 유로 납부 합의",
-          "category": "정책·규제",
+          "title": "바이즈가, 주유소 임대업체 아미크 리에투바 인수 완료",
+          "category": "산업동향",
           "korea": false,
           "bullets": [
             {
-              "text": "리투아니아 정부와 오를렌, 정유사가 연대기여금 명목으로 올해 법인세를 최소 1억 5,000만 유로 납부하고 초과이윤세는 올해분에 소급 적용하지 않기로 합의",
+              "text": "기업등록부에 따르면 바이즈가는 11월 30일 오스트리아 아미크 에너지 매니지먼트의 현지 자회사 지분 전량을 확보하고 사명을 바이즈가 NT로 변경",
               "source": "LRT",
-              "url": "https://archyvai.lrt.lt/naujienos/verslas/4/3144459/ekonomiste-apie-orlen-lietuvos-ir-vyriausybes-susitarima-ivyko-derybos-del-mokesciu",
-              "date": "2026-12-14"
+              "url": "https://www.lrt.lt/naujienos/verslas/4/3146017/ivano-paleiciko-vaizga-uzbaige-amic-lietuvos-isigijima-pervadino-vaizga-nt",
+              "date": "2026-12-16"
             }
           ]
         }
@@ -681,15 +649,15 @@
       "country": "라트비아",
       "items": [
         {
-          "title": "인덱소, 발트 3국 주식 공모로 1,580만 유로 조달",
-          "category": "산업동향",
+          "title": "은행권 1~9월 이익 전년 동기 대비 1.3% 감소",
+          "category": "경제동향",
           "korea": false,
           "bullets": [
             {
-              "text": "인덱소, 투자자 923명이 참여한 발트 3국 공모에서 발행 물량을 당초보다 11만 8,799주 늘려 신주 총 603만 9,843주 배정",
+              "text": "중앙은행 집계에서 은행권 이익은 3억 2,483만 5,000유로를 기록했으며 이자수익은 전년 동기 대비 10.4%, 이자비용은 11.4% 증가",
               "source": "Dienas Bizness",
-              "url": "https://db.lv/zinas/indexo-baltijas-akciju-piedavajuma-piesaista-158-miljonus-eiro",
-              "date": "2026-12-14"
+              "url": "https://db.lv/zinas/banku-pelna-devinos-menesos-324835-miljoni-eiro",
+              "date": "2026-12-16"
             }
           ]
         }
@@ -699,18 +667,15 @@
       "country": "에스토니아",
       "items": [
         {
-          "title": "정부, 포장재 소비세 폐지와 보고서 감사 면제 추진",
-          "category": "정책·규제",
+          "title": "휘발유·경유 가격 한 달 반 새 리터당 20~30센트 하락",
+          "category": "에너지",
           "korea": false,
           "bullets": [
             {
-              "text": "정부의 포장법 개정안에 따라 약 500개 기업이 포장재 보고서 감사 의무를 면제받을 전망",
-              "source": "Tööstusuudised.ee",
-              "url": "https://www.toostusuudised.ee/uudised/2026/12/14/riik-plaanib-kaotada-pakendiaktsiisi-toostusele-lisanduvad-uued-nouded",
-              "date": "2026-12-14"
-            },
-            {
-              "text": "제조업체는 EU의 새 포장 규정에 맞춰 포장재 소재·구조와 생산·물류 과정에서의 사용 방식을 재검토할 전망"
+              "text": "국제 원유 생산 증가로 최근 한 달간 원유 가격이 약 10% 하락한 가운데 에스토니아 주유소의 휘발유 판매가격도 같은 기간 약 10% 하락",
+              "source": "ERR",
+              "url": "https://www.err.ee/1610224786/langev-nafta-hind-on-alla-toonud-ka-autokutuste-hinnad",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -720,14 +685,14 @@
       "country": "룩셈부르크",
       "items": [
         {
-          "title": "정부, 제조업 투자 유치 위한 산업전략 30개 과제 발표",
+          "title": "야당, 내년 예산안 감세 재원과 재정 부담 문제 제기",
           "category": "정책·규제",
           "korea": false,
           "bullets": [
             {
-              "text": "정부, 기업이 같은 행정자료를 한 번만 제출하도록 하고 산업단지 토지대장을 구축해 모빌리티·우주·청정기술 분야 생산시설 유치 추진",
-              "source": "RTL Lëtzebuerg",
-              "url": "https://www.rtl.lu/news/national/mat-30-mesure-soll-de-standuert-letzebuerg-gestaerkt-ginn-1339219905",
+              "text": "녹색당은 세제 개편 비용이 차기 정부의 재정 운용까지 제약할 수 있다고 지적하고 사회주의노동자당은 감세 재원에 관한 정부 설명이 부족하다고 비판",
+              "source": "Tageblatt",
+              "url": "https://www.tageblatt.lu/Nachrichten/Schuldenlast-ist-gemeinsame-Sorge-der-Opposition-115635.html",
               "date": "2026-12-15"
             }
           ]
@@ -738,15 +703,15 @@
       "country": "키프로스",
       "items": [
         {
-          "title": "정부, 내년 경제성장률 2.9%로 둔화 전망",
-          "category": "경제동향",
+          "title": "18일 니코시아에서 인도와 무역·투자 확대 논의",
+          "category": "대외교역",
           "korea": false,
           "bullets": [
             {
-              "text": "의회 재정위원회 예산안 보고서에 따르면 정부는 경제성장률이 올해 3.1%에서 내년 2.9%로, 물가상승률은 4%에서 2.5%로 하락할 것으로 전망",
+              "text": "양국 경제계가 경제대화 행사에서 인도·EU 자유무역협정이 양국 교역과 투자에 미칠 영향 등을 논의할 예정",
               "source": "Cyprus Mail",
-              "url": "https://cyprus-mail.com/2026/12/14/cyprus-faces-growth-slowdown-as-households-struggle-with-rising-living-costs",
-              "date": "2026-12-14"
+              "url": "https://cyprus-mail.com/2026/12/16/cyprus-and-india-economic-dialogue-to-focus-on-trade-and-investment",
+              "date": "2026-12-16"
             }
           ]
         }
@@ -756,15 +721,15 @@
       "country": "몰타",
       "items": [
         {
-          "title": "의회, 2027년 예산안 찬성 39표로 가결",
+          "title": "재정자문위원회, 정부 순지출 증가율 상한 초과 경고",
           "category": "정책·규제",
           "korea": false,
           "bullets": [
             {
-              "text": "몰타 의회, 부처별 예산 배분에 관한 야당 수정안 22건을 모두 부결하고 정부의 내년도 예산안을 찬성 39표, 반대 33표로 가결",
+              "text": "재정자문위원회는 올해 순지출 증가율이 EU 이사회가 승인한 상한 5.8%를 넘어 10.4%에 달하고 내년에도 6.5%로 상한을 웃돌 것으로 전망",
               "source": "MaltaToday",
-              "url": "https://www.maltatoday.com.mt/news/national/146335/parliament_rises_for_christmas_recess_after_approving_2027_budget",
-              "date": "2026-12-14"
+              "url": "https://www.maltatoday.com.mt/business/business_news/146348/mfac_publishes_its_assessment_of_the_fiscal_forecasts_within_the_draft_budgetary_plan_2027",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -774,18 +739,15 @@
       "country": "아이슬란드",
       "items": [
         {
-          "title": "재무부, 내년 재정수지 100억 크로나 이상 적자 가능성 제시",
+          "title": "11월 주택가격 2.17% 하락, 2009년 이후 최대 낙폭",
           "category": "경제동향",
           "korea": false,
           "bullets": [
             {
-              "text": "재무부, 중앙은행의 11월 전망을 적용하면 2027년 재정수지가 종전 예상보다 180억 크로나 악화할 수 있다고 분석",
-              "source": "Mannlíf",
-              "url": "https://mannlif.is/8fvx5/dadi-i-eldlinunni-vegna-tiu-milljarda-halla/",
-              "date": "2026-12-14"
-            },
-            {
-              "text": "재무장관은 해당 시나리오가 실제 재정 여건을 충분히 반영하지 못한다며 균형예산 목표 유지"
+              "text": "주택건설청 집계에서 주택 명목가격이 한 달 새 2.17% 떨어졌으며 단독주택 가격은 수도권에서 3.85%, 그 외 지역에서 3.87% 하락",
+              "source": "Heimildin",
+              "url": "https://heimildin.is/rez2v/verdfall-a-fasteignum/",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -795,15 +757,15 @@
       "country": "알바니아",
       "items": [
         {
-          "title": "식품당국, 안전기준 위반 등으로 업체 5곳 제재",
-          "category": "정책·규제",
+          "title": "EU 가입 협상에서 지식재산권법·어업 분야 잠정 타결",
+          "category": "국제·외교",
           "korea": false,
           "bullets": [
             {
-              "text": "국가식품청, 유통·제조업체 5곳을 제재하고 위생 관리와 이력 추적 체계에 문제가 드러난 음료업체에 총 70만 레크의 과징금 부과",
-              "source": "Euronews Albania",
-              "url": "https://euronews.al/aku-ndeshkon-pese-biznese-ne-tirane-durres-dhe-diber-gjoba-deri-ne-700-mije-leke-dhe-bllokim-i-mijera-litrave-pije/",
-              "date": "2026-12-14"
+              "text": "브뤼셀에서 열린 제11차 정부 간 회의에서 EU와 지식재산권법을 다루는 제7장과 어업·양식업을 다루는 제13장 협상을 잠정 마무리",
+              "source": "Shqiptarja.com",
+              "url": "https://shqiptarja.com/lajm/mbyllja-e-dy-kapitujve-te-tjere-te-negociatave-reagon-delegacioni-i-bese-nje-tjeter-hap-i-rendesishem-per-anetaresimin-e-shqiperise",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -813,15 +775,15 @@
       "country": "북마케도니아",
       "items": [
         {
-          "title": "총리, 판결 미이행 관련 정부 채무 10억 유로 초과 가능성 언급",
-          "category": "경제동향",
+          "title": "정부, 30일간 전력 위기 선포",
+          "category": "에너지",
           "korea": false,
           "bullets": [
             {
-              "text": "흐리스티얀 미츠코스키 총리, 국내 법원 판결 미이행과 관련해 지난 15~20년간 쌓인 채무가 10억 유로를 넘을 수 있다고 설명",
-              "source": "360 степени",
-              "url": "https://360stepeni.mk/vladata-ke-mora-da-isplaka-dolgovi-od-nad-edna-milijarda-evra-sozdavani-vo-izminatite-dve-detsenii-veli-premierot-mitskoski/",
-              "date": "2026-12-14"
+              "text": "국영 전력회사 ESM은 위기 기간에 국가 비축 중유를 사용할 수 있게 됐으며 일주일간 필요한 전력을 구매하는 데 440만 유로 이상 지출 예정",
+              "source": "Телма",
+              "url": "https://telma.com.mk/%D0%B2%D0%B5%D1%81%D1%82%D0%B8/ekonomija/milioni-za-struja-kriza-za-drzhavata-poskapuvane-za-graganite/",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -831,15 +793,15 @@
       "country": "보스니아-헤르체고비나",
       "items": [
         {
-          "title": "보스니아헤르체고비나 연방, 내년 최저임금 협상 계속",
-          "category": "정책·규제",
+          "title": "유럽부흥개발은행, 현지 기업에 1,500만 유로 대출 지원",
+          "category": "경제동향",
           "korea": false,
           "bullets": [
             {
-              "text": "연방정부는 생활비 상승률과 GDP 성장률을 절반씩 반영하는 현행 산식을 제안했으나 노조는 학력과 임금 등급에 따른 차등 적용을 요구해 합의 불발",
-              "source": "Vijesti.ba",
-              "url": "https://new.vijesti.ba/clanak/790867/minimalna-plata-u-fbih-i-dalje-bez-dogovora-tesko-je-ocekivati-preko-noci",
-              "date": "2026-12-14"
+              "text": "인테사 산파올로 은행과 체결한 중소·중견기업 대출 약정에 따라 자금의 70% 이상을 에너지 효율 개선과 재생에너지, 사업장 현대화 등에 배정",
+              "source": "Bljesak.info",
+              "url": "https://bljesak.info/gospodarstvo/flash/intesa-sanpaolo-banka-i-ebrd-osigurali-15-milijuna-eura-za-potporu-odrzivim-investicijama-i-gospodarskom-rastu-u-bih/589813",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -849,15 +811,15 @@
       "country": "몬테네그로",
       "items": [
         {
-          "title": "EU 가입 협상 중 금융서비스·운송정책 분야 잠정 타결 예정",
+          "title": "EU 가입 협상 중 금융서비스·운송정책 분야 잠정 타결",
           "category": "국제·외교",
           "korea": false,
           "bullets": [
             {
-              "text": "정부, 15일 브뤼셀에서 열리는 제32차 EU·몬테네그로 정부 간 회의에서 금융서비스와 운송정책에 관한 가입 협상을 잠정 마무리할 예정이라고 발표",
+              "text": "브뤼셀에서 열린 EU와의 정부 간 회의에서 두 분야의 협상이 마무리돼 전체 33개 협상 분야 중 잠정 타결 분야가 25개에서 27개로 증가",
               "source": "Vijesti",
-              "url": "https://www.vijesti.me/vijesti/politika/841424/vlada-crna-gora-privremeno-zatvara-pregovaracka-poglavlja-9-i-14",
-              "date": "2026-12-14"
+              "url": "https://www.vijesti.me/vijesti/politika/841499/zatvorena-jos-dva-pregovaracka-poglavlja-sa-eu-kos-moramo-biti-sigurni-da-ce-sve-drzave-clanice-biti-jednake",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -867,15 +829,33 @@
       "country": "코소보",
       "items": [
         {
-          "title": "의회, 내년도 예산안 수정안 143건 심의 예정",
+          "title": "정부, 자본투자 예산 약 3,600만 유로를 연금·복지로 전용",
           "category": "정책·규제",
           "korea": false,
           "bullets": [
             {
-              "text": "코소보 의회, 17일 본회의에서 2027년 예산안 2차 심의와 함께 의원들이 발의한 수정안 143건을 검토하고 연금 수급자 생활 여건도 논의할 예정",
+              "text": "정부가 지출 용도를 변경한 예산 총 4,600만 유로 중 약 3,600만 유로는 자본투자 예산에서, 나머지는 물품·서비스 구매비와 보조금 등에서 조달",
               "source": "KOHA",
-              "url": "https://www.koha.net/arberi/ne-seancen-e-se-enjtes-shqyrtohen-143-amendamente-per-buxhetin-2027",
-              "date": "2026-12-14"
+              "url": "https://www.koha.net/ekonomi/miliona-te-investimeve-kapitale-qeveria-i-riorienton-ne-pensione-e-skema-sociale",
+              "date": "2026-12-15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "country": "리히텐슈타인",
+      "items": [
+        {
+          "title": "시간제 근로자 육아수당 산정 방식 개선",
+          "category": "정책·규제",
+          "korea": false,
+          "bullets": [
+            {
+              "text": "가족수당기금은 시간제 근로자가 일별·시간별로 육아수당을 받을 때 수당이 과소 산정되는 문제를 해소하기 위해 근무 비율을 반영하도록 계산 방식 변경",
+              "source": "Fürstentum Liechtenstein",
+              "url": "https://www.presseportal.ch/de/pm/100000148/100944222",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -885,15 +865,15 @@
       "country": "모나코",
       "items": [
         {
-          "title": "통계청, 민간부문 직종별 고용 실태 첫 분석",
-          "category": "경제동향",
+          "title": "의회 다수파, 식당 결제 환급 혜택 폐지에 반대",
+          "category": "정책·규제",
           "korea": false,
           "bullets": [
             {
-              "text": "모나코 통계경제연구소의 2025년 분석에서 민간부문 근로자의 60% 이상이 남성이며 기업 관련 직종과 건설·숙박·외식업이 전체 고용의 절반 가까이 차지",
+              "text": "정부가 내년 예산에서 340만 유로를 절감하기 위해 결제 앱 카를로의 식당 이용액 환급 중단을 제안하자 의장과 다수파 의원들이 철회 촉구",
               "source": "NEWS.MC",
-              "url": "https://news.mc/2026/12/15/landmark-study-reveals-the-changing-face-of-monacos-workforce/",
-              "date": "2026-12-15"
+              "url": "https://news.mc/2026/12/16/national-council-fights-to-save-carlo-restaurant-cashback/",
+              "date": "2026-12-16"
             }
           ]
         }
@@ -903,15 +883,15 @@
       "country": "안도라",
       "items": [
         {
-          "title": "내년 월 최저임금 4.6% 인상",
-          "category": "정책·규제",
+          "title": "9월 평균임금 전년 동월 대비 5.3% 상승",
+          "category": "경제동향",
           "korea": false,
           "bullets": [
             {
-              "text": "사비에르 에스포트 총리, 2027년 1월 1일부터 월 최저임금을 4.6% 올려 1,640.77유로로 정한다고 발표",
-              "source": "Altaveu",
-              "url": "https://www.altaveu.com/actualitat/economia/salari-minim-arribara-164077-euros-gener-pujada-46_82170_102.html",
-              "date": "2026-12-14"
+              "text": "월평균 임금은 2,753.71유로, 중위임금은 전년 동월 대비 6.5% 오른 2,278.67유로로 집계됐으며 임금 근로자 수는 1.4% 증가한 4만 5,012명 기록",
+              "source": "El Periòdic d’Andorra",
+              "url": "https://elperiodic.ad/economia/el-salari-mitja-senfila-fins-als-2-753-euros-al-setembre-amb-el-sistema-financer-al-capdavant-de-les-remuneracions/",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -921,15 +901,15 @@
       "country": "교황청",
       "items": [
         {
-          "title": "교황청 국무원장, 이란 대통령과 중동 정세 논의",
+          "title": "교황, 세계 평화의 날 담화에서 군사 분야 AI 활용 위험 경고",
           "category": "국제·외교",
           "korea": false,
           "bullets": [
             {
-              "text": "피에트로 파롤린 추기경, 마수드 페제시키안 이란 대통령과의 통화에서 중동 상황에 대한 교황청의 우려를 전하고 민간인 보호 당부",
+              "text": "레오 14세 교황은 내년 1월 1일 세계 평화의 날을 앞두고 인공지능이 인간의 판단을 대신할 위험을 지적하며 정부와 시민사회에 선제적 대응 촉구",
               "source": "Vatican News",
-              "url": "https://www.vaticannews.va/it/vaticano/news/2026-12/santa-sede-iran-telefonata-parolin-pezeshkian.html",
-              "date": "2026-12-14"
+              "url": "https://www.vaticannews.va/it/papa/news/2026-12/papa-leonexiv-messaggio-giornata-mondiale-pace-2027-disarmare-ia.html",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -937,5 +917,5 @@
     }
   ],
   "notes": [],
-  "lead": "유럽의회 3개 위원회가 일부 조항에서 한국산 자동차 부품을 유럽산으로 인정하는 법안을 의결하고 EU 회원국은 제22차 대러 제재안에 합의한 가운데 독일 이포경제연구소는 내년 성장률 전망을 1.1%로 하향 조정"
+  "lead": "유럽의회, 2035년 신차 이산화탄소 감축 목표 완화 협상안 채택…EU 집행위는 순환경제법안 제안, 오스트리아항공은 내년 5월 빈~서울 직항편 취항 추진"
 }
