@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+export PATH="$HOME/.local/bin:$PATH"
 # 유럽 통상 브리프 조사 러너: ChatGPT(Codex CLI, 웹검색)로 일일 data/report.json을 작성하고 검증한다.
 # 사람·에이전트는 직접 뉴스 조사하지 않고 이 스크립트만 실행한다. 게시는 하지 않는다(다음 단계 publish_daily.py).
 #
