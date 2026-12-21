@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T09:57:26+09:00",
-  "asOf": "2026-12-14",
-  "start": "2026-12-14",
-  "end": "2027-01-18",
+  "generatedAt": "2026-12-21T09:53:37+09:00",
+  "asOf": "2026-12-21",
+  "start": "2026-12-21",
+  "end": "2027-01-25",
   "sources": [
     {
       "id": "ecb",
@@ -58,8 +58,8 @@
   "status": {
     "ecb": {
       "ok": true,
-      "count": 2,
-      "message": "수집 성공 · 기간 내 2건",
+      "count": 0,
+      "message": "수집 성공 · 기간 내 0건",
       "attempts": [
         {
           "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
@@ -69,8 +69,8 @@
     },
     "eurostat": {
       "ok": true,
-      "count": 9,
-      "message": "수집 성공 · 기간 내 9건",
+      "count": 7,
+      "message": "수집 성공 · 기간 내 7건",
       "attempts": [
         {
           "url": "https://ec.europa.eu/eurostat/o/calendars/eventsIcal?theme=0&category=2",
@@ -80,8 +80,8 @@
     },
     "boe": {
       "ok": true,
-      "count": 2,
-      "message": "수집 성공 · 기간 내 2건",
+      "count": 0,
+      "message": "수집 성공 · 기간 내 0건",
       "attempts": [
         {
           "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
@@ -96,14 +96,6 @@
       "attempts": [
         {
           "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
-          "status": "ok"
-        },
-        {
-          "url": "https://www.snb.ch/public/ical/event/en/887fe1e2-8435-429a-b350-5e8562d20582.ics",
-          "status": "ok"
-        },
-        {
-          "url": "https://www.snb.ch/public/ical/event/en/618945a7-47f7-4604-a02c-61032a0a4467.ics",
           "status": "ok"
         },
         {
@@ -337,13 +329,21 @@
         {
           "url": "https://www.snb.ch/public/ical/event/en/cc1213bf-322c-44a8-b522-b81f2c869e55.ics",
           "status": "ok"
+        },
+        {
+          "url": "https://www.snb.ch/public/ical/event/en/5bb38b19-7baa-4f1a-ae7b-475fc64660c0.ics",
+          "status": "ok"
+        },
+        {
+          "url": "https://www.snb.ch/public/ical/event/en/7cec1b3f-c131-4a16-93a7-1f2318069f77.ics",
+          "status": "ok"
         }
       ]
     },
     "riksbank": {
       "ok": true,
-      "count": 2,
-      "message": "수집 성공 · 기간 내 2건",
+      "count": 0,
+      "message": "수집 성공 · 기간 내 0건",
       "attempts": [
         {
           "url": "https://www.riksbank.se/en-gb/press-and-published/calendar/",
@@ -353,8 +353,8 @@
     },
     "norges": {
       "ok": false,
-      "count": 2,
-      "message": "부분 실패 · 확인 일정 2건",
+      "count": 1,
+      "message": "부분 실패 · 확인 일정 1건",
       "attempts": [
         {
           "url": "https://www.norges-bank.no/en/topics/Monetary-policy/Monetary-policy-meetings/",
@@ -366,7 +366,8 @@
         }
       ],
       "errors": [
-        "일정 날짜 없음(동적 페이지/구조 변경 가능)"
+        "일정 날짜 없음(동적 페이지/구조 변경 가능)",
+        "day is out of range for month"
       ]
     },
     "nbp": {
@@ -388,23 +389,20 @@
       ]
     },
     "cnb": {
-      "ok": false,
-      "count": 1,
-      "message": "부분 실패 · 확인 일정 1건",
+      "ok": true,
+      "count": 0,
+      "message": "수집 성공 · 기간 내 0건",
       "attempts": [
         {
           "url": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/",
-          "status": "실패([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029))"
+          "status": "ok"
         }
-      ],
-      "errors": [
-        "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)"
       ]
     },
     "mnb": {
       "ok": true,
-      "count": 1,
-      "message": "수집 성공 · 기간 내 1건",
+      "count": 0,
+      "message": "수집 성공 · 기간 내 0건",
       "attempts": [
         {
           "url": "https://www.mnb.hu/en/monetary-policy/the-monetary-council",
@@ -414,8 +412,8 @@
     },
     "consilium": {
       "ok": false,
-      "count": 4,
-      "message": "부분 실패 · 확인 일정 4건",
+      "count": 0,
+      "message": "부분 실패 · 확인 일정 0건",
       "attempts": [
         {
           "url": "https://www.consilium.europa.eu/en/meetings/calendar/",
@@ -426,7 +424,7 @@
           "status": "실패(HTTP 403)"
         },
         {
-          "url": "https://irish-presidency.consilium.europa.eu/api/events/?StartDate=2026-12-14&EndDate=2026-12-31&Types=271842c3-2535-4f5a-a049-bcdab2758865%2C800bbdac-845d-492c-876b-8cf61e9b195a%2C6b7901c5-1094-4713-add8-3364400eee98%2Ccffca3a4-ef72-4f31-8713-560fb82753fb&page=1",
+          "url": "https://irish-presidency.consilium.europa.eu/api/events/?StartDate=2026-12-21&EndDate=2026-12-31&Types=271842c3-2535-4f5a-a049-bcdab2758865%2C800bbdac-845d-492c-876b-8cf61e9b195a%2C6b7901c5-1094-4713-add8-3364400eee98%2Ccffca3a4-ef72-4f31-8713-560fb82753fb&page=1",
           "status": "실패(HTTP 403)"
         }
       ],
@@ -436,146 +434,6 @@
     }
   },
   "events": [
-    {
-      "date": "2026-12-14",
-      "title": "EU 외교이사회",
-      "entity": "EU 이사회",
-      "country": "EU",
-      "category": "EU회의",
-      "source": "EU 이사회",
-      "url": "https://irish-presidency.consilium.europa.eu/en/events/foreign-affairs-council-1412/",
-      "note": "수집 실패로 직전 확인 일정 유지. 원문 재확인 권고."
-    },
-    {
-      "date": "2026-12-15",
-      "title": "EU 일반이사회",
-      "entity": "EU 이사회",
-      "country": "EU",
-      "category": "EU회의",
-      "source": "EU 이사회",
-      "url": "https://irish-presidency.consilium.europa.eu/en/events/general-affairs-council-1512/",
-      "note": "수집 실패로 직전 확인 일정 유지. 원문 재확인 권고."
-    },
-    {
-      "date": "2026-12-15",
-      "title": "EU·유로지역 산업생산 발표",
-      "entity": "Eurostat",
-      "country": "EU",
-      "category": "통계발표",
-      "source": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Norges Bank 통화정책 결정 발표",
-      "entity": "Norges Bank",
-      "country": "노르웨이",
-      "category": "통화정책",
-      "source": "Norges Bank",
-      "url": "https://www.norges-bank.no/en/news-events/calendar/"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Riksbank 통화정책 결정 발표",
-      "entity": "Riksbank",
-      "country": "스웨덴",
-      "category": "통화정책",
-      "source": "Riksbank",
-      "url": "https://www.riksbank.se/en-gb/press-and-published/calendar/"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "MNB 통화정책 회의",
-      "entity": "MNB",
-      "country": "헝가리",
-      "category": "통화정책",
-      "source": "MNB",
-      "url": "https://www.mnb.hu/en/monetary-policy/the-monetary-council"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "ECB 통화정책 회의",
-      "entity": "ECB",
-      "country": "EU",
-      "category": "통화정책",
-      "source": "ECB",
-      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "EU·유로지역 상품무역 발표",
-      "entity": "Eurostat",
-      "country": "EU",
-      "category": "통계발표",
-      "source": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Riksbank 통화정책 결정 발표",
-      "entity": "Riksbank",
-      "country": "스웨덴",
-      "category": "통화정책",
-      "source": "Riksbank",
-      "url": "https://www.riksbank.se/en-gb/press-and-published/calendar/"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "ECB 통화정책 회의·결정 발표",
-      "entity": "ECB",
-      "country": "EU",
-      "category": "통화정책",
-      "source": "ECB",
-      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "유럽이사회",
-      "entity": "EU 이사회",
-      "country": "EU",
-      "category": "EU회의",
-      "source": "EU 이사회",
-      "url": "https://irish-presidency.consilium.europa.eu/en/events/european-council-17-1812/",
-      "note": "수집 실패로 직전 확인 일정 유지. 원문 재확인 권고."
-    },
-    {
-      "date": "2026-12-17",
-      "title": "유로지역 HICP 물가 발표",
-      "entity": "Eurostat",
-      "country": "EU",
-      "category": "통계발표",
-      "source": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "BoE 통화정책 결정 발표",
-      "entity": "BoE",
-      "country": "영국",
-      "category": "통화정책",
-      "source": "BoE",
-      "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "CNB 통화정책 회의",
-      "entity": "CNB",
-      "country": "체코",
-      "category": "통화정책",
-      "source": "CNB",
-      "url": "https://www.cnb.cz/en/monetary-policy/bank-board-decisions/",
-      "note": "수집 실패로 직전 확인 일정 유지. 원문 재확인 권고."
-    },
-    {
-      "date": "2026-12-18",
-      "title": "유럽이사회",
-      "entity": "EU 이사회",
-      "country": "EU",
-      "category": "EU회의",
-      "source": "EU 이사회",
-      "url": "https://irish-presidency.consilium.europa.eu/en/events/european-council-17-1812/",
-      "note": "수집 실패로 직전 확인 일정 유지. 원문 재확인 권고."
-    },
     {
       "date": "2027-01-06",
       "title": "유로지역 HICP 물가 속보 발표",
@@ -628,11 +486,21 @@
       "country": "노르웨이",
       "category": "통화정책",
       "source": "Norges Bank",
-      "url": "https://www.norges-bank.no/en/news-events/calendar/"
+      "url": "https://www.norges-bank.no/en/news-events/calendar/",
+      "note": "수집 실패로 직전 확인 일정 유지. 원문 재확인 권고."
     },
     {
       "date": "2027-01-15",
       "title": "EU·유로지역 상품무역 발표",
+      "entity": "Eurostat",
+      "country": "EU",
+      "category": "통계발표",
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar"
+    },
+    {
+      "date": "2027-01-19",
+      "title": "유로지역 HICP 물가 발표",
       "entity": "Eurostat",
       "country": "EU",
       "category": "통계발표",
