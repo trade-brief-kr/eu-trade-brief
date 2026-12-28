@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21T09:53:37+09:00",
-  "asOf": "2026-12-21",
-  "start": "2026-12-21",
-  "end": "2027-01-25",
+  "generatedAt": "2026-12-28T09:57:24+09:00",
+  "asOf": "2026-12-28",
+  "start": "2026-12-28",
+  "end": "2027-02-01",
   "sources": [
     {
       "id": "ecb",
@@ -69,8 +69,8 @@
     },
     "eurostat": {
       "ok": true,
-      "count": 7,
-      "message": "수집 성공 · 기간 내 7건",
+      "count": 9,
+      "message": "수집 성공 · 기간 내 9건",
       "attempts": [
         {
           "url": "https://ec.europa.eu/eurostat/o/calendars/eventsIcal?theme=0&category=2",
@@ -96,10 +96,6 @@
       "attempts": [
         {
           "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
-          "status": "ok"
-        },
-        {
-          "url": "https://www.snb.ch/public/ical/event/en/69b3a263-bd7b-4d7a-b393-648e1ba75b4a.ics",
           "status": "ok"
         },
         {
@@ -337,6 +333,10 @@
         {
           "url": "https://www.snb.ch/public/ical/event/en/7cec1b3f-c131-4a16-93a7-1f2318069f77.ics",
           "status": "ok"
+        },
+        {
+          "url": "https://www.snb.ch/public/ical/event/en/b3d8f21b-8b0d-4786-92e7-fb3df5ed06b7.ics",
+          "status": "ok"
         }
       ]
     },
@@ -424,7 +424,7 @@
           "status": "실패(HTTP 403)"
         },
         {
-          "url": "https://irish-presidency.consilium.europa.eu/api/events/?StartDate=2026-12-21&EndDate=2026-12-31&Types=271842c3-2535-4f5a-a049-bcdab2758865%2C800bbdac-845d-492c-876b-8cf61e9b195a%2C6b7901c5-1094-4713-add8-3364400eee98%2Ccffca3a4-ef72-4f31-8713-560fb82753fb&page=1",
+          "url": "https://irish-presidency.consilium.europa.eu/api/events/?StartDate=2026-12-28&EndDate=2026-12-31&Types=271842c3-2535-4f5a-a049-bcdab2758865%2C800bbdac-845d-492c-876b-8cf61e9b195a%2C6b7901c5-1094-4713-add8-3364400eee98%2Ccffca3a4-ef72-4f31-8713-560fb82753fb&page=1",
           "status": "실패(HTTP 403)"
         }
       ],
@@ -501,6 +501,24 @@
     {
       "date": "2027-01-19",
       "title": "유로지역 HICP 물가 발표",
+      "entity": "Eurostat",
+      "country": "EU",
+      "category": "통계발표",
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar"
+    },
+    {
+      "date": "2027-01-29",
+      "title": "EU·유로지역 GDP 속보 발표",
+      "entity": "Eurostat",
+      "country": "EU",
+      "category": "통계발표",
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar"
+    },
+    {
+      "date": "2027-02-01",
+      "title": "EU·유로지역 실업률 발표",
       "entity": "Eurostat",
       "country": "EU",
       "category": "통계발표",
