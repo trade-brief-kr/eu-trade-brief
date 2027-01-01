@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:41:31+09:00",
+  "generatedAt": "2027-01-01T09:44:11+09:00",
   "status": {
     "worldBank:NY.GDP.MKTP.CD": "ok",
     "worldBank:NY.GDP.PCAP.CD": "ok",
@@ -10,8 +10,8 @@
     "eurostat:namq_10_gdp": "ok(35개국)",
     "eurostat:prc_hicp_minr": "ok(35개국)",
     "eurostat:une_rt_m": "ok(32개국)",
-    "bis": "ok(48개 지역)",
-    "bis:series": "ok(49개 지역)",
+    "bis": "실패(HTTP 503)",
+    "bis:series": "실패(HTTP 503)",
     "comtrade": "ok(연간 2025 39개국, 월간 2025-12 38개국)",
     "outlook": {
       "ameco0.zip": "ok",
@@ -53,8 +53,8 @@
       "name": "IMF WEO (Datamapper)",
       "url": "https://www.imf.org/external/datamapper/api/v1/",
       "accessedAt": {
-        "NGDP_RPCH": "2026-12-01",
-        "PCPIPCH": "2026-12-01"
+        "NGDP_RPCH": "2027-01-01",
+        "PCPIPCH": "2027-01-01"
       },
       "note": "Datamapper API는 판(vintage) 필드를 제공하지 않음. CPI는 HICP와 정의 차이."
     }
@@ -74,14 +74,14 @@
         "url": "https://www.bundesbank.de/en"
       },
       "gdp": {
-        "value": 5050922925047.05,
+        "value": 5118495916654.89,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=DE"
       },
       "gdpPerCapita": {
-        "value": 60496.4350820414,
+        "value": 61283.111169914,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -91,10 +91,6 @@
         "value": 1.1,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            -0.9
-          ],
           [
             "2024-Q1",
             0.0
@@ -146,7 +142,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 83491249,
+        "value": 83522129,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -199,8 +195,8 @@
         }
       },
       "inflation": {
-        "value": 2.9,
-        "period": "2026-10",
+        "value": 2.7,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -289,6 +285,10 @@
           [
             "2026-10",
             2.9
+          ],
+          [
+            "2026-11",
+            2.7
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -298,7 +298,7 @@
       },
       "unemployment": {
         "value": 4.1,
-        "period": "2026-09",
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -326,7 +326,7 @@
           ],
           [
             "2025-07",
-            3.8
+            3.7
           ],
           [
             "2025-08",
@@ -366,7 +366,7 @@
           ],
           [
             "2026-05",
-            3.9
+            4.0
           ],
           [
             "2026-06",
@@ -378,10 +378,14 @@
           ],
           [
             "2026-08",
-            4.1
+            4.0
           ],
           [
             "2026-09",
+            4.1
+          ],
+          [
+            "2026-10",
             4.1
           ]
         ],
@@ -530,14 +534,14 @@
         "url": "https://www.banque-france.fr/en"
       },
       "gdp": {
-        "value": 3366315927447.33,
+        "value": 3379842729586.78,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=FR"
       },
       "gdpPerCapita": {
-        "value": 48985.7307807924,
+        "value": 48985.0347318866,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -547,10 +551,6 @@
         "value": -0.2,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            2.0
-          ],
           [
             "2024-Q1",
             2.1
@@ -602,7 +602,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 68720337,
+        "value": 68997455,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -655,8 +655,8 @@
         }
       },
       "inflation": {
-        "value": 3.7,
-        "period": "2026-10",
+        "value": 3.1,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -745,6 +745,10 @@
           [
             "2026-10",
             3.7
+          ],
+          [
+            "2026-11",
+            3.1
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -753,8 +757,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 8.5,
-        "period": "2026-09",
+        "value": 8.3,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -762,7 +766,7 @@
           ],
           [
             "2025-02",
-            7.5
+            7.6
           ],
           [
             "2025-03",
@@ -778,11 +782,11 @@
           ],
           [
             "2025-06",
-            7.7
+            7.6
           ],
           [
             "2025-07",
-            7.8
+            7.7
           ],
           [
             "2025-08",
@@ -798,7 +802,7 @@
           ],
           [
             "2025-11",
-            7.9
+            8.0
           ],
           [
             "2025-12",
@@ -806,7 +810,7 @@
           ],
           [
             "2026-01",
-            8.0
+            8.1
           ],
           [
             "2026-02",
@@ -834,11 +838,15 @@
           ],
           [
             "2026-08",
-            8.3
+            8.2
           ],
           [
             "2026-09",
-            8.5
+            8.3
+          ],
+          [
+            "2026-10",
+            8.3
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -986,21 +994,21 @@
         "url": "https://www.bankofengland.co.uk/"
       },
       "gdp": {
-        "value": 4002587541846.01,
+        "value": 4008819486936.78,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GB"
       },
       "gdpPerCapita": {
-        "value": 57601.9621201954,
+        "value": 57679.1960941668,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=GB"
       },
       "gdpGrowth": {
-        "value": 1.38844207858726,
+        "value": 1.31474048837619,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -1008,57 +1016,57 @@
         "series": [
           [
             "2014",
-            3.16017351468152
+            3.16017349663549
           ],
           [
             "2015",
-            2.14040560033371
+            2.14040559501902
           ],
           [
             "2016",
-            2.20652020635357
+            2.20652020841858
           ],
           [
             "2017",
-            3.02322219840339
+            3.02322220518028
           ],
           [
             "2018",
-            1.55133095078786
+            1.5513309459118
           ],
           [
             "2019",
-            1.25629899760824
+            1.25629902597674
           ],
           [
             "2020",
-            -10.047896637362
+            -10.047896655504
           ],
           [
             "2021",
-            8.5431118453255
+            8.54311185896519
           ],
           [
             "2022",
-            5.14970388522993
+            5.14970390672147
           ],
           [
             "2023",
-            0.271650048355255
+            0.27165001445033
           ],
           [
             "2024",
-            1.08027716858781
+            1.04241607295292
           ],
           [
             "2025",
-            1.38844207858726
+            1.31474048837619
           ]
         ],
         "seriesBasis": "연간 (%)"
       },
       "population": {
-        "value": 69487000,
+        "value": 69502000,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -1088,8 +1096,8 @@
           }
         },
         "inflation": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
-          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2027-01-01)",
+          "vintage": "조회일 2027-01-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
           "indicator": "PCPIPCH",
           "basis": "CPI 연평균 상승률 (%) · HICP와 정의 차이",
@@ -1116,30 +1124,6 @@
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GB",
         "series": [
-          [
-            "2014",
-            1.45112016293279
-          ],
-          [
-            "2015",
-            0.36804684232536
-          ],
-          [
-            "2016",
-            1.00841736811409
-          ],
-          [
-            "2017",
-            2.55775577557747
-          ],
-          [
-            "2018",
-            2.29283990345937
-          ],
-          [
-            "2019",
-            1.73810460086512
-          ],
           [
             "2020",
             0.989486703772491
@@ -1367,27 +1351,23 @@
         "url": "https://www.bancaditalia.it/"
       },
       "gdp": {
-        "value": 2551556954100.35,
+        "value": 2559414630840.19,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=IT"
       },
       "gdpPerCapita": {
-        "value": 43308.6403060733,
+        "value": 43421.7513744548,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=IT"
       },
       "gdpGrowth": {
-        "value": 0.8,
+        "value": 0.9,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            1.3
-          ],
           [
             "2024-Q1",
             0.8
@@ -1426,11 +1406,11 @@
           ],
           [
             "2026-Q2",
-            1.0
+            1.1
           ],
           [
             "2026-Q3",
-            0.8
+            0.9
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -1439,7 +1419,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 58915656,
+        "value": 58943146,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -1493,7 +1473,7 @@
       },
       "inflation": {
         "value": 5.6,
-        "period": "2026-10",
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -1582,6 +1562,10 @@
           [
             "2026-10",
             5.6
+          ],
+          [
+            "2026-11",
+            5.6
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -1590,8 +1574,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 6.3,
-        "period": "2026-09",
+        "value": 6.5,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -1631,7 +1615,7 @@
           ],
           [
             "2025-10",
-            5.8
+            5.7
           ],
           [
             "2025-11",
@@ -1647,11 +1631,11 @@
           ],
           [
             "2026-02",
-            5.6
+            5.7
           ],
           [
             "2026-03",
-            5.6
+            5.7
           ],
           [
             "2026-04",
@@ -1659,11 +1643,11 @@
           ],
           [
             "2026-05",
-            5.6
+            5.7
           ],
           [
             "2026-06",
-            6.1
+            6.2
           ],
           [
             "2026-07",
@@ -1671,11 +1655,15 @@
           ],
           [
             "2026-08",
-            6.2
+            6.3
           ],
           [
             "2026-09",
-            6.3
+            6.4
+          ],
+          [
+            "2026-10",
+            6.5
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -1823,14 +1811,14 @@
         "url": "https://www.bde.es/"
       },
       "gdp": {
-        "value": 1906453309985.88,
+        "value": 1909685061758.43,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=ES"
       },
       "gdpPerCapita": {
-        "value": 38627.2472148623,
+        "value": 38689.5480303069,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -1840,10 +1828,6 @@
         "value": 2.7,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            2.2
-          ],
           [
             "2024-Q1",
             3.1
@@ -1895,7 +1879,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 49355143,
+        "value": 49359198,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -1948,8 +1932,8 @@
         }
       },
       "inflation": {
-        "value": 4.9,
-        "period": "2026-10",
+        "value": 4.1,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -2038,6 +2022,10 @@
           [
             "2026-10",
             4.9
+          ],
+          [
+            "2026-11",
+            4.1
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -2047,7 +2035,7 @@
       },
       "unemployment": {
         "value": 10.3,
-        "period": "2026-09",
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -2099,7 +2087,7 @@
           ],
           [
             "2026-01",
-            10.3
+            10.2
           ],
           [
             "2026-02",
@@ -2131,6 +2119,10 @@
           ],
           [
             "2026-09",
+            10.3
+          ],
+          [
+            "2026-10",
             10.3
           ]
         ],
@@ -2279,14 +2271,14 @@
         "url": "https://www.dnb.nl/en/"
       },
       "gdp": {
-        "value": 1332767651100.39,
+        "value": 1322734530824.7,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=NL"
       },
       "gdpPerCapita": {
-        "value": 73683.917132794,
+        "value": 73131.3043252498,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -2296,10 +2288,6 @@
         "value": 2.1,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            -1.3
-          ],
           [
             "2024-Q1",
             -0.6
@@ -2351,7 +2339,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 18087633,
+        "value": 18087118,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -2404,8 +2392,8 @@
         }
       },
       "inflation": {
-        "value": 3.3,
-        "period": "2026-10",
+        "value": 2.9,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -2494,6 +2482,10 @@
           [
             "2026-10",
             3.3
+          ],
+          [
+            "2026-11",
+            2.9
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -2502,8 +2494,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 4.0,
-        "period": "2026-10",
+        "value": 4.2,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -2592,6 +2584,10 @@
           [
             "2026-10",
             4.0
+          ],
+          [
+            "2026-11",
+            4.2
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -2739,14 +2735,14 @@
         "url": "https://nbp.pl/en/"
       },
       "gdp": {
-        "value": 1035491784197.44,
+        "value": 1041178199053.41,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=PL"
       },
       "gdpPerCapita": {
-        "value": 28419.5777395638,
+        "value": 28591.9121819256,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -2756,10 +2752,6 @@
         "value": 3.6,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            1.9
-          ],
           [
             "2024-Q1",
             2.0
@@ -2811,7 +2803,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 36435861,
+        "value": 36415130,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -2865,7 +2857,7 @@
       },
       "inflation": {
         "value": 3.7,
-        "period": "2026-10",
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -2954,6 +2946,10 @@
           [
             "2026-10",
             3.7
+          ],
+          [
+            "2026-11",
+            3.7
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -2962,8 +2958,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 3.4,
-        "period": "2026-09",
+        "value": 3.6,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -2979,7 +2975,7 @@
           ],
           [
             "2025-04",
-            3.0
+            3.1
           ],
           [
             "2025-05",
@@ -2999,11 +2995,11 @@
           ],
           [
             "2025-09",
-            3.3
+            3.2
           ],
           [
             "2025-10",
-            3.3
+            3.2
           ],
           [
             "2025-11",
@@ -3035,19 +3031,23 @@
           ],
           [
             "2026-06",
-            3.4
+            3.5
           ],
           [
             "2026-07",
-            3.4
+            3.5
           ],
           [
             "2026-08",
-            3.4
+            3.6
           ],
           [
             "2026-09",
-            3.4
+            3.6
+          ],
+          [
+            "2026-10",
+            3.6
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -3202,20 +3202,16 @@
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BE"
       },
       "gdpPerCapita": {
-        "value": 60750.2735864647,
+        "value": 60864.3338700755,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=BE"
       },
       "gdpGrowth": {
-        "value": 0.7,
+        "value": 0.8,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            1.2
-          ],
           [
             "2024-Q1",
             1.2
@@ -3258,7 +3254,7 @@
           ],
           [
             "2026-Q3",
-            0.7
+            0.8
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -3267,7 +3263,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 11941781,
+        "value": 11919402,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -3320,8 +3316,8 @@
         }
       },
       "inflation": {
-        "value": 5.2,
-        "period": "2026-10",
+        "value": 5.1,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -3410,6 +3406,10 @@
           [
             "2026-10",
             5.2
+          ],
+          [
+            "2026-11",
+            5.1
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -3418,8 +3418,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 6.0,
-        "period": "2026-09",
+        "value": 6.6,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -3431,7 +3431,7 @@
           ],
           [
             "2025-03",
-            6.1
+            6.2
           ],
           [
             "2025-04",
@@ -3475,7 +3475,7 @@
           ],
           [
             "2026-02",
-            6.2
+            6.3
           ],
           [
             "2026-03",
@@ -3483,7 +3483,7 @@
           ],
           [
             "2026-04",
-            6.3
+            6.2
           ],
           [
             "2026-05",
@@ -3491,19 +3491,23 @@
           ],
           [
             "2026-06",
-            6.3
+            6.4
           ],
           [
             "2026-07",
-            6.0
+            6.3
           ],
           [
             "2026-08",
-            5.9
+            6.4
           ],
           [
             "2026-09",
-            6.0
+            6.6
+          ],
+          [
+            "2026-10",
+            6.6
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -3651,14 +3655,14 @@
         "url": "https://www.riksbank.se/en-gb/"
       },
       "gdp": {
-        "value": 668998664082.081,
+        "value": 676540484618.291,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=SE"
       },
       "gdpPerCapita": {
-        "value": 63133.2126736715,
+        "value": 63844.9321215908,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -3668,10 +3672,6 @@
         "value": 2.8,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            0.1
-          ],
           [
             "2024-Q1",
             1.9
@@ -3776,8 +3776,8 @@
         }
       },
       "inflation": {
-        "value": 0.6,
-        "period": "2026-10",
+        "value": 1.6,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -3866,6 +3866,10 @@
           [
             "2026-10",
             0.6
+          ],
+          [
+            "2026-11",
+            1.6
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -3874,8 +3878,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 8.2,
-        "period": "2026-10",
+        "value": 8.6,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -3964,6 +3968,10 @@
           [
             "2026-10",
             8.2
+          ],
+          [
+            "2026-11",
+            8.6
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -4118,7 +4126,7 @@
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CH"
       },
       "gdpPerCapita": {
-        "value": 114769.012314293,
+        "value": 114829.341555501,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -4128,10 +4136,6 @@
         "value": 2.6,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            0.9
-          ],
           [
             "2024-Q1",
             0.5
@@ -4183,7 +4187,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 9092436,
+        "value": 9087659,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -4236,8 +4240,8 @@
         }
       },
       "inflation": {
-        "value": 1.6,
-        "period": "2026-10",
+        "value": 1.5,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -4326,6 +4330,10 @@
           [
             "2026-10",
             1.6
+          ],
+          [
+            "2026-11",
+            1.5
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -4334,20 +4342,20 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 5.1,
-        "period": "2026-06",
+        "value": 5.6,
+        "period": "2026-09",
         "series": [
           [
             "2025-01",
-            4.4
+            4.5
           ],
           [
             "2025-02",
-            4.4
+            4.5
           ],
           [
             "2025-03",
-            4.5
+            4.6
           ],
           [
             "2025-04",
@@ -4391,7 +4399,7 @@
           ],
           [
             "2026-02",
-            4.8
+            4.9
           ],
           [
             "2026-03",
@@ -4408,6 +4416,18 @@
           [
             "2026-06",
             5.1
+          ],
+          [
+            "2026-07",
+            5.2
+          ],
+          [
+            "2026-08",
+            5.4
+          ],
+          [
+            "2026-09",
+            5.6
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -4555,27 +4575,23 @@
         "url": "https://www.oenb.at/en/"
       },
       "gdp": {
-        "value": 579470021095.418,
+        "value": 585552838971.49,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=AT"
       },
       "gdpPerCapita": {
-        "value": 62930.0351324599,
+        "value": 63601.5242320024,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=AT"
       },
       "gdpGrowth": {
-        "value": 0.6,
+        "value": 0.4,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            -1.8
-          ],
           [
             "2024-Q1",
             -1.5
@@ -4594,7 +4610,7 @@
           ],
           [
             "2025-Q1",
-            0.4
+            0.3
           ],
           [
             "2025-Q2",
@@ -4614,11 +4630,11 @@
           ],
           [
             "2026-Q2",
-            0.8
+            0.7
           ],
           [
             "2026-Q3",
-            0.6
+            0.4
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -4627,7 +4643,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 9208163,
+        "value": 9206585,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -4680,8 +4696,8 @@
         }
       },
       "inflation": {
-        "value": 3.5,
-        "period": "2026-10",
+        "value": 3.0,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -4770,6 +4786,10 @@
           [
             "2026-10",
             3.5
+          ],
+          [
+            "2026-11",
+            3.0
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -4778,8 +4798,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 6.3,
-        "period": "2026-09",
+        "value": 6.6,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -4859,11 +4879,15 @@
           ],
           [
             "2026-08",
-            6.7
+            6.6
           ],
           [
             "2026-09",
-            6.3
+            6.4
+          ],
+          [
+            "2026-10",
+            6.6
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -5018,20 +5042,16 @@
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CZ"
       },
       "gdpPerCapita": {
-        "value": 35917.2724081665,
+        "value": 35832.3822493006,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=CZ"
       },
       "gdpGrowth": {
-        "value": 1.6,
+        "value": 1.7,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            0.5
-          ],
           [
             "2024-Q1",
             0.6
@@ -5070,11 +5090,11 @@
           ],
           [
             "2026-Q2",
-            1.8
+            1.7
           ],
           [
             "2026-Q3",
-            1.6
+            1.7
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -5083,7 +5103,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 10886878,
+        "value": 10912670,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -5136,8 +5156,8 @@
         }
       },
       "inflation": {
-        "value": 2.1,
-        "period": "2026-10",
+        "value": 2.0,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -5226,6 +5246,10 @@
           [
             "2026-10",
             2.1
+          ],
+          [
+            "2026-11",
+            2.0
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -5234,8 +5258,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 2.8,
-        "period": "2026-09",
+        "value": 3.0,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -5263,7 +5287,7 @@
           ],
           [
             "2025-07",
-            2.8
+            2.9
           ],
           [
             "2025-08",
@@ -5307,7 +5331,7 @@
           ],
           [
             "2026-06",
-            3.2
+            3.3
           ],
           [
             "2026-07",
@@ -5319,7 +5343,11 @@
           ],
           [
             "2026-09",
-            2.8
+            2.9
+          ],
+          [
+            "2026-10",
+            3.0
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -5474,20 +5502,16 @@
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=HU"
       },
       "gdpPerCapita": {
-        "value": 25907.4743259406,
+        "value": 25908.2531324274,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=HU"
       },
       "gdpGrowth": {
-        "value": 1.5,
+        "value": 1.4,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            1.3
-          ],
           [
             "2024-Q1",
             1.8
@@ -5518,19 +5542,19 @@
           ],
           [
             "2025-Q4",
-            1.1
+            1.0
           ],
           [
             "2026-Q1",
-            1.9
-          ],
-          [
-            "2026-Q2",
             1.7
           ],
           [
+            "2026-Q2",
+            1.3
+          ],
+          [
             "2026-Q3",
-            1.5
+            1.4
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -5539,7 +5563,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 9514251,
+        "value": 9513965,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -5592,8 +5616,8 @@
         }
       },
       "inflation": {
-        "value": 2.4,
-        "period": "2026-10",
+        "value": 2.6,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -5682,6 +5706,10 @@
           [
             "2026-10",
             2.4
+          ],
+          [
+            "2026-11",
+            2.6
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -5690,8 +5718,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 4.6,
-        "period": "2026-09",
+        "value": 4.4,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -5776,6 +5804,10 @@
           [
             "2026-09",
             4.6
+          ],
+          [
+            "2026-10",
+            4.4
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -5930,7 +5962,7 @@
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=SK"
       },
       "gdpPerCapita": {
-        "value": 28543.6653439813,
+        "value": 28540.4179289996,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -5940,10 +5972,6 @@
         "value": 0.5,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            3.3
-          ],
           [
             "2024-Q1",
             3.6
@@ -5995,7 +6023,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 5413813,
+        "value": 5414429,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -6048,8 +6076,8 @@
         }
       },
       "inflation": {
-        "value": 2.9,
-        "period": "2026-10",
+        "value": 2.2,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -6138,6 +6166,10 @@
           [
             "2026-10",
             2.9
+          ],
+          [
+            "2026-11",
+            2.2
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -6147,7 +6179,7 @@
       },
       "unemployment": {
         "value": 5.7,
-        "period": "2026-09",
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -6203,15 +6235,15 @@
           ],
           [
             "2026-02",
-            5.8
+            5.7
           ],
           [
             "2026-03",
-            5.8
+            5.7
           ],
           [
             "2026-04",
-            5.8
+            5.7
           ],
           [
             "2026-05",
@@ -6231,6 +6263,10 @@
           ],
           [
             "2026-09",
+            5.6
+          ],
+          [
+            "2026-10",
             5.7
           ]
         ],
@@ -6379,27 +6415,23 @@
         "url": "https://www.bnr.ro/"
       },
       "gdp": {
-        "value": 428677977854.826,
+        "value": 431700170005.307,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=RO"
       },
       "gdpPerCapita": {
-        "value": 22537.9532108047,
+        "value": 22670.6646916172,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=RO"
       },
       "gdpGrowth": {
-        "value": 0.3,
+        "value": 0.4,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            2.6
-          ],
           [
             "2024-Q1",
             2.1
@@ -6410,7 +6442,7 @@
           ],
           [
             "2024-Q3",
-            0.6
+            0.5
           ],
           [
             "2024-Q4",
@@ -6422,11 +6454,11 @@
           ],
           [
             "2025-Q2",
-            1.7
+            1.8
           ],
           [
             "2025-Q3",
-            1.5
+            1.4
           ],
           [
             "2025-Q4",
@@ -6438,11 +6470,11 @@
           ],
           [
             "2026-Q2",
-            -1.9
+            -1.8
           ],
           [
             "2026-Q3",
-            0.3
+            0.4
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -6451,7 +6483,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 19020271,
+        "value": 19042237,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -6459,8 +6491,8 @@
       },
       "outlook": {
         "gdp": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
-          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2027-01-01)",
+          "vintage": "조회일 2027-01-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH",
           "indicator": "NGDP_RPCH",
           "basis": "실질 GDP 전년비 (%)",
@@ -6480,8 +6512,8 @@
           }
         },
         "inflation": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
-          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2027-01-01)",
+          "vintage": "조회일 2027-01-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
           "indicator": "PCPIPCH",
           "basis": "CPI 연평균 상승률 (%) · HICP와 정의 차이",
@@ -6502,8 +6534,8 @@
         }
       },
       "inflation": {
-        "value": 7.0,
-        "period": "2026-10",
+        "value": 6.7,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -6592,6 +6624,10 @@
           [
             "2026-10",
             7.0
+          ],
+          [
+            "2026-11",
+            6.7
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -6601,7 +6637,7 @@
       },
       "unemployment": {
         "value": 6.3,
-        "period": "2026-09",
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -6677,14 +6713,18 @@
           ],
           [
             "2026-07",
-            6.4
+            6.5
           ],
           [
             "2026-08",
-            6.4
+            6.5
           ],
           [
             "2026-09",
+            6.5
+          ],
+          [
+            "2026-10",
             6.3
           ]
         ],
@@ -6833,14 +6873,14 @@
         "url": "https://www.nationalbanken.dk/en"
       },
       "gdp": {
-        "value": 462526660468.393,
+        "value": 470948359667.358,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=DK"
       },
       "gdpPerCapita": {
-        "value": 76970.1535217919,
+        "value": 78371.628367809,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -6850,10 +6890,6 @@
         "value": 3.2,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            2.1
-          ],
           [
             "2024-Q1",
             0.9
@@ -6958,8 +6994,8 @@
         }
       },
       "inflation": {
-        "value": 2.1,
-        "period": "2026-10",
+        "value": 2.3,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -7048,6 +7084,10 @@
           [
             "2026-10",
             2.1
+          ],
+          [
+            "2026-11",
+            2.3
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -7056,8 +7096,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 6.8,
-        "period": "2026-09",
+        "value": 6.6,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -7117,7 +7157,7 @@
           ],
           [
             "2026-03",
-            6.6
+            6.7
           ],
           [
             "2026-04",
@@ -7133,15 +7173,19 @@
           ],
           [
             "2026-07",
-            6.7
+            6.6
           ],
           [
             "2026-08",
-            5.8
+            5.7
           ],
           [
             "2026-09",
-            6.8
+            6.7
+          ],
+          [
+            "2026-10",
+            6.6
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -7289,14 +7333,14 @@
         "url": "https://www.suomenpankki.fi/en/"
       },
       "gdp": {
-        "value": 317039368819.607,
+        "value": 318410038365.098,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=FI"
       },
       "gdpPerCapita": {
-        "value": 56148.580949046,
+        "value": 56411.4116059095,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -7307,10 +7351,6 @@
         "period": "2026-Q3",
         "series": [
           [
-            "2023-Q4",
-            -1.2
-          ],
-          [
             "2024-Q1",
             -0.2
           ],
@@ -7320,7 +7360,7 @@
           ],
           [
             "2024-Q3",
-            2.1
+            2.2
           ],
           [
             "2024-Q4",
@@ -7328,19 +7368,19 @@
           ],
           [
             "2025-Q1",
-            1.3
+            1.2
           ],
           [
             "2025-Q2",
-            1.1
+            1.0
           ],
           [
             "2025-Q3",
-            0.3
+            0.2
           ],
           [
             "2025-Q4",
-            0.7
+            0.6
           ],
           [
             "2026-Q1",
@@ -7361,7 +7401,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 5646436,
+        "value": 5644426,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -7414,8 +7454,8 @@
         }
       },
       "inflation": {
-        "value": 3.2,
-        "period": "2026-10",
+        "value": 3.1,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -7504,6 +7544,10 @@
           [
             "2026-10",
             3.2
+          ],
+          [
+            "2026-11",
+            3.1
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -7512,8 +7556,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 10.6,
-        "period": "2026-10",
+        "value": 10.4,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -7602,6 +7646,10 @@
           [
             "2026-10",
             10.6
+          ],
+          [
+            "2026-11",
+            10.4
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -7767,14 +7815,6 @@
         "period": "2026-Q2",
         "series": [
           [
-            "2023-Q3",
-            -1.9
-          ],
-          [
-            "2023-Q4",
-            0.9
-          ],
-          [
             "2024-Q1",
             0.7
           ],
@@ -7874,8 +7914,8 @@
         }
       },
       "inflation": {
-        "value": 3.5,
-        "period": "2026-10",
+        "value": 3.3,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -7964,6 +8004,10 @@
           [
             "2026-10",
             3.5
+          ],
+          [
+            "2026-11",
+            3.3
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -7972,8 +8016,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 5.0,
-        "period": "2026-09",
+        "value": 4.6,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -7997,7 +8041,7 @@
           ],
           [
             "2025-06",
-            5.3
+            5.4
           ],
           [
             "2025-07",
@@ -8017,7 +8061,7 @@
           ],
           [
             "2025-11",
-            4.6
+            4.7
           ],
           [
             "2025-12",
@@ -8058,6 +8102,10 @@
           [
             "2026-09",
             5.0
+          ],
+          [
+            "2026-10",
+            4.6
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -8205,42 +8253,38 @@
         "url": "https://www.centralbank.ie/"
       },
       "gdp": {
-        "value": 721701359046.313,
+        "value": 680748080792.328,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=IE"
       },
       "gdpPerCapita": {
-        "value": 131592.462547877,
+        "value": 124327.966098746,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=IE"
       },
       "gdpGrowth": {
-        "value": 3.6,
+        "value": 4.9,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            -7.8
-          ],
           [
             "2024-Q1",
             -0.8
           ],
           [
             "2024-Q2",
-            -1.4
+            -1.3
           ],
           [
             "2024-Q3",
-            4.9
+            4.8
           ],
           [
             "2024-Q4",
-            12.2
+            12.3
           ],
           [
             "2025-Q1",
@@ -8248,7 +8292,7 @@
           ],
           [
             "2025-Q2",
-            11.7
+            11.8
           ],
           [
             "2025-Q3",
@@ -8260,15 +8304,15 @@
           ],
           [
             "2026-Q1",
-            -13.4
+            -13.2
           ],
           [
             "2026-Q2",
-            -0.4
+            -0.1
           ],
           [
             "2026-Q3",
-            3.6
+            4.9
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -8277,7 +8321,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 5484367,
+        "value": 5475422,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -8330,8 +8374,8 @@
         }
       },
       "inflation": {
-        "value": 4.2,
-        "period": "2026-10",
+        "value": 4.1,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -8420,6 +8464,10 @@
           [
             "2026-10",
             4.2
+          ],
+          [
+            "2026-11",
+            4.1
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -8428,8 +8476,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 4.8,
-        "period": "2026-10",
+        "value": 4.7,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -8437,7 +8485,7 @@
           ],
           [
             "2025-02",
-            4.4
+            4.5
           ],
           [
             "2025-03",
@@ -8445,11 +8493,11 @@
           ],
           [
             "2025-04",
-            4.6
+            4.5
           ],
           [
             "2025-05",
-            4.6
+            4.5
           ],
           [
             "2025-06",
@@ -8469,7 +8517,7 @@
           ],
           [
             "2025-10",
-            4.7
+            4.6
           ],
           [
             "2025-11",
@@ -8477,7 +8525,7 @@
           ],
           [
             "2025-12",
-            4.7
+            4.8
           ],
           [
             "2026-01",
@@ -8485,7 +8533,7 @@
           ],
           [
             "2026-02",
-            5.0
+            5.1
           ],
           [
             "2026-03",
@@ -8517,7 +8565,11 @@
           ],
           [
             "2026-10",
-            4.8
+            4.7
+          ],
+          [
+            "2026-11",
+            4.7
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -8665,14 +8717,14 @@
         "url": "https://www.bportugal.pt/en"
       },
       "gdp": {
-        "value": 346639825141.821,
+        "value": 348643001618.407,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=PT"
       },
       "gdpPerCapita": {
-        "value": 32081.8106150292,
+        "value": 30567.6313646244,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -8682,10 +8734,6 @@
         "value": 2.4,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            2.7
-          ],
           [
             "2024-Q1",
             2.4
@@ -8737,7 +8785,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 10804871,
+        "value": 11405627,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -8790,8 +8838,8 @@
         }
       },
       "inflation": {
-        "value": 3.9,
-        "period": "2026-10",
+        "value": 3.4,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -8880,6 +8928,10 @@
           [
             "2026-10",
             3.9
+          ],
+          [
+            "2026-11",
+            3.4
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -8888,8 +8940,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 5.6,
-        "period": "2026-09",
+        "value": 5.7,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -8921,7 +8973,7 @@
           ],
           [
             "2025-08",
-            5.8
+            5.9
           ],
           [
             "2025-09",
@@ -8973,7 +9025,11 @@
           ],
           [
             "2026-09",
-            5.6
+            5.5
+          ],
+          [
+            "2026-10",
+            5.7
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -9128,31 +9184,23 @@
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GR"
       },
       "gdpPerCapita": {
-        "value": 26948.0070432791,
+        "value": 27063.6556060571,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=GR"
       },
       "gdpGrowth": {
-        "value": 1.9,
-        "period": "2026-Q2",
+        "value": 2.0,
+        "period": "2026-Q3",
         "series": [
           [
-            "2023-Q3",
-            1.8
-          ],
-          [
-            "2023-Q4",
-            1.5
-          ],
-          [
             "2024-Q1",
-            1.8
+            2.1
           ],
           [
             "2024-Q2",
-            1.8
+            1.9
           ],
           [
             "2024-Q3",
@@ -9160,11 +9208,11 @@
           ],
           [
             "2024-Q4",
-            2.2
+            2.1
           ],
           [
             "2025-Q1",
-            2.4
+            2.3
           ],
           [
             "2025-Q2",
@@ -9172,19 +9220,23 @@
           ],
           [
             "2025-Q3",
-            2.1
+            2.2
           ],
           [
             "2025-Q4",
-            2.3
+            2.1
           ],
           [
             "2026-Q1",
-            2.0
+            1.9
           ],
           [
             "2026-Q2",
-            1.9
+            1.8
+          ],
+          [
+            "2026-Q3",
+            2.0
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -9193,7 +9245,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 10413962,
+        "value": 10369461,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -9246,8 +9298,8 @@
         }
       },
       "inflation": {
-        "value": 5.7,
-        "period": "2026-10",
+        "value": 4.4,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -9336,6 +9388,10 @@
           [
             "2026-10",
             5.7
+          ],
+          [
+            "2026-11",
+            4.4
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -9344,8 +9400,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 7.6,
-        "period": "2026-09",
+        "value": 7.7,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -9381,7 +9437,7 @@
           ],
           [
             "2025-09",
-            8.8
+            8.7
           ],
           [
             "2025-10",
@@ -9401,7 +9457,7 @@
           ],
           [
             "2026-02",
-            9.9
+            10.0
           ],
           [
             "2026-03",
@@ -9413,23 +9469,27 @@
           ],
           [
             "2026-05",
-            7.8
-          ],
-          [
-            "2026-06",
-            8.0
-          ],
-          [
-            "2026-07",
             7.9
           ],
           [
+            "2026-06",
+            8.1
+          ],
+          [
+            "2026-07",
+            8.4
+          ],
+          [
             "2026-08",
-            7.4
+            7.9
           ],
           [
             "2026-09",
-            7.6
+            8.0
+          ],
+          [
+            "2026-10",
+            7.7
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -9577,14 +9637,14 @@
         "url": "https://www.bnb.bg/?toLang=_EN"
       },
       "gdp": {
-        "value": 130777235529.606,
+        "value": 131374927524.045,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BG"
       },
       "gdpPerCapita": {
-        "value": 20328.1667065538,
+        "value": 20430.6571100195,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -9594,10 +9654,6 @@
         "value": 2.5,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            2.0
-          ],
           [
             "2024-Q1",
             2.3
@@ -9649,7 +9705,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 6433302,
+        "value": 6430284,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -9702,8 +9758,8 @@
         }
       },
       "inflation": {
-        "value": 5.9,
-        "period": "2026-10",
+        "value": 6.0,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -9792,6 +9848,10 @@
           [
             "2026-10",
             5.9
+          ],
+          [
+            "2026-11",
+            6.0
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -9801,7 +9861,7 @@
       },
       "unemployment": {
         "value": 3.4,
-        "period": "2026-09",
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -9881,10 +9941,14 @@
           ],
           [
             "2026-08",
-            3.5
+            3.4
           ],
           [
             "2026-09",
+            3.4
+          ],
+          [
+            "2026-10",
             3.4
           ]
         ],
@@ -10033,14 +10097,14 @@
         "url": "https://www.hnb.hr/en/"
       },
       "gdp": {
-        "value": 105060182186.274,
+        "value": 106247911303.786,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=HR"
       },
       "gdpPerCapita": {
-        "value": 27103.9116109268,
+        "value": 27418.8653511853,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -10050,10 +10114,6 @@
         "value": 2.9,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            6.0
-          ],
           [
             "2024-Q1",
             4.6
@@ -10105,7 +10165,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 3876200,
+        "value": 3874993,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -10158,8 +10218,8 @@
         }
       },
       "inflation": {
-        "value": 4.4,
-        "period": "2026-10",
+        "value": 3.8,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -10248,6 +10308,10 @@
           [
             "2026-10",
             4.4
+          ],
+          [
+            "2026-11",
+            3.8
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -10256,8 +10320,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 4.3,
-        "period": "2026-09",
+        "value": 4.4,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -10285,7 +10349,7 @@
           ],
           [
             "2025-07",
-            4.9
+            4.8
           ],
           [
             "2025-08",
@@ -10305,43 +10369,47 @@
           ],
           [
             "2025-12",
-            4.8
+            4.9
           ],
           [
             "2026-01",
-            4.8
+            4.9
           ],
           [
             "2026-02",
-            4.6
+            4.8
           ],
           [
             "2026-03",
-            4.5
+            4.6
           ],
           [
             "2026-04",
-            4.4
+            4.5
           ],
           [
             "2026-05",
-            4.4
+            4.5
           ],
           [
             "2026-06",
-            4.4
+            4.5
           ],
           [
             "2026-07",
-            4.4
+            4.5
           ],
           [
             "2026-08",
-            4.3
+            4.4
           ],
           [
             "2026-09",
-            4.3
+            4.4
+          ],
+          [
+            "2026-10",
+            4.4
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -10489,14 +10557,14 @@
         "url": "https://www.bsi.si/en"
       },
       "gdp": {
-        "value": 79648204979.3618,
+        "value": 80421666006.9983,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=SI"
       },
       "gdpPerCapita": {
-        "value": 37376.2216079138,
+        "value": 37703.9183259649,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -10506,10 +10574,6 @@
         "value": 3.4,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            3.2
-          ],
           [
             "2024-Q1",
             3.5
@@ -10561,7 +10625,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 2130986,
+        "value": 2132979,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -10614,8 +10678,8 @@
         }
       },
       "inflation": {
-        "value": 3.8,
-        "period": "2026-10",
+        "value": 3.7,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -10704,6 +10768,10 @@
           [
             "2026-10",
             3.8
+          ],
+          [
+            "2026-11",
+            3.7
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -10712,8 +10780,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 3.6,
-        "period": "2026-09",
+        "value": 3.9,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -10757,7 +10825,7 @@
           ],
           [
             "2025-11",
-            4.2
+            4.1
           ],
           [
             "2025-12",
@@ -10798,6 +10866,10 @@
           [
             "2026-09",
             3.6
+          ],
+          [
+            "2026-10",
+            3.9
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -10945,14 +11017,14 @@
         "url": "https://nbs.rs/en/"
       },
       "gdp": {
-        "value": 99953324472.9042,
+        "value": 101547466035.235,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=RS"
       },
       "gdpPerCapita": {
-        "value": 15262.0464193413,
+        "value": 15503.6642592362,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -10962,14 +11034,6 @@
         "value": 3.8,
         "period": "2026-Q2",
         "series": [
-          [
-            "2023-Q3",
-            4.9
-          ],
-          [
-            "2023-Q4",
-            5.1
-          ],
           [
             "2024-Q1",
             4.4
@@ -11017,7 +11081,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 6549143,
+        "value": 6549901,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -11070,8 +11134,8 @@
         }
       },
       "inflation": {
-        "value": 4.5,
-        "period": "2026-10",
+        "value": 4.7,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -11160,6 +11224,10 @@
           [
             "2026-10",
             4.5
+          ],
+          [
+            "2026-11",
+            4.7
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -11366,27 +11434,23 @@
         "url": "https://www.lb.lt/en/"
       },
       "gdp": {
-        "value": 95210150818.3512,
+        "value": 96175331564.9532,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=LT"
       },
       "gdpPerCapita": {
-        "value": 32958.6706396386,
+        "value": 33288.7056457704,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=LT"
       },
       "gdpGrowth": {
-        "value": 2.3,
+        "value": 2.4,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            5.0
-          ],
           [
             "2024-Q1",
             3.8
@@ -11429,7 +11493,7 @@
           ],
           [
             "2026-Q3",
-            2.3
+            2.4
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -11438,7 +11502,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 2888774,
+        "value": 2889128,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -11491,8 +11555,8 @@
         }
       },
       "inflation": {
-        "value": 6.1,
-        "period": "2026-10",
+        "value": 6.0,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -11581,6 +11645,10 @@
           [
             "2026-10",
             6.1
+          ],
+          [
+            "2026-11",
+            6.0
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -11589,8 +11657,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 6.2,
-        "period": "2026-09",
+        "value": 6.6,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -11666,15 +11734,19 @@
           ],
           [
             "2026-07",
-            6.2
+            6.7
           ],
           [
             "2026-08",
-            6.1
+            6.6
           ],
           [
             "2026-09",
-            6.2
+            6.7
+          ],
+          [
+            "2026-10",
+            6.6
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -11822,31 +11894,23 @@
         "url": "https://www.bank.lv/en/"
       },
       "gdp": {
-        "value": 48618869160.3254,
+        "value": 49328176525.3274,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=LV"
       },
       "gdpPerCapita": {
-        "value": 26311.9730706362,
+        "value": 26623.1386053706,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=LV"
       },
       "gdpGrowth": {
-        "value": 3.5,
-        "period": "2026-Q2",
+        "value": 2.6,
+        "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q3",
-            -1.3
-          ],
-          [
-            "2023-Q4",
-            -1.8
-          ],
           [
             "2024-Q1",
             -1.7
@@ -11873,7 +11937,7 @@
           ],
           [
             "2025-Q3",
-            2.4
+            2.5
           ],
           [
             "2025-Q4",
@@ -11881,11 +11945,15 @@
           ],
           [
             "2026-Q1",
-            2.9
+            2.8
           ],
           [
             "2026-Q2",
-            3.5
+            3.2
+          ],
+          [
+            "2026-Q3",
+            2.6
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -11894,7 +11962,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 1847785,
+        "value": 1852831,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -11947,8 +12015,8 @@
         }
       },
       "inflation": {
-        "value": 3.1,
-        "period": "2026-10",
+        "value": 3.5,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -12037,6 +12105,10 @@
           [
             "2026-10",
             3.1
+          ],
+          [
+            "2026-11",
+            3.5
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -12045,8 +12117,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 7.3,
-        "period": "2026-09",
+        "value": 6.8,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -12082,7 +12154,7 @@
           ],
           [
             "2025-09",
-            7.0
+            7.1
           ],
           [
             "2025-10",
@@ -12110,7 +12182,7 @@
           ],
           [
             "2026-04",
-            6.8
+            6.9
           ],
           [
             "2026-05",
@@ -12118,19 +12190,23 @@
           ],
           [
             "2026-06",
-            7.1
+            7.0
           ],
           [
             "2026-07",
-            7.3
+            7.0
           ],
           [
             "2026-08",
-            7.3
+            6.9
           ],
           [
             "2026-09",
-            7.3
+            6.7
+          ],
+          [
+            "2026-10",
+            6.8
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -12278,27 +12354,23 @@
         "url": "https://www.eestipank.ee/en"
       },
       "gdp": {
-        "value": 47030833798.5866,
+        "value": 47317799796.1913,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=EE"
       },
       "gdpPerCapita": {
-        "value": 34417.6320815138,
+        "value": 34655.6609535813,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=EE"
       },
       "gdpGrowth": {
-        "value": 2.2,
+        "value": 2.9,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            -1.0
-          ],
           [
             "2024-Q1",
             0.3
@@ -12317,7 +12389,7 @@
           ],
           [
             "2025-Q1",
-            0.1
+            0.2
           ],
           [
             "2025-Q2",
@@ -12325,7 +12397,7 @@
           ],
           [
             "2025-Q3",
-            1.5
+            1.4
           ],
           [
             "2025-Q4",
@@ -12337,11 +12409,11 @@
           ],
           [
             "2026-Q2",
-            1.8
+            2.0
           ],
           [
             "2026-Q3",
-            2.2
+            2.9
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -12350,7 +12422,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 1366475,
+        "value": 1365370,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -12403,8 +12475,8 @@
         }
       },
       "inflation": {
-        "value": 3.6,
-        "period": "2026-10",
+        "value": 4.3,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -12493,6 +12565,10 @@
           [
             "2026-10",
             3.6
+          ],
+          [
+            "2026-11",
+            4.3
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -12501,8 +12577,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 8.0,
-        "period": "2026-09",
+        "value": 8.2,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -12510,15 +12586,15 @@
           ],
           [
             "2025-02",
-            8.6
+            8.5
           ],
           [
             "2025-03",
-            8.3
+            8.2
           ],
           [
             "2025-04",
-            8.0
+            7.9
           ],
           [
             "2025-05",
@@ -12526,15 +12602,15 @@
           ],
           [
             "2025-06",
-            7.2
+            7.4
           ],
           [
             "2025-07",
-            7.6
+            7.9
           ],
           [
             "2025-08",
-            7.1
+            7.2
           ],
           [
             "2025-09",
@@ -12546,27 +12622,27 @@
           ],
           [
             "2025-11",
-            6.5
-          ],
-          [
-            "2025-12",
-            6.6
-          ],
-          [
-            "2026-01",
             6.4
           ],
           [
-            "2026-02",
-            7.1
-          ],
-          [
-            "2026-03",
+            "2025-12",
             6.5
           ],
           [
+            "2026-01",
+            6.3
+          ],
+          [
+            "2026-02",
+            7.0
+          ],
+          [
+            "2026-03",
+            6.3
+          ],
+          [
             "2026-04",
-            6.6
+            6.5
           ],
           [
             "2026-05",
@@ -12574,19 +12650,23 @@
           ],
           [
             "2026-06",
-            6.7
+            6.9
           ],
           [
             "2026-07",
-            7.7
+            7.9
           ],
           [
             "2026-08",
-            7.8
+            7.9
           ],
           [
             "2026-09",
-            8.0
+            8.1
+          ],
+          [
+            "2026-10",
+            8.2
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -12741,24 +12821,16 @@
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=LU"
       },
       "gdpPerCapita": {
-        "value": 147252.179121515,
+        "value": 147360.290955571,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=LU"
       },
       "gdpGrowth": {
-        "value": 1.3,
-        "period": "2026-Q2",
+        "value": 0.9,
+        "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q3",
-            0.5
-          ],
-          [
-            "2023-Q4",
-            -0.4
-          ],
           [
             "2024-Q1",
             3.0
@@ -12769,11 +12841,11 @@
           ],
           [
             "2024-Q3",
-            0.0
+            0.1
           ],
           [
             "2024-Q4",
-            3.1
+            3.0
           ],
           [
             "2025-Q1",
@@ -12781,7 +12853,7 @@
           ],
           [
             "2025-Q2",
-            0.1
+            0.0
           ],
           [
             "2025-Q3",
@@ -12789,15 +12861,19 @@
           ],
           [
             "2025-Q4",
-            2.7
-          ],
-          [
-            "2026-Q1",
             2.8
           ],
           [
+            "2026-Q1",
+            3.1
+          ],
+          [
             "2026-Q2",
-            1.3
+            2.2
+          ],
+          [
+            "2026-Q3",
+            0.9
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -12806,7 +12882,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 686970,
+        "value": 686466,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -12859,8 +12935,8 @@
         }
       },
       "inflation": {
-        "value": 4.9,
-        "period": "2026-10",
+        "value": 3.7,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -12949,6 +13025,10 @@
           [
             "2026-10",
             4.9
+          ],
+          [
+            "2026-11",
+            3.7
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -12957,8 +13037,8 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 7.3,
-        "period": "2026-09",
+        "value": 7.4,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -12982,7 +13062,7 @@
           ],
           [
             "2025-06",
-            6.5
+            6.4
           ],
           [
             "2025-07",
@@ -13006,43 +13086,47 @@
           ],
           [
             "2025-12",
-            6.9
+            7.0
           ],
           [
             "2026-01",
-            7.0
+            7.1
           ],
           [
             "2026-02",
-            7.0
+            7.2
           ],
           [
             "2026-03",
-            7.1
+            7.2
           ],
           [
             "2026-04",
-            7.1
+            7.2
           ],
           [
             "2026-05",
-            7.0
+            7.1
           ],
           [
             "2026-06",
-            7.1
+            7.3
           ],
           [
             "2026-07",
-            7.1
+            7.2
           ],
           [
             "2026-08",
-            7.3
+            7.4
           ],
           [
             "2026-09",
-            7.3
+            7.5
+          ],
+          [
+            "2026-10",
+            7.4
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -13190,14 +13274,14 @@
         "url": "https://www.centralbank.cy/en/"
       },
       "gdp": {
-        "value": 41225787247.3309,
+        "value": 43294241719.7725,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CY"
       },
       "gdpPerCapita": {
-        "value": 41783.08984375,
+        "value": 43879.5078125,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -13207,10 +13291,6 @@
         "value": 3.1,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            7.0
-          ],
           [
             "2024-Q1",
             7.2
@@ -13315,8 +13395,8 @@
         }
       },
       "inflation": {
-        "value": 5.4,
-        "period": "2026-10",
+        "value": 4.6,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -13405,6 +13485,10 @@
           [
             "2026-10",
             5.4
+          ],
+          [
+            "2026-11",
+            4.6
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -13414,7 +13498,7 @@
       },
       "unemployment": {
         "value": 4.0,
-        "period": "2026-09",
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
@@ -13446,7 +13530,7 @@
           ],
           [
             "2025-08",
-            4.2
+            4.3
           ],
           [
             "2025-09",
@@ -13482,7 +13566,7 @@
           ],
           [
             "2026-05",
-            3.7
+            3.8
           ],
           [
             "2026-06",
@@ -13498,6 +13582,10 @@
           ],
           [
             "2026-09",
+            4.0
+          ],
+          [
+            "2026-10",
             4.0
           ]
         ],
@@ -13646,14 +13734,14 @@
         "url": "https://www.centralbankmalta.org/"
       },
       "gdp": {
-        "value": 27771821560.9411,
+        "value": 27898853474.2431,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=MT"
       },
       "gdpPerCapita": {
-        "value": 47906.9000057635,
+        "value": 47997.8623286339,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -13663,10 +13751,6 @@
         "value": 5.5,
         "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q4",
-            7.1
-          ],
           [
             "2024-Q1",
             7.3
@@ -13718,7 +13802,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 579704,
+        "value": 581252,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -13771,8 +13855,8 @@
         }
       },
       "inflation": {
-        "value": 2.3,
-        "period": "2026-10",
+        "value": 2.4,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -13861,6 +13945,10 @@
           [
             "2026-10",
             2.3
+          ],
+          [
+            "2026-11",
+            2.4
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -14102,70 +14190,66 @@
         "url": "https://www.cb.is/"
       },
       "gdp": {
-        "value": 38582528789.0033,
+        "value": 38470520937.5694,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=IS"
       },
       "gdpPerCapita": {
-        "value": 98323.4849517418,
+        "value": 98168.1337782849,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=IS"
       },
       "gdpGrowth": {
-        "value": 0.3,
-        "period": "2026-Q2",
+        "value": -3.2,
+        "period": "2026-Q3",
         "series": [
           [
-            "2023-Q3",
-            3.3
-          ],
-          [
-            "2023-Q4",
-            -0.4
-          ],
-          [
             "2024-Q1",
-            -1.2
+            -1.0
           ],
           [
             "2024-Q2",
-            -1.7
+            -1.5
           ],
           [
             "2024-Q3",
-            1.1
-          ],
-          [
-            "2024-Q4",
-            -1.7
-          ],
-          [
-            "2025-Q1",
             1.4
           ],
           [
+            "2024-Q4",
+            -1.4
+          ],
+          [
+            "2025-Q1",
+            2.7
+          ],
+          [
             "2025-Q2",
-            -0.3
+            0.3
           ],
           [
             "2025-Q3",
-            1.0
+            1.7
           ],
           [
             "2025-Q4",
-            2.3
+            2.1
           ],
           [
             "2026-Q1",
-            3.7
+            3.8
           ],
           [
             "2026-Q2",
-            0.3
+            1.1
+          ],
+          [
+            "2026-Q3",
+            -3.2
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -14174,7 +14258,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 392404,
+        "value": 391884,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -14227,8 +14311,8 @@
         }
       },
       "inflation": {
-        "value": 5.7,
-        "period": "2026-10",
+        "value": 5.4,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -14317,6 +14401,10 @@
           [
             "2026-10",
             5.7
+          ],
+          [
+            "2026-11",
+            5.4
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -14325,72 +14413,72 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 5.9,
-        "period": "2026-09",
+        "value": 6.2,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
-            3.9
+            3.8
           ],
           [
             "2025-02",
-            4.0
+            3.8
           ],
           [
             "2025-03",
-            4.0
+            3.8
           ],
           [
             "2025-04",
-            4.0
+            3.8
           ],
           [
             "2025-05",
-            4.1
+            3.9
           ],
           [
             "2025-06",
-            4.2
+            4.0
           ],
           [
             "2025-07",
-            4.4
+            4.1
           ],
           [
             "2025-08",
-            4.6
+            4.3
           ],
           [
             "2025-09",
-            4.8
+            4.4
           ],
           [
             "2025-10",
-            5.0
+            4.6
           ],
           [
             "2025-11",
-            5.2
+            4.8
           ],
           [
             "2025-12",
-            5.4
+            5.1
           ],
           [
             "2026-01",
-            5.6
+            5.3
           ],
           [
             "2026-02",
-            5.7
+            5.5
           ],
           [
             "2026-03",
-            5.8
+            5.6
           ],
           [
             "2026-04",
-            5.8
+            5.7
           ],
           [
             "2026-05",
@@ -14398,19 +14486,23 @@
           ],
           [
             "2026-06",
-            5.8
+            5.9
           ],
           [
             "2026-07",
-            5.9
+            6.0
           ],
           [
             "2026-08",
-            5.9
+            6.0
           ],
           [
             "2026-09",
-            5.9
+            6.1
+          ],
+          [
+            "2026-10",
+            6.2
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -14558,14 +14650,14 @@
         "url": "https://www.bankofalbania.org/"
       },
       "gdp": {
-        "value": 30540188271.3421,
+        "value": 30511562038.7526,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=AL"
       },
       "gdpPerCapita": {
-        "value": 12998.147869552,
+        "value": 12985.7321895831,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -14575,14 +14667,6 @@
         "value": 3.6,
         "period": "2026-Q2",
         "series": [
-          [
-            "2023-Q3",
-            4.1
-          ],
-          [
-            "2023-Q4",
-            3.7
-          ],
           [
             "2024-Q1",
             4.1
@@ -14630,7 +14714,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 2349580,
+        "value": 2349622,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -14660,8 +14744,8 @@
           }
         },
         "inflation": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
-          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2027-01-01)",
+          "vintage": "조회일 2027-01-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
           "indicator": "PCPIPCH",
           "basis": "CPI 연평균 상승률 (%) · HICP와 정의 차이",
@@ -14683,7 +14767,7 @@
       },
       "inflation": {
         "value": 3.5,
-        "period": "2026-10",
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -14771,6 +14855,10 @@
           ],
           [
             "2026-10",
+            3.5
+          ],
+          [
+            "2026-11",
             3.5
           ]
         ],
@@ -14877,14 +14965,14 @@
         "url": "https://www.nbrm.mk/"
       },
       "gdp": {
-        "value": 19101199817.0174,
+        "value": 20222114609.8816,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=MK"
       },
       "gdpPerCapita": {
-        "value": 10489.9255355525,
+        "value": 11107.9454206937,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -14894,14 +14982,6 @@
         "value": 4.0,
         "period": "2026-Q2",
         "series": [
-          [
-            "2023-Q3",
-            2.9
-          ],
-          [
-            "2023-Q4",
-            3.0
-          ],
           [
             "2024-Q1",
             2.5
@@ -14949,7 +15029,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 1820909,
+        "value": 1820509,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -15002,8 +15082,8 @@
         }
       },
       "inflation": {
-        "value": 4.0,
-        "period": "2026-10",
+        "value": 3.9,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -15092,6 +15172,10 @@
           [
             "2026-10",
             4.0
+          ],
+          [
+            "2026-11",
+            3.9
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -15100,12 +15184,12 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
       },
       "unemployment": {
-        "value": 10.7,
-        "period": "2026-09",
+        "value": 10.9,
+        "period": "2026-10",
         "series": [
           [
             "2025-01",
-            11.7
+            11.6
           ],
           [
             "2025-02",
@@ -15153,39 +15237,43 @@
           ],
           [
             "2026-01",
-            11.1
+            11.2
           ],
           [
             "2026-02",
-            10.9
-          ],
-          [
-            "2026-03",
-            10.8
-          ],
-          [
-            "2026-04",
-            10.8
-          ],
-          [
-            "2026-05",
-            10.7
-          ],
-          [
-            "2026-06",
-            11.0
-          ],
-          [
-            "2026-07",
             11.1
           ],
           [
-            "2026-08",
+            "2026-03",
             11.0
           ],
           [
+            "2026-04",
+            11.0
+          ],
+          [
+            "2026-05",
+            10.9
+          ],
+          [
+            "2026-06",
+            11.2
+          ],
+          [
+            "2026-07",
+            11.3
+          ],
+          [
+            "2026-08",
+            11.2
+          ],
+          [
             "2026-09",
-            10.7
+            10.9
+          ],
+          [
+            "2026-10",
+            10.9
           ]
         ],
         "seriesBasis": "월간·계절조정 (%)",
@@ -15333,14 +15421,14 @@
         "url": "https://www.cbbh.ba/"
       },
       "gdp": {
-        "value": 32599982936.3931,
+        "value": 33509972470.0722,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BA"
       },
       "gdpPerCapita": {
-        "value": 10381.8460703874,
+        "value": 10671.6428866236,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -15350,14 +15438,6 @@
         "value": 2.4,
         "period": "2026-Q2",
         "series": [
-          [
-            "2023-Q3",
-            2.4
-          ],
-          [
-            "2023-Q4",
-            2.1
-          ],
           [
             "2024-Q1",
             2.9
@@ -15413,8 +15493,8 @@
       },
       "outlook": {
         "gdp": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
-          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2027-01-01)",
+          "vintage": "조회일 2027-01-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH",
           "indicator": "NGDP_RPCH",
           "basis": "실질 GDP 전년비 (%)",
@@ -15434,8 +15514,8 @@
           }
         },
         "inflation": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
-          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2027-01-01)",
+          "vintage": "조회일 2027-01-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
           "indicator": "PCPIPCH",
           "basis": "CPI 연평균 상승률 (%) · HICP와 정의 차이",
@@ -15462,30 +15542,6 @@
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BA",
         "series": [
-          [
-            "2014",
-            -0.897194054194149
-          ],
-          [
-            "2015",
-            -1.03602303425427
-          ],
-          [
-            "2016",
-            -1.58410000000001
-          ],
-          [
-            "2017",
-            0.810133321953037
-          ],
-          [
-            "2018",
-            1.41710814018033
-          ],
-          [
-            "2019",
-            0.562782154061229
-          ],
           [
             "2020",
             -1.05129600763489
@@ -15516,7 +15572,7 @@
       },
       "unemployment": {
         "value": 11.4,
-        "period": "2026-08",
+        "period": "2026-09",
         "series": [
           [
             "2025-01",
@@ -15572,19 +15628,19 @@
           ],
           [
             "2026-02",
-            11.5
+            11.6
           ],
           [
             "2026-03",
-            11.5
+            11.6
           ],
           [
             "2026-04",
-            11.4
+            11.5
           ],
           [
             "2026-05",
-            11.4
+            11.5
           ],
           [
             "2026-06",
@@ -15596,6 +15652,10 @@
           ],
           [
             "2026-08",
+            11.4
+          ],
+          [
+            "2026-09",
             11.4
           ]
         ],
@@ -15643,31 +15703,23 @@
         "url": "https://www.cbcg.me/en"
       },
       "gdp": {
-        "value": 9232801464.79257,
+        "value": 9343898473.94732,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=ME"
       },
       "gdpPerCapita": {
-        "value": 14816.8380299947,
+        "value": 14995.4638773699,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=ME"
       },
       "gdpGrowth": {
-        "value": 3.0,
-        "period": "2026-Q2",
+        "value": 3.7,
+        "period": "2026-Q3",
         "series": [
-          [
-            "2023-Q3",
-            6.2
-          ],
-          [
-            "2023-Q4",
-            5.6
-          ],
           [
             "2024-Q1",
             4.6
@@ -15707,6 +15759,10 @@
           [
             "2026-Q2",
             3.0
+          ],
+          [
+            "2026-Q3",
+            3.7
           ]
         ],
         "basis": "분기 전년동기비·계절 및 달력조정 (%)",
@@ -15715,7 +15771,7 @@
         "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
       },
       "population": {
-        "value": 623129,
+        "value": 623115,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -15745,8 +15801,8 @@
           }
         },
         "inflation": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
-          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2027-01-01)",
+          "vintage": "조회일 2027-01-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
           "indicator": "PCPIPCH",
           "basis": "CPI 연평균 상승률 (%) · HICP와 정의 차이",
@@ -15767,8 +15823,8 @@
         }
       },
       "inflation": {
-        "value": 5.9,
-        "period": "2026-10",
+        "value": 6.7,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -15857,6 +15913,10 @@
           [
             "2026-10",
             5.9
+          ],
+          [
+            "2026-11",
+            6.7
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -16063,21 +16123,21 @@
         "url": "https://bqk-kos.org/"
       },
       "gdp": {
-        "value": 12456403306.8191,
+        "value": 12481308383.7605,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=XK"
       },
       "gdpPerCapita": {
-        "value": 7899.41841135202,
+        "value": 7879.8327628801,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=XK"
       },
       "gdpGrowth": {
-        "value": 3.59217142544483,
+        "value": 3.7805690702305,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -16129,13 +16189,13 @@
           ],
           [
             "2025",
-            3.59217142544483
+            3.7805690702305
           ]
         ],
         "seriesBasis": "연간 (%)"
       },
       "population": {
-        "value": 1576876,
+        "value": 1583956,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -16143,8 +16203,8 @@
       },
       "outlook": {
         "gdp": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
-          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2027-01-01)",
+          "vintage": "조회일 2027-01-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH",
           "indicator": "NGDP_RPCH",
           "basis": "실질 GDP 전년비 (%)",
@@ -16164,8 +16224,8 @@
           }
         },
         "inflation": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
-          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2027-01-01)",
+          "vintage": "조회일 2027-01-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
           "indicator": "PCPIPCH",
           "basis": "CPI 연평균 상승률 (%) · HICP와 정의 차이",
@@ -16186,8 +16246,8 @@
         }
       },
       "inflation": {
-        "value": 7.1,
-        "period": "2026-10",
+        "value": 5.9,
+        "period": "2026-11",
         "series": [
           [
             "2025-01",
@@ -16276,6 +16336,10 @@
           [
             "2026-10",
             7.1
+          ],
+          [
+            "2026-11",
+            5.9
           ]
         ],
         "seriesBasis": "월간 전년동월비 (%)",
@@ -16423,7 +16487,7 @@
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=LI"
       },
       "gdpPerCapita": {
-        "value": 220167.225473557,
+        "value": 220161.782660636,
         "year": "2024",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -16450,7 +16514,7 @@
           ],
           [
             "2001",
-            -0.733092455297992
+            -0.733092455298006
           ],
           [
             "2002",
@@ -16488,7 +16552,7 @@
         "seriesBasis": "연간 (%)"
       },
       "population": {
-        "value": 41024,
+        "value": 41057,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -16496,8 +16560,8 @@
       },
       "outlook": {
         "gdp": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
-          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2027-01-01)",
+          "vintage": "조회일 2027-01-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH",
           "indicator": "NGDP_RPCH",
           "basis": "실질 GDP 전년비 (%)",
@@ -16517,8 +16581,8 @@
           }
         },
         "inflation": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
-          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2027-01-01)",
+          "vintage": "조회일 2027-01-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
           "indicator": "PCPIPCH",
           "basis": "CPI 연평균 상승률 (%) · HICP와 정의 차이",
@@ -16678,30 +16742,26 @@
       "group": "비EU",
       "centralBank": null,
       "gdp": {
-        "value": 11125788838.2812,
-        "year": "2024",
+        "value": 11974544303.8039,
+        "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=MC"
       },
       "gdpPerCapita": {
-        "value": 288001.574856495,
-        "year": "2024",
+        "value": 312316.953230325,
+        "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=MC"
       },
       "gdpGrowth": {
-        "value": 8.51053758860212,
-        "year": "2024",
+        "value": 1.74802790768329,
+        "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MC",
         "series": [
-          [
-            "2013",
-            9.57709832354816
-          ],
           [
             "2014",
             7.18702777537968
@@ -16712,39 +16772,43 @@
           ],
           [
             "2016",
-            3.00844358752744
+            3.01176783458547
           ],
           [
             "2017",
-            -3.20618323813213
+            -3.12056279850265
           ],
           [
             "2018",
-            5.69790121192926
+            5.52446620698844
           ],
           [
             "2019",
-            7.12088951975396
+            9.07684780378477
           ],
           [
             "2020",
-            -13.2391048292108
+            -14.6201707422949
           ],
           [
             "2021",
-            22.2322155851208
+            22.2079110598922
           ],
           [
             "2022",
-            11.2662955198601
+            11.4297600887533
           ],
           [
             "2023",
-            5.44395088840088
+            5.43857029072083
           ],
           [
             "2024",
-            8.51053758860212
+            8.78048204716602
+          ],
+          [
+            "2025",
+            1.74802790768329
           ]
         ],
         "seriesBasis": "연간 (%)"
@@ -16932,14 +16996,14 @@
       "group": "비EU",
       "centralBank": null,
       "gdp": {
-        "value": 4500982731.80784,
+        "value": 4571685776.70588,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=AD"
       },
       "gdpPerCapita": {
-        "value": 54291.5026031052,
+        "value": 55144.3329236934,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
@@ -17012,8 +17076,8 @@
       },
       "outlook": {
         "gdp": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
-          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2027-01-01)",
+          "vintage": "조회일 2027-01-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH",
           "indicator": "NGDP_RPCH",
           "basis": "실질 GDP 전년비 (%)",
@@ -17033,8 +17097,8 @@
           }
         },
         "inflation": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
-          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2027-01-01)",
+          "vintage": "조회일 2027-01-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
           "indicator": "PCPIPCH",
           "basis": "CPI 연평균 상승률 (%) · HICP와 정의 차이",
@@ -17283,8 +17347,8 @@
       },
       "outlook": {
         "gdp": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
-          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2027-01-01)",
+          "vintage": "조회일 2027-01-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH",
           "indicator": "NGDP_RPCH",
           "basis": "실질 GDP 전년비 (%)",
@@ -17304,8 +17368,8 @@
           }
         },
         "inflation": {
-          "source": "IMF WEO (Datamapper, 조회일 2026-12-01)",
-          "vintage": "조회일 2026-12-01 · API 판 정보 없음",
+          "source": "IMF WEO (Datamapper, 조회일 2027-01-01)",
+          "vintage": "조회일 2027-01-01 · API 판 정보 없음",
           "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH",
           "indicator": "PCPIPCH",
           "basis": "CPI 연평균 상승률 (%) · HICP와 정의 차이",
@@ -17326,59 +17390,35 @@
         }
       },
       "inflation": {
-        "value": 2.29519525025037,
+        "value": 2.29519525025029,
         "year": "2025",
         "source": "World Bank WDI",
         "license": "CC BY 4.0",
         "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SM",
         "series": [
           [
-            "2014",
-            1.1129630337385
-          ],
-          [
-            "2015",
-            0.145686073241066
-          ],
-          [
-            "2016",
-            0.644075340346551
-          ],
-          [
-            "2017",
-            1.01413313194507
-          ],
-          [
-            "2018",
-            1.16333522293158
-          ],
-          [
-            "2019",
-            0.472651967352852
-          ],
-          [
             "2020",
             -0.133368898372915
           ],
           [
             "2021",
-            1.6155141155142
+            1.61551411551411
           ],
           [
             "2022",
-            5.32545321311365
+            5.32545321311373
           ],
           [
             "2023",
-            5.93190858629403
+            5.93190858629394
           ],
           [
             "2024",
-            1.24216507945569
+            1.24216507945577
           ],
           [
             "2025",
-            2.29519525025037
+            2.29519525025029
           ]
         ],
         "seriesBasis": "연간 (%)",
@@ -17822,5 +17862,5 @@
       }
     }
   ],
-  "outlookGeneratedAt": "2026-12-01T09:41:35+09:00"
+  "outlookGeneratedAt": "2027-01-01T09:44:12+09:00"
 }
